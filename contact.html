@@ -24,9 +24,14 @@
             --c-muted: #c9beda;
         }
 
+        html {
+            scroll-padding-top: 30px;
+        }
+
         body {
             background: var(--c-bg);
             color: #ffffff;
+            margin: 0;
         }
 
         .c-wrap {
@@ -36,6 +41,7 @@
         }
 
         .c-header {
+            position: relative;
             background: #100d19;
             border-bottom: 1px solid #594375;
             padding: 28px 0;
@@ -184,7 +190,7 @@
 
         .c-grid {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 24px;
             margin-top: 35px;
         }
@@ -230,8 +236,8 @@
             border-bottom: 1px solid #594375;
         }
 
-        .c-contact-item:last-of-type {
-            border-bottom: none;
+        .c-contact-item:first-child {
+            padding-top: 0;
         }
 
         .c-contact-item h3 {
@@ -243,15 +249,22 @@
             margin-bottom: 12px;
         }
 
-        .c-contact-item p,
-        .c-contact-item a {
+        .c-contact-item p {
             font-size: 18px;
             color: #ffffff;
             line-height: 1.7;
             overflow-wrap: anywhere;
+            margin: 0;
         }
 
-        .c-contact-item a:hover {
+        .c-contact-item a.c-email {
+            color: var(--c-cyan);
+            font-size: 18px;
+            text-decoration: underline;
+            overflow-wrap: anywhere;
+        }
+
+        .c-contact-item a.c-email:hover {
             color: var(--c-lime);
         }
 
@@ -262,26 +275,46 @@
             margin-top: 30px;
         }
 
-        .c-button {
+        /* PRIMARY BUTTON: ALWAYS DARK TEXT */
+
+        body a.c-button,
+        body a.c-button:link,
+        body a.c-button:visited {
             display: inline-block;
-            background: var(--c-lime);
-            color: #100d19;
+            background: #d4ff00;
+            color: #100d19 !important;
             padding: 17px 26px;
             border-radius: 6px;
-            border: 1px solid var(--c-lime);
+            border: 1px solid #d4ff00;
             text-decoration: none;
+            font-size: 16px;
             font-weight: 700;
+            line-height: 1.5;
+            text-align: center;
+            box-sizing: border-box;
         }
 
-        .c-button-secondary {
+        /* SECONDARY BUTTON: WHITE TEXT */
+
+        body a.c-button.c-button-secondary,
+        body a.c-button.c-button-secondary:visited {
             background: transparent;
-            color: #ffffff;
+            color: #ffffff !important;
             border-color: #8b5cf6;
         }
 
-        .c-button:hover {
+        body a.c-button:hover,
+        body a.c-button.c-button-secondary:hover {
             background: #ffffff;
-            color: #100d19;
+            color: #100d19 !important;
+            border-color: #ffffff;
+        }
+
+        .c-contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-top: 30px;
         }
 
         .c-closing {
@@ -371,6 +404,16 @@
 
             .c-copy {
                 font-size: 16px;
+            }
+
+            .c-contact-actions,
+            .c-buttons {
+                flex-direction: column;
+            }
+
+            .c-buttons .c-button,
+            .c-contact-actions .c-button {
+                width: 100%;
             }
 
         }
@@ -622,11 +665,12 @@
 
                     <h3>Email</h3>
 
-                    <!-- Replace this paragraph with
-                         your approved professional
-                         email address and mailto link. -->
-
-                     <p>     <a href="mailto:tuckertallura@aol.com">         tuckertallura@aol.com     </a> </p>  <div class="c-buttons">     <a class="c-button"        href="mailto:tuckertallura@aol.com?subject=TYVERSE%20Professional%20Inquiry">         Let's Make Something Happen &rarr;     </a> </div>
+                    <p>
+                        <a class="c-email"
+                           href="mailto:tuckertallura@aol.com">
+                            tuckertallura@aol.com
+                        </a>
+                    </p>
 
                 </div>
 
@@ -652,9 +696,14 @@
 
                 </div>
 
-                <div class="c-buttons">
+                <div class="c-contact-actions">
 
                     <a class="c-button"
+                       href="mailto:tuckertallura@aol.com?subject=TYVERSE%20Professional%20Inquiry">
+                        Let's Make Something Happen &rarr;
+                    </a>
+
+                    <a class="c-button c-button-secondary"
                        href="resume.html">
                         View My Résumé
                     </a>
