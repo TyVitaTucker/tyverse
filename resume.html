@@ -1,0 +1,1427 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TyVita Tucker: Strategic leader, creative innovator, and transformation architect. Explore professional experience, education, leadership, and technical capabilities.">
+
+    <title>RÉSUMÉ | TYVERSE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        :root {
+            color-scheme: dark;
+            --r-bg: #100d19;
+            --r-surface: #21182f;
+            --r-pink: #ff1493;
+            --r-lime: #d4ff00;
+            --r-purple: #cc66ff;
+            --r-cyan: #00d9ff;
+            --r-green: #00ed88;
+            --r-muted: #c9beda;
+        }
+
+        body {
+            background: var(--r-bg);
+            color: #ffffff;
+        }
+
+        .r-wrap {
+            width: 86%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .r-header {
+            background: #100d19;
+            border-bottom: 1px solid #594375;
+            padding: 28px 0;
+        }
+
+        .r-header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .r-logo {
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        .r-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .r-nav a {
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-decoration: none;
+        }
+
+        .r-nav a:hover,
+        .r-nav a[aria-current="page"] {
+            color: var(--r-lime);
+        }
+
+        .r-hero {
+            padding: 85px 0;
+            background: radial-gradient(
+                ellipse at top right,
+                #41204e,
+                #100d19 70%
+            );
+        }
+
+        .r-hero-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .r-label {
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--r-lime);
+            margin-bottom: 22px;
+        }
+
+        .r-hero h1 {
+            font-size: clamp(36px, 5vw, 80px);
+            line-height: 1.1;
+            margin-bottom: 25px;
+        }
+
+        .r-hero h2 {
+            font-size: clamp(28px, 4vw, 55px);
+            line-height: 1.2;
+            margin-bottom: 25px;
+        }
+
+        .r-copy {
+            font-size: 17px;
+            line-height: 1.8;
+            color: var(--r-muted);
+            margin-bottom: 20px;
+        }
+
+        .r-pink { color: var(--r-pink); }
+        .r-lime { color: var(--r-lime); }
+        .r-cyan { color: var(--r-cyan); }
+        .r-purple { color: var(--r-purple); }
+        .r-green { color: var(--r-green); }
+
+        .r-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .r-stat {
+            padding: 26px;
+            background: var(--r-surface);
+            border: 1px solid #594375;
+            border-radius: 12px;
+        }
+
+        .r-stat strong {
+            display: block;
+            font-size: clamp(30px, 4vw, 48px);
+            margin-bottom: 10px;
+        }
+
+        .r-stat span {
+            display: block;
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--r-muted);
+        }
+
+        .r-identity {
+            margin-top: 20px;
+            padding: 24px;
+            background: var(--r-lime);
+            color: #100d19;
+            font-size: 18px;
+            font-weight: 800;
+            line-height: 1.8;
+            border-radius: 10px;
+        }
+
+        .r-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-top: 30px;
+        }
+
+        .r-button {
+            display: inline-block;
+            background: var(--r-lime);
+            color: #100d19;
+            padding: 17px 25px;
+            border: 1px solid var(--r-lime);
+            border-radius: 6px;
+            text-decoration: none;
+            font: inherit;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .r-button-secondary {
+            background: transparent;
+            color: #ffffff;
+            border-color: #8b5cf6;
+        }
+
+        .r-button:hover {
+            background: #ffffff;
+            color: #100d19;
+        }
+
+        .r-section {
+            padding: 65px 0;
+            border-bottom: 1px solid #594375;
+        }
+
+        .r-alternate {
+            background: #191322;
+        }
+
+        .r-section h2 {
+            font-size: clamp(28px, 4vw, 48px);
+            line-height: 1.2;
+            margin-bottom: 25px;
+        }
+
+        .r-section h3 {
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .r-jump {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px 28px;
+            padding: 25px 0;
+        }
+
+        .r-jump a {
+            color: var(--r-cyan);
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .r-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-top: 30px;
+        }
+
+        .r-card {
+            background: var(--r-surface);
+            border: 1px solid #594375;
+            border-top: 3px solid var(--accent, #cc66ff);
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        .r-card h3 {
+            color: var(--accent, #cc66ff);
+        }
+
+        .r-card p {
+            color: var(--r-muted);
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .r-job {
+            border-left: 5px solid var(--accent);
+            padding: 25px 30px;
+            background: var(--r-surface);
+            border-radius: 0 12px 12px 0;
+            margin-top: 28px;
+        }
+
+        .r-job summary {
+            cursor: pointer;
+            color: #ffffff;
+            font-size: 21px;
+            font-weight: 700;
+            line-height: 1.6;
+        }
+
+        .r-job summary::marker {
+            color: var(--accent);
+        }
+
+        .r-date {
+            color: var(--accent);
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .r-office {
+            color: #ffffff;
+            font-size: 17px;
+            line-height: 1.6;
+            margin: 18px 0 8px;
+            font-weight: 700;
+        }
+
+        .r-role {
+            color: var(--r-muted);
+            font-size: 15px;
+            margin-bottom: 18px;
+        }
+
+        .r-job ul {
+            padding-left: 24px;
+            margin-top: 20px;
+        }
+
+        .r-job li {
+            color: var(--r-muted);
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+
+        .r-job li::marker {
+            color: var(--accent);
+        }
+
+        .r-education {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr;
+            gap: 24px;
+            margin-top: 30px;
+        }
+
+        .r-degree {
+            background: var(--r-surface);
+            border: 1px solid #594375;
+            border-radius: 12px;
+            padding: 32px;
+        }
+
+        .r-degree p {
+            color: var(--r-muted);
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .r-honor-highlight {
+            padding: 32px;
+            border-radius: 12px;
+            background: linear-gradient(
+                135deg,
+                #57259a,
+                #382052
+            );
+            border: 1px solid var(--r-purple);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .r-honor-highlight strong {
+            font-size: 65px;
+            line-height: 1.1;
+            color: #ffffff;
+        }
+
+        .r-honor-highlight p {
+            font-size: 19px;
+            line-height: 1.7;
+            margin-top: 15px;
+        }
+
+        .r-subheading {
+            margin-top: 45px;
+        }
+
+        .r-award {
+            display: flex;
+            align-items: baseline;
+            gap: 25px;
+            padding: 20px 0;
+            border-bottom: 1px solid #594375;
+        }
+
+        .r-award strong {
+            font-size: 28px;
+            color: var(--accent);
+        }
+
+        .r-award span {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .r-leadership {
+            background: var(--r-surface);
+            border-left: 5px solid var(--r-pink);
+            border-radius: 0 12px 12px 0;
+            padding: 32px;
+            margin-top: 30px;
+        }
+
+        .r-quote {
+            border: 1px solid var(--r-pink);
+            border-radius: 14px;
+            padding: 40px;
+            background: radial-gradient(
+                ellipse at top right,
+                #3b1b40,
+                #21182f
+            );
+        }
+
+        .r-quote h3 {
+            font-size: clamp(25px, 4vw, 42px);
+            line-height: 1.3;
+        }
+
+        .r-footer {
+            padding: 28px 0;
+            color: var(--r-muted);
+            font-size: 14px;
+            border-top: 1px solid #594375;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        summary:focus-visible {
+            outline: 3px solid var(--r-cyan);
+            outline-offset: 5px;
+        }
+
+        @media (max-width: 850px) {
+
+            .r-hero-grid,
+            .r-education {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .r-section,
+            .r-hero {
+                padding: 45px 0;
+            }
+
+            .r-nav {
+                gap: 14px;
+            }
+
+        }
+
+        @media (max-width: 550px) {
+
+            .r-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .r-stat {
+                padding: 18px;
+            }
+
+            .r-job,
+            .r-card,
+            .r-quote {
+                padding: 22px;
+            }
+
+        }
+
+        @media print {
+
+            @page {
+                margin: 0.5in;
+            }
+
+            body {
+                background: #100d19 !important;
+                color: #ffffff !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .r-header,
+            .r-buttons,
+            .r-jump,
+            .r-footer,
+            .r-final {
+                display: none !important;
+            }
+
+            .r-wrap {
+                width: 100%;
+            }
+
+            .r-section,
+            .r-hero {
+                padding: 25px 0;
+            }
+
+            .r-job,
+            .r-card,
+            .r-stat,
+            .r-degree,
+            .r-leadership {
+                break-inside: avoid;
+            }
+
+            .r-hero h1 {
+                font-size: 32px;
+            }
+
+            .r-hero h2,
+            .r-section h2 {
+                font-size: 26px;
+            }
+
+            .r-copy,
+            .r-job li {
+                font-size: 12px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header class="r-header">
+
+    <div class="r-wrap r-header-inner">
+
+        <a class="r-logo" href="index.html">
+            TY<span class="r-pink">VERSE</span><span class="r-lime">.</span>
+        </a>
+
+        <nav class="r-nav" aria-label="Main navigation">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="portfolio.html">PORTFOLIO</a>
+            <a href="resume.html" aria-current="page">RÉSUMÉ</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+
+    <!-- PROFESSIONAL INTRODUCTION -->
+
+    <section class="r-hero">
+
+        <div class="r-wrap r-hero-grid">
+
+            <div>
+
+                <p class="r-label">
+                    The Professional Experience
+                </p>
+
+                <h1>TYVITA TUCKER</h1>
+
+                <h2>
+                    I See Possibilities.
+                    <br>
+                    <span class="r-pink">
+                        I Create Solutions.
+                    </span>
+                </h2>
+
+                <p class="r-copy">
+                    Strategic Leader. Creative Innovator.
+                    Transformation Architect.
+                </p>
+
+                <p class="r-copy">
+                    I am not defined by a single discipline
+                    or job title. I thrive at the intersection
+                    of business, technology, design, and
+                    leadership.
+                </p>
+
+                <p class="r-copy">
+                    I see opportunities where others see
+                    obstacles, challenge conventional thinking,
+                    and transform complex organizational
+                    challenges into actionable, sustainable
+                    solutions.
+                </p>
+
+                <div class="r-buttons">
+
+                    <button class="r-button"
+                            type="button"
+                            onclick="printResume()">
+                        Print / Save Résumé as PDF
+                    </button>
+
+                    <a class="r-button r-button-secondary"
+                       href="contact.html">
+                        Let's Connect
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div>
+
+                <div class="r-stats">
+
+                    <div class="r-stat">
+                        <strong class="r-cyan">16+</strong>
+                        <span>Years of Federal Experience</span>
+                    </div>
+
+                    <div class="r-stat">
+                        <strong class="r-lime">4.0</strong>
+                        <span>Academic GPA</span>
+                    </div>
+
+                    <div class="r-stat">
+                        <strong class="r-purple">4</strong>
+                        <span>Honor Societies</span>
+                    </div>
+
+                    <div class="r-stat">
+                        <strong class="r-pink">4.6/5</strong>
+                        <span>2025 Performance Rating</span>
+                    </div>
+
+                </div>
+
+                <div class="r-identity">
+                    Enterprise Leader<br>
+                    Trusted Advisor<br>
+                    Community President
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PAGE NAVIGATION -->
+
+    <div class="r-wrap">
+
+        <nav class="r-jump" aria-label="Résumé sections">
+
+            <a href="#value">Where I Deliver Value</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Digital Arsenal</a>
+            <a href="#recognition">Recognition</a>
+            <a href="#leadership">Leadership</a>
+
+        </nav>
+
+    </div>
+
+    <!-- WHERE I DELIVER VALUE -->
+
+    <section class="r-section" id="value">
+
+        <div class="r-wrap">
+
+            <p class="r-label">My Professional Capabilities</p>
+
+            <h2>
+                Where I
+                <span class="r-pink">Deliver Value.</span>
+            </h2>
+
+            <div class="r-grid">
+
+                <article class="r-card"
+                         style="--accent:#00ed88;">
+
+                    <h3>Business &amp; Operations</h3>
+
+                    <p>
+                        Strategic planning, operational
+                        modernization, business process
+                        redesign, organizational governance,
+                        and performance management.
+                    </p>
+
+                </article>
+
+                <article class="r-card"
+                         style="--accent:#00d9ff;">
+
+                    <h3>Technology &amp; Automation</h3>
+
+                    <p>
+                        Digital workflows, business
+                        intelligence, application development,
+                        data visualization, and integrated
+                        technology solutions.
+                    </p>
+
+                </article>
+
+                <article class="r-card"
+                         style="--accent:#ff1493;">
+
+                    <h3>Design &amp; Accessibility</h3>
+
+                    <p>
+                        Human-centered design, digital
+                        experiences, multimedia communication,
+                        web development, and Section 508
+                        accessibility.
+                    </p>
+
+                </article>
+
+                <article class="r-card"
+                         style="--accent:#cc66ff;">
+
+                    <h3>Leadership &amp; Innovation</h3>
+
+                    <p>
+                        Cross-functional collaboration,
+                        strategic advisory services,
+                        stakeholder engagement, change
+                        management, and creative
+                        problem-solving.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE -->
+
+    <section class="r-section r-alternate" id="experience">
+
+        <div class="r-wrap">
+
+            <p class="r-label">Professional Experience</p>
+
+            <h2>
+                I Turn Strategy
+                <span class="r-green">Into Reality.</span>
+            </h2>
+
+            <p class="r-copy">
+                Centers for Medicare &amp; Medicaid Services
+                (CMS) | Federal Service
+            </p>
+
+            <!-- OHC -->
+
+            <details class="r-job"
+                     style="--accent:#ff1493;"
+                     open>
+
+                <summary>
+                    Transforming Operations
+                </summary>
+
+                <p class="r-office">
+                    Office of Human Capital (OHC)
+                </p>
+
+                <p class="r-date">
+                    May 2023 – Present
+                </p>
+
+                <p class="r-role">
+                    Management Analyst
+                </p>
+
+                <ul>
+
+                    <li>
+                        Architected an end-to-end work intake,
+                        authorization, and project lifecycle
+                        management system, integrating automated
+                        workflows, management approvals,
+                        and customer feedback.
+                    </li>
+
+                    <li>
+                        Developed executive dashboards and
+                        performance reporting solutions using
+                        Microsoft Power Platform to strengthen
+                        organizational visibility and informed
+                        decision-making.
+                    </li>
+
+                    <li>
+                        Advised leadership and cross-functional
+                        stakeholders on operational modernization,
+                        business process redesign, and digital
+                        transformation.
+                    </li>
+
+                    <li>
+                        Transformed complex human capital data
+                        into actionable insights through
+                        interactive dashboards and visual reporting.
+                    </li>
+
+                    <li>
+                        Strengthened operational governance
+                        by evaluating organizational roles,
+                        responsibilities, procedures, and
+                        workflow inefficiencies.
+                    </li>
+
+                </ul>
+
+            </details>
+
+            <!-- OIT -->
+
+            <details class="r-job"
+                     style="--accent:#cc66ff;"
+                     open>
+
+                <summary>
+                    Leading Enterprise Change
+                </summary>
+
+                <p class="r-office">
+                    Office of Information Technology (OIT)
+                </p>
+
+                <p class="r-date">
+                    April 2022 – May 2023
+                </p>
+
+                <p class="r-role">
+                    Management Analyst
+                </p>
+
+                <ul>
+
+                    <li>
+                        Served as the lead for Section 508
+                        Program Management Office communications
+                        and education initiatives, supporting
+                        enterprise-wide accessibility awareness
+                        and compliance.
+                    </li>
+
+                    <li>
+                        Briefed senior leadership on program
+                        initiatives, strategic priorities,
+                        and operational deliverables.
+                    </li>
+
+                    <li>
+                        Collaborated with technical experts
+                        to explore innovative accessibility
+                        automation solutions.
+                    </li>
+
+                    <li>
+                        Established a centralized tracking
+                        and triage process for more than
+                        250 accessibility-related inquiries.
+                    </li>
+
+                    <li>
+                        Applied Lean and human-centered design
+                        principles to modernize training,
+                        onboarding, and operational procedures.
+                    </li>
+
+                </ul>
+
+            </details>
+
+            <!-- CCIIO -->
+
+            <details class="r-job"
+                     style="--accent:#d4ff00;"
+                     open>
+
+                <summary>
+                    Driving Organizational Evolution
+                </summary>
+
+                <p class="r-office">
+                    Center for Consumer Information
+                    and Insurance Oversight (CCIIO)
+                </p>
+
+                <p class="r-date">
+                    January 2012 – April 2022
+                </p>
+
+                <p class="r-role">
+                    Management Analyst
+                </p>
+
+                <ul>
+
+                    <li>
+                        Advised management and cross-functional
+                        stakeholders on business operations,
+                        technology solutions, accessibility,
+                        and process modernization.
+                    </li>
+
+                    <li>
+                        Designed digital collaboration platforms
+                        supporting workforce development,
+                        knowledge management, and organizational
+                        transitions.
+                    </li>
+
+                    <li>
+                        Served as lead clearance officer,
+                        supporting accessibility compliance
+                        and technology acquisition reviews.
+                    </li>
+
+                    <li>
+                        Evaluated technical proposals,
+                        contractor deliverables, and
+                        operational risks to support
+                        informed business decisions.
+                    </li>
+
+                    <li>
+                        Supported organizational and
+                        technological evolution throughout
+                        a decade of federal health insurance
+                        program implementation.
+                    </li>
+
+                </ul>
+
+            </details>
+
+            <!-- OCIIO -->
+
+            <details class="r-job"
+                     style="--accent:#00d9ff;"
+                     open>
+
+                <summary>
+                    Building From the Ground Up
+                </summary>
+
+                <p class="r-office">
+                    Office of Consumer Information
+                    and Insurance Oversight (OCIIO)
+                </p>
+
+                <p class="r-date">
+                    July 2010 – January 2012
+                </p>
+
+                <p class="r-role">
+                    Management Analyst
+                </p>
+
+                <ul>
+
+                    <li>
+                        Helped establish the foundational
+                        operations and infrastructure of
+                        a newly formed federal office
+                        responsible for supporting
+                        Affordable Care Act implementation.
+                    </li>
+
+                    <li>
+                        Contributed to the development of
+                        administrative processes, workforce
+                        onboarding, internal communications,
+                        and technology coordination.
+                    </li>
+
+                    <li>
+                        Developed practical solutions to
+                        emerging operational needs within
+                        a rapidly expanding organization.
+                    </li>
+
+                </ul>
+
+            </details>
+
+        </div>
+
+    </section>
+
+    <!-- EDUCATION -->
+
+    <section class="r-section" id="education">
+
+        <div class="r-wrap">
+
+            <p class="r-label">
+                Education &amp; Distinction
+            </p>
+
+            <h2>
+                Excellence Is
+                <span class="r-cyan">Intentional.</span>
+            </h2>
+
+            <div class="r-education">
+
+                <div class="r-degree">
+
+                    <h3>
+                        University of Maryland Global Campus
+                    </h3>
+
+                    <p>
+                        Bachelor of Science in Web &amp;
+                        Digital Design
+                    </p>
+
+                    <br>
+
+                    <p>
+                        Concentration: Extended Reality (XR)
+                    </p>
+
+                    <p>
+                        Minor: Cybersecurity
+                    </p>
+
+                    <p>
+                        Expected Graduation: December 2026
+                    </p>
+
+                </div>
+
+                <div class="r-honor-highlight">
+
+                    <strong>4.0</strong>
+
+                    <p>Academic GPA</p>
+
+                    <p>
+                        <b>Summa Cum Laude</b><br>
+                        Anticipated December 2026
+                    </p>
+
+                </div>
+
+            </div>
+
+            <h3 class="r-subheading">
+                National Honor Societies
+            </h3>
+
+            <div class="r-grid">
+
+                <article class="r-card"
+                         style="--accent:#ff1493;">
+
+                    <h3>Phi Kappa Phi</h3>
+
+                    <p>Academic Excellence</p>
+
+                </article>
+
+                <article class="r-card"
+                         style="--accent:#d4ff00;">
+
+                    <h3>Alpha Sigma Lambda</h3>
+
+                    <p>
+                        Non-Traditional Student Achievement
+                    </p>
+
+                </article>
+
+                <article class="r-card"
+                         style="--accent:#00d9ff;">
+
+                    <h3>Upsilon Pi Epsilon</h3>
+
+                    <p>
+                        Computing &amp; Technology Disciplines
+                    </p>
+
+                </article>
+
+                <article class="r-card"
+                         style="--accent:#cc66ff;">
+
+                    <h3>
+                        National Society of Leadership
+                        and Success
+                    </h3>
+
+                    <p>Leadership Development</p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TECHNICAL CAPABILITIES -->
+
+    <section class="r-section r-alternate" id="skills">
+
+        <div class="r-wrap">
+
+            <p class="r-label">Tools &amp; Technologies</p>
+
+            <h2>
+                My Digital
+                <span class="r-purple">Arsenal.</span>
+            </h2>
+
+            <div class="r-grid">
+
+                <article class="r-card"
+                         style="--accent:#00ed88;">
+
+                    <h3>Business &amp; Automation</h3>
+
+                    <p>
+                        Power Apps · Power Automate ·
+                        SharePoint · Microsoft Forms
+                    </p>
+
+                </article>
+
+                <article class="r-card"
+                         style="--accent:#00d9ff;">
+
+                    <h3>Data &amp; Analytics</h3>
+
+                    <p>
+                        Power BI · Excel · Executive
+                        Dashboards · Data Visualization
+                    </p>
+
+                </article>
+
+                <article class="r-card"
+                         style="--accent:#ff1493;">
+
+                    <h3>Design &amp; Development</h3>
+
+                    <p>
+                        Figma · Canva · WordPress ·
+                        Unity · Spatial.io · Blender ·
+                        HTML · CSS
+                    </p>
+
+                </article>
+
+                <article class="r-card"
+                         style="--accent:#cc66ff;">
+
+                    <h3>Governance &amp; Security</h3>
+
+                    <p>
+                        Section 508 · Cybersecurity ·
+                        Information Technology Governance ·
+                        Accessibility · Cloud Computing
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROFESSIONAL RECOGNITION -->
+
+    <section class="r-section" id="recognition">
+
+        <div class="r-wrap">
+
+            <p class="r-label">Professional Recognition</p>
+
+            <h2>
+                Excellence in
+                <span class="r-lime">Action.</span>
+            </h2>
+
+            <div class="r-award"
+                 style="--accent:#d4ff00;">
+
+                <strong>2025</strong>
+
+                <span>
+                    Outstanding Performance Rating
+                    | 4.6 out of 5
+                </span>
+
+            </div>
+
+            <div class="r-award"
+                 style="--accent:#00ed88;">
+
+                <strong>2020</strong>
+
+                <span>
+                    CMS Honor Awards | Team Award
+                </span>
+
+            </div>
+
+            <div class="r-award"
+                 style="--accent:#00d9ff;">
+
+                <strong>2019</strong>
+
+                <span>
+                    CMS Professional Recognition
+                </span>
+
+            </div>
+
+            <div class="r-award"
+                 style="--accent:#cc66ff;">
+
+                <strong>2016</strong>
+
+                <span>
+                    CMS Professional Recognition
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- COMMUNITY LEADERSHIP -->
+
+    <section class="r-section r-alternate" id="leadership">
+
+        <div class="r-wrap">
+
+            <p class="r-label">Community Impact</p>
+
+            <h2>
+                Leadership Beyond
+                <span class="r-pink">the Office.</span>
+            </h2>
+
+            <article class="r-leadership">
+
+                <h3 class="r-pink">President</h3>
+
+                <p class="r-office">
+                    Parent Teacher Student Organization
+                </p>
+
+                <p class="r-date"
+                   style="--accent:#00d9ff;">
+                    Benjamin Tasker Middle School
+                    | 2026 – Present
+                </p>
+
+                <p class="r-copy">
+                    Organizational governance, community
+                    engagement, fundraising, strategic
+                    partnerships, event management,
+                    digital modernization, and
+                    community-centered communications.
+                </p>
+
+                <p class="r-copy">
+                    Applying professional leadership,
+                    technology, and design capabilities
+                    to create meaningful opportunities
+                    for students, families, educators,
+                    and community partners.
+                </p>
+
+                <div class="r-buttons">
+
+                    <a class="r-button r-button-secondary"
+                       href="connect.html#project-10">
+                        Explore My Community Work
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- PROFESSIONAL DIFFERENTIATOR -->
+
+    <section class="r-section">
+
+        <div class="r-wrap">
+
+            <div class="r-quote">
+
+                <p class="r-label">
+                    What Makes Me Different
+                </p>
+
+                <h3>
+                    <span class="r-lime">Business.</span>
+                    <span class="r-purple">Technology.</span>
+                    <span class="r-cyan">People.</span>
+                    <span class="r-pink">Design.</span>
+                </h3>
+
+                <p class="r-copy">
+                    I bridge the gap between what
+                    organizations need, what technology
+                    can accomplish, and what people
+                    actually use.
+                </p>
+
+                <p class="r-copy">
+                    I bring the vision to reimagine
+                    what is possible, the expertise
+                    to drive meaningful change, and
+                    the versatility to deliver value
+                    across organizational boundaries.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CAREER DIRECTION -->
+
+    <section class="r-section r-final">
+
+        <div class="r-wrap">
+
+            <p class="r-label">
+                What's Next
+            </p>
+
+            <h2>
+                My Experience Is the Foundation.
+                <br>
+                <span class="r-pink">
+                    The Future Is the Opportunity.
+                </span>
+            </h2>
+
+            <p class="r-copy">
+                My career interests bring together
+                strategic leadership, digital transformation,
+                emerging technologies, and immersive
+                experience design.
+            </p>
+
+            <p class="r-copy">
+                I am particularly interested in exploring
+                how extended reality and interactive
+                technologies can transform business
+                environments, workforce development,
+                collaboration, and customer engagement.
+            </p>
+
+            <p class="r-copy">
+                I want to design experiences that
+                do not exist and will outlive me.
+            </p>
+
+            <div class="r-buttons">
+
+                <a class="r-button" href="contact.html">
+                    Let's Connect &rarr;
+                </a>
+
+                <a class="r-button r-button-secondary"
+                   href="portfolio.html">
+                    Explore My Portfolio
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="r-footer">
+
+    <div class="r-wrap">
+        TYVERSE. &copy; 2026 TyVita Tucker.
+        Imagine. Design. Transform.
+    </div>
+
+</footer>
+
+<script>
+
+    function printResume() {
+
+        const sections = Array.from(
+            document.querySelectorAll('.r-job')
+        );
+
+        const previousStates = sections.map(
+            section => section.open
+        );
+
+        sections.forEach(
+            section => section.open = true
+        );
+
+        window.print();
+
+        sections.forEach(
+            (section, index) => {
+                section.open = previousStates[index];
+            }
+        );
+
+    }
+
+</script>
+
+</body>
+</html>
