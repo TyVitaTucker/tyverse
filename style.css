@@ -685,3 +685,114 @@ footer {
   }
 
 }
+
+/* ========================================
+   17. ACCESSIBILITY AND VISUAL REFINEMENTS
+   ======================================== */
+
+:root {
+  --protect: #c084fc;
+}
+
+/* Improve button contrast and readability */
+
+a.button,
+a.button:visited {
+  background: #d4ff00;
+  color: #100d19;
+  border: 2px solid #d4ff00;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 15px 28px;
+  min-height: 48px;
+}
+
+a.button:hover {
+  background: #ffffff;
+  color: #100d19;
+  border-color: #ffffff;
+}
+
+/* Secondary buttons */
+
+a.button-outline,
+a.button-outline:visited {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid #a78bfa;
+}
+
+a.button-outline:hover {
+  background: #a78bfa;
+  color: #100d19;
+}
+
+/* Correct category accent borders */
+
+.category-card {
+  border-top: 4px solid var(--card-accent);
+}
+
+.category-card:hover {
+  border-color: var(--card-accent);
+}
+
+/* Improve text readability */
+
+nav a {
+  font-size: 14px;
+}
+
+.intro,
+.category-card p,
+.project-card p,
+.synopsis {
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.category-card h4 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.category-card .number {
+  font-size: 14px;
+}
+
+.card-link {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.skill {
+  font-size: 14px;
+}
+
+/* Visible keyboard focus */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #d4ff00;
+  outline-offset: 5px;
+}
+
+/* Mobile readability */
+
+@media (max-width: 700px) {
+
+  nav a {
+    font-size: 13px;
+  }
+
+  a.button {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .intro,
+  .category-card p {
+    font-size: 16px;
+  }
+
+}
