@@ -1,0 +1,752 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore TyVita Tucker's extended reality, game design, 3D modeling, and virtual world-building projects.">
+
+    <title>CREATE. | TYVERSE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        :root {
+            --create-accent: #ff1493;
+            --create-background: #100d19;
+            --create-surface: #21182f;
+            --create-muted: #c9beda;
+        }
+
+        .create-wrap {
+            width: 86%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .create-header {
+            background: #100d19;
+            border-bottom: 1px solid #594375;
+            padding: 28px 0;
+        }
+
+        .create-header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .create-logo {
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        .create-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .create-nav a {
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .create-nav a:hover {
+            color: #d4ff00;
+        }
+
+        .create-hero {
+            padding: 85px 0;
+            background: radial-gradient(
+                ellipse at top right,
+                #4b1947,
+                #100d19 70%
+            );
+        }
+
+        .create-label {
+            color: var(--create-accent);
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        .create-hero h1 {
+            font-size: clamp(65px, 11vw, 145px);
+            line-height: 1;
+            margin-bottom: 20px;
+        }
+
+        .create-hero h2 {
+            font-size: clamp(25px, 4vw, 45px);
+            margin-bottom: 24px;
+        }
+
+        .create-pink {
+            color: var(--create-accent);
+        }
+
+        .create-copy {
+            color: var(--create-muted);
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 1000px;
+            margin-bottom: 20px;
+        }
+
+        .create-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .create-tag {
+            border: 1px solid var(--create-accent);
+            border-radius: 30px;
+            padding: 10px 18px;
+            font-size: 14px;
+            color: #ffffff;
+        }
+
+        .create-breadcrumb {
+            padding: 25px 0;
+            font-size: 14px;
+            color: var(--create-muted);
+        }
+
+        .create-breadcrumb a {
+            color: #d4ff00;
+            text-decoration: none;
+        }
+
+        .create-project {
+            padding: 65px 0;
+            border-bottom: 1px solid #594375;
+        }
+
+        .create-project-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            align-items: start;
+            gap: 50px;
+        }
+
+        .create-project:nth-of-type(even) {
+            background: #191322;
+        }
+
+        .create-media {
+            background: var(--create-surface);
+            border: 1px solid #594375;
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        .create-placeholder {
+            aspect-ratio: 4 / 3;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 30px;
+            background: radial-gradient(
+                ellipse at center,
+                #42234b,
+                #21182f 75%
+            );
+        }
+
+        .create-placeholder-number {
+            font-size: 80px;
+            font-weight: 900;
+            color: var(--create-accent);
+            opacity: 0.8;
+        }
+
+        .create-placeholder p {
+            color: var(--create-muted);
+            font-size: 16px;
+            margin-top: 15px;
+        }
+
+        .create-media img,
+        .create-media video {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .create-project h2 {
+            font-size: clamp(28px, 4vw, 44px);
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .create-project h3 {
+            font-size: 19px;
+            color: #ffffff;
+            margin-top: 25px;
+            margin-bottom: 12px;
+        }
+
+        .create-project-description {
+            color: var(--create-muted);
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .create-meta {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 25px 0;
+            padding: 24px 0;
+            border-top: 1px solid #594375;
+            border-bottom: 1px solid #594375;
+        }
+
+        .create-meta dt {
+            color: var(--create-accent);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .create-meta dd {
+            color: #ffffff;
+            font-size: 15px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .create-next {
+            padding: 65px 0;
+            background: #191322;
+        }
+
+        .create-next h2 {
+            font-size: clamp(28px, 4vw, 45px);
+            margin-bottom: 20px;
+        }
+
+        .create-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .create-button {
+            display: inline-block;
+            padding: 17px 26px;
+            background: #d4ff00;
+            color: #100d19;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .create-button-secondary {
+            background: transparent;
+            color: #ffffff;
+            border: 1px solid #8b5cf6;
+        }
+
+        .create-button:hover {
+            background: #ffffff;
+            color: #100d19;
+        }
+
+        .create-nav a:focus-visible,
+        .create-button:focus-visible,
+        .create-breadcrumb a:focus-visible {
+            outline: 3px solid #00d9ff;
+            outline-offset: 5px;
+        }
+
+        .create-footer {
+            border-top: 1px solid #594375;
+            padding: 28px 0;
+            color: var(--create-muted);
+            font-size: 14px;
+        }
+
+        @media (max-width: 850px) {
+
+            .create-project-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .create-project,
+            .create-hero,
+            .create-next {
+                padding: 45px 0;
+            }
+
+            .create-nav {
+                gap: 14px;
+            }
+
+        }
+
+        @media (max-width: 450px) {
+
+            .create-meta {
+                grid-template-columns: 1fr;
+            }
+
+            .create-copy,
+            .create-project-description {
+                font-size: 16px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header class="create-header">
+
+    <div class="create-wrap create-header-inner">
+
+        <a class="create-logo" href="index.html">
+            TY<span style="color:#ff1493;">VERSE</span><span style="color:#d4ff00;">.</span>
+        </a>
+
+        <nav class="create-nav" aria-label="Main navigation">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="portfolio.html">PORTFOLIO</a>
+            <a href="resume.html">RÉSUMÉ</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+
+    <section class="create-hero">
+
+        <div class="create-wrap">
+
+            <p class="create-label">
+                01 / The Design Dimension
+            </p>
+
+            <h1>CREATE<span class="create-pink">.</span></h1>
+
+            <h2>Where Dreams Become Experiences.</h2>
+
+            <p class="create-copy">
+                I don't just design what people see.
+                I design what people experience.
+            </p>
+
+            <p class="create-copy">
+                From immersive virtual environments to
+                interactive games and three-dimensional
+                objects, my creative work explores the
+                relationship between imagination, technology,
+                storytelling, and human interaction.
+            </p>
+
+            <div class="create-tags">
+                <span class="create-tag">Virtual Reality</span>
+                <span class="create-tag">Augmented Reality</span>
+                <span class="create-tag">Game Design</span>
+                <span class="create-tag">3D Modeling</span>
+                <span class="create-tag">World-Building</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <div class="create-wrap create-breadcrumb">
+
+        <a href="portfolio.html">Portfolio</a>
+        / CREATE.
+
+    </div>
+
+    <!-- PROJECT 01 -->
+
+    <section class="create-project" id="project-01">
+
+        <div class="create-wrap create-project-grid">
+
+            <div class="create-media">
+
+                <!-- Replace with actual project media -->
+
+                <div class="create-placeholder">
+                    <span class="create-placeholder-number">01</span>
+                    <p>After Hours Quad</p>
+                    <p>Project media coming soon</p>
+                </div>
+
+            </div>
+
+            <div>
+
+                <p class="create-label">
+                    Project 01 / Virtual World-Building
+                </p>
+
+                <h2>After Hours Quad</h2>
+
+                <dl class="create-meta">
+
+                    <div>
+                        <dt>Year</dt>
+                        <dd>2026</dd>
+                    </div>
+
+                    <div>
+                        <dt>Media</dt>
+                        <dd>Immersive Virtual Environment</dd>
+                    </div>
+
+                    <div>
+                        <dt>Course</dt>
+                        <dd>CMST 490: Virtual World-Building</dd>
+                    </div>
+
+                    <div>
+                        <dt>Platform</dt>
+                        <dd>Spatial.io</dd>
+                    </div>
+
+                </dl>
+
+                <h3>About the Project</h3>
+
+                <p class="create-project-description">
+                    An immersive virtual campus environment
+                    exploring how digital spaces can support
+                    social interaction, engagement, and
+                    shared experiences.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECT 02 -->
+
+    <section class="create-project" id="project-02">
+
+        <div class="create-wrap create-project-grid">
+
+            <div class="create-media">
+
+                <div class="create-placeholder">
+                    <span class="create-placeholder-number">02</span>
+                    <p>Decompress Your Stress</p>
+                    <p>Project media coming soon</p>
+                </div>
+
+            </div>
+
+            <div>
+
+                <p class="create-label">
+                    Project 02 / Virtual Reality
+                </p>
+
+                <h2>Decompress Your Stress</h2>
+
+                <dl class="create-meta">
+
+                    <div>
+                        <dt>Year</dt>
+                        <dd>2025</dd>
+                    </div>
+
+                    <div>
+                        <dt>Media</dt>
+                        <dd>Virtual Reality Experience</dd>
+                    </div>
+
+                    <div>
+                        <dt>Course</dt>
+                        <dd>CMST 330: Virtual Reality Design I</dd>
+                    </div>
+
+                    <div>
+                        <dt>Platform</dt>
+                        <dd>Unity</dd>
+                    </div>
+
+                </dl>
+
+                <h3>About the Project</h3>
+
+                <p class="create-project-description">
+                    A virtual reality design project exploring
+                    immersive environments and their potential
+                    to support relaxation and personal
+                    well-being.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECT 03 -->
+
+    <section class="create-project" id="project-03">
+
+        <div class="create-wrap create-project-grid">
+
+            <div class="create-media">
+
+                <div class="create-placeholder">
+                    <span class="create-placeholder-number">03</span>
+                    <p>3D Coffee Cup</p>
+                    <p>Project media coming soon</p>
+                </div>
+
+            </div>
+
+            <div>
+
+                <p class="create-label">
+                    Project 03 / 3D Modeling
+                </p>
+
+                <h2>3D Coffee Cup</h2>
+
+                <dl class="create-meta">
+
+                    <div>
+                        <dt>Year</dt>
+                        <dd>2025</dd>
+                    </div>
+
+                    <div>
+                        <dt>Media</dt>
+                        <dd>Three-Dimensional Model</dd>
+                    </div>
+
+                    <div>
+                        <dt>Course</dt>
+                        <dd>CMST 390: 3D Modeling</dd>
+                    </div>
+
+                    <div>
+                        <dt>Software</dt>
+                        <dd>Blender</dd>
+                    </div>
+
+                </dl>
+
+                <h3>About the Project</h3>
+
+                <p class="create-project-description">
+                    A three-dimensional modeling project
+                    exploring the transformation of an
+                    everyday physical object into a
+                    digital representation.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECT 04 -->
+
+    <section class="create-project" id="project-04">
+
+        <div class="create-wrap create-project-grid">
+
+            <div class="create-media">
+
+                <div class="create-placeholder">
+                    <span class="create-placeholder-number">04</span>
+                    <p>Game Design Project</p>
+                    <p>Project media coming soon</p>
+                </div>
+
+            </div>
+
+            <div>
+
+                <p class="create-label">
+                    Project 04 / Game Design
+                </p>
+
+                <h2>Interactive Game Design</h2>
+
+                <dl class="create-meta">
+
+                    <div>
+                        <dt>Year</dt>
+                        <dd>2025</dd>
+                    </div>
+
+                    <div>
+                        <dt>Media</dt>
+                        <dd>Interactive Game</dd>
+                    </div>
+
+                    <div>
+                        <dt>Course</dt>
+                        <dd>CMST 315: Game Design I</dd>
+                    </div>
+
+                    <div>
+                        <dt>Platform</dt>
+                        <dd>Unity</dd>
+                    </div>
+
+                </dl>
+
+                <h3>About the Project</h3>
+
+                <p class="create-project-description">
+                    An interactive design project exploring
+                    the relationship between game mechanics,
+                    visual design, and player experience.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECT 05 -->
+
+    <section class="create-project" id="project-05">
+
+        <div class="create-wrap create-project-grid">
+
+            <div class="create-media">
+
+                <div class="create-placeholder">
+                    <span class="create-placeholder-number">05</span>
+                    <p>Augmented Reality Project</p>
+                    <p>Project media coming soon</p>
+                </div>
+
+            </div>
+
+            <div>
+
+                <p class="create-label">
+                    Project 05 / Augmented Reality
+                </p>
+
+                <h2>Augmented Reality Experience</h2>
+
+                <dl class="create-meta">
+
+                    <div>
+                        <dt>Year</dt>
+                        <dd>2026</dd>
+                    </div>
+
+                    <div>
+                        <dt>Media</dt>
+                        <dd>Augmented Reality</dd>
+                    </div>
+
+                    <div>
+                        <dt>Course</dt>
+                        <dd>CMST 331: Augmented Reality Design I</dd>
+                    </div>
+
+                </dl>
+
+                <h3>About the Project</h3>
+
+                <p class="create-project-description">
+                    An exploration of augmented reality
+                    and the possibilities of integrating
+                    digital content into physical
+                    environments.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="create-next">
+
+        <div class="create-wrap">
+
+            <p class="create-label">
+                Continue Exploring
+            </p>
+
+            <h2>
+                Creativity Is Only
+                <span class="create-pink">One Dimension.</span>
+            </h2>
+
+            <p class="create-copy">
+                Explore how I apply that same creative
+                mindset to business intelligence,
+                automation, and digital transformation.
+            </p>
+
+            <div class="create-buttons">
+
+                <a class="create-button"
+                   href="transform.html">
+                    Next Dimension: TRANSFORM. &rarr;
+                </a>
+
+                <a class="create-button create-button-secondary"
+                   href="portfolio.html">
+                    Back to Portfolio
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="create-footer">
+
+    <div class="create-wrap">
+        TYVERSE. &copy; 2026 TyVita Tucker.
+        Imagine. Design. Transform.
+    </div>
+
+</footer>
+
+</body>
+</html>
