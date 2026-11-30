@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,7 +11,6 @@
     <link rel="stylesheet" href="style.css">
 
     <style>
-
         :root {
             --create-accent: #ff1493;
             --create-background: #100d19;
@@ -25,6 +25,7 @@
         }
 
         .create-header {
+            position: relative;
             background: #100d19;
             border-bottom: 1px solid #594375;
             padding: 28px 0;
@@ -137,7 +138,7 @@
 
         .create-project-grid {
             display: grid;
-            grid-template-columns: 1.1fr 1fr;
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
             align-items: start;
             gap: 50px;
         }
@@ -188,6 +189,24 @@
             height: auto;
         }
 
+        .create-media figure {
+            margin: 0;
+        }
+
+        .create-media-caption {
+            padding: 18px 22px;
+            color: var(--create-muted);
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .create-media-caption strong {
+            display: block;
+            color: #ffffff;
+            font-size: 17px;
+            margin-bottom: 6px;
+        }
+
         .create-project h2 {
             font-size: clamp(28px, 4vw, 44px);
             line-height: 1.2;
@@ -205,6 +224,7 @@
             color: var(--create-muted);
             font-size: 17px;
             line-height: 1.8;
+            margin-bottom: 18px;
         }
 
         .create-meta {
@@ -233,6 +253,169 @@
             margin: 0;
         }
 
+        /* PROJECT 02: INTERACTIVE VR GALLERY */
+
+        .vr-gallery {
+            padding: 16px;
+        }
+
+        .vr-gallery-heading {
+            color: var(--create-accent);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        .vr-featured {
+            background: #100d19;
+            border: 1px solid #594375;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .vr-featured img {
+            width: 100%;
+            aspect-ratio: 2 / 1;
+            object-fit: contain;
+            background: #100d19;
+        }
+
+        .vr-featured-caption {
+            padding: 20px;
+            min-height: 125px;
+        }
+
+        .vr-featured-caption h3 {
+            color: #ffffff;
+            font-size: 22px;
+            margin: 0 0 10px;
+        }
+
+        .vr-featured-caption p {
+            color: var(--create-muted);
+            font-size: 14px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .vr-thumbnails {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .vr-thumbnail {
+            appearance: none;
+            display: flex;
+            flex-direction: column;
+            background: #100d19;
+            border: 2px solid #594375;
+            border-radius: 8px;
+            padding: 0;
+            overflow: hidden;
+            cursor: pointer;
+            color: #ffffff;
+            font: inherit;
+            transition: border-color 0.2s, transform 0.2s;
+        }
+
+        .vr-thumbnail img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+
+        .vr-thumbnail span {
+            display: block;
+            width: 100%;
+            padding: 10px 3px;
+            font-size: 11px;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .vr-thumbnail:hover {
+            border-color: #ffffff;
+            transform: translateY(-3px);
+        }
+
+        .vr-thumbnail[aria-pressed="true"] {
+            border-color: #ff1493;
+            background: #42234b;
+        }
+
+        .vr-gallery-instruction {
+            color: var(--create-muted);
+            font-size: 12px;
+            text-align: center;
+            margin: 14px 0;
+        }
+
+        .vr-launch {
+            border-top: 1px solid #594375;
+            padding: 24px 8px 8px;
+            margin-top: 24px;
+            text-align: center;
+        }
+
+        .vr-launch h3 {
+            font-size: 24px;
+            margin: 0 0 12px;
+        }
+
+        .vr-launch p {
+            color: var(--create-muted);
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .vr-platform-note {
+            display: block;
+            color: var(--create-muted);
+            font-size: 12px;
+            margin-top: 14px;
+        }
+
+        .vr-paths {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .vr-path {
+            background: #21182f;
+            border-left: 3px solid #ff1493;
+            border-radius: 5px;
+            padding: 14px 18px;
+        }
+
+        .vr-path:nth-child(2) {
+            border-left-color: #00d9ff;
+        }
+
+        .vr-path:nth-child(3) {
+            border-left-color: #00ed88;
+        }
+
+        .vr-path strong {
+            display: block;
+            color: #ffffff;
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        .vr-path p {
+            color: var(--create-muted);
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
         .create-next {
             padding: 65px 0;
             background: #191322;
@@ -250,30 +433,32 @@
             margin-top: 30px;
         }
 
-        .create-button {
+        body a.create-button {
             display: inline-block;
             padding: 17px 26px;
             background: #d4ff00;
-            color: #100d19;
+            color: #100d19 !important;
             border-radius: 6px;
             text-decoration: none;
             font-weight: 700;
+            text-align: center;
         }
 
-        .create-button-secondary {
+        body a.create-button-secondary {
             background: transparent;
-            color: #ffffff;
+            color: #ffffff !important;
             border: 1px solid #8b5cf6;
         }
 
-        .create-button:hover {
+        body a.create-button:hover {
             background: #ffffff;
-            color: #100d19;
+            color: #100d19 !important;
         }
 
         .create-nav a:focus-visible,
         .create-button:focus-visible,
-        .create-breadcrumb a:focus-visible {
+        .create-breadcrumb a:focus-visible,
+        .vr-thumbnail:focus-visible {
             outline: 3px solid #00d9ff;
             outline-offset: 5px;
         }
@@ -286,7 +471,6 @@
         }
 
         @media (max-width: 850px) {
-
             .create-project-grid {
                 grid-template-columns: 1fr;
                 gap: 30px;
@@ -301,11 +485,9 @@
             .create-nav {
                 gap: 14px;
             }
-
         }
 
         @media (max-width: 450px) {
-
             .create-meta {
                 grid-template-columns: 1fr;
             }
@@ -315,15 +497,30 @@
                 font-size: 16px;
             }
 
+            .vr-thumbnails {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .vr-gallery {
+                padding: 12px;
+            }
         }
 
+        @media (prefers-reduced-motion: reduce) {
+            .vr-thumbnail {
+                transition: none;
+            }
+
+            .vr-thumbnail:hover {
+                transform: none;
+            }
+        }
     </style>
 </head>
 
 <body>
 
 <header class="create-header">
-
     <div class="create-wrap create-header-inner">
 
         <a class="create-logo" href="index.html">
@@ -339,13 +536,11 @@
         </nav>
 
     </div>
-
 </header>
 
 <main>
 
     <section class="create-hero">
-
         <div class="create-wrap">
 
             <p class="create-label">
@@ -378,27 +573,34 @@
             </div>
 
         </div>
-
     </section>
 
     <div class="create-wrap create-breadcrumb">
-
         <a href="portfolio.html">Portfolio</a>
         / CREATE.
-
     </div>
 
     <!-- PROJECT 01 -->
 
     <section class="create-project" id="project-01">
-
         <div class="create-wrap create-project-grid">
 
             <div class="create-media">
+                <figure>
+                    <img
+                        src="after-hours-quad.png"
+                        alt="After Hours at the Quad virtual campus featuring illuminated pathways, seating areas, trees, and nighttime lighting."
+                        width="1024"
+                        height="512"
+                        loading="lazy">
 
-                <img src="after-hours-quad.png" width="1024" height="512" alt="Nighttime virtual campus with illuminated lampposts, benches, a seating area, and the After Hours at the Quad title, shown with the Unity editor grid.">
-                <p style="padding: 16px; color: var(--create-muted); font-size: 14px;">Project cover and environment development view.</p>
-
+                    <figcaption class="create-media-caption">
+                        <strong>After Hours at the Quad</strong>
+                        An immersive nighttime campus environment
+                        exploring community, spatial storytelling,
+                        and virtual interaction.
+                    </figcaption>
+                </figure>
             </div>
 
             <div>
@@ -430,9 +632,15 @@
                         <dt>Platform</dt>
                         <dd>Unity and Spatial.io</dd>
                     </div>
+
                     <div>
                         <dt>Role</dt>
                         <dd>Virtual Environment Designer &amp; Developer</dd>
+                    </div>
+
+                    <div>
+                        <dt>Project Type</dt>
+                        <dd>Academic</dd>
                     </div>
 
                 </dl>
@@ -440,33 +648,197 @@
                 <h3>About the Project</h3>
 
                 <p class="create-project-description">
-                    After Hours at the Quad is an immersive virtual campus environment designed to communicate a sense of community, relaxation, and exploration through environmental storytelling. Developed using Unity and Spatial.io, the project explores how lighting, spatial composition, materials, and interactive elements influence the way users experience and navigate digital environments.
+                    After Hours at the Quad is an immersive
+                    virtual campus environment designed to
+                    communicate a sense of community,
+                    relaxation, and exploration through
+                    environmental storytelling. Developed
+                    using Unity and Spatial.io, the project
+                    explores how lighting, spatial composition,
+                    materials, and interactive elements
+                    influence the way users experience and
+                    navigate digital environments.
                 </p>
-                <p class="create-project-description" style="margin-top: 16px;">
-                    I intentionally incorporated seating areas, illuminated walkways, and visual signage to create an inviting nighttime atmosphere while guiding users throughout the space. Developing a functional portal required experimentation with the Spatial SDK and visual scripting. I also addressed technical challenges involving asset optimization, mesh complexity, and material visibility.
+
+                <p class="create-project-description">
+                    I intentionally incorporated seating areas,
+                    illuminated walkways, and visual signage
+                    to create an inviting nighttime atmosphere
+                    while guiding users throughout the space.
+                    Developing a functional portal required
+                    experimentation with the Spatial SDK and
+                    visual scripting. I also addressed technical
+                    challenges involving asset optimization,
+                    mesh complexity, and material visibility.
                 </p>
-                <p class="create-project-description" style="margin-top: 16px;">
-                    This project demonstrates my ability to balance creative vision, technical limitations, and user-centered design while transforming a conceptual environment into an interactive extended reality experience.
+
+                <p class="create-project-description">
+                    This project demonstrates my ability to
+                    balance creative vision, technical
+                    limitations, and user-centered design
+                    while transforming a conceptual environment
+                    into an interactive extended reality
+                    experience.
                 </p>
+
+                <div class="create-tags">
+                    <span class="create-tag">Unity</span>
+                    <span class="create-tag">Spatial.io</span>
+                    <span class="create-tag">Visual Scripting</span>
+                    <span class="create-tag">Environmental Design</span>
+                </div>
 
             </div>
 
         </div>
-
     </section>
 
     <!-- PROJECT 02 -->
 
     <section class="create-project" id="project-02">
-
         <div class="create-wrap create-project-grid">
 
             <div class="create-media">
 
-                <div class="create-placeholder">
-                    <span class="create-placeholder-number">02</span>
-                    <p>Decompress Your Stress</p>
-                    <p>Project media coming soon</p>
+                <div class="vr-gallery">
+
+                    <p class="vr-gallery-heading">
+                        Explore the Environments
+                    </p>
+
+                    <figure class="vr-featured">
+
+                        <img
+                            id="vr-featured-image"
+                            src="vr-control-room.png"
+                            alt="Virtual reality control room with three illuminated navigation panels labeled Emotional, Social, and Mindful."
+                            loading="lazy">
+
+                        <figcaption
+                            class="vr-featured-caption"
+                            aria-live="polite">
+
+                            <h3 id="vr-featured-title">
+                                The Control Room
+                            </h3>
+
+                            <p id="vr-featured-description">
+                                A symbolic representation of the
+                                brain, serving as the central
+                                navigation hub where users select
+                                their preferred grounding experience.
+                            </p>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <div
+                        class="vr-thumbnails"
+                        role="group"
+                        aria-label="Select a virtual reality environment">
+
+                        <button
+                            type="button"
+                            class="vr-thumbnail"
+                            data-environment="control"
+                            aria-label="View the Control Room"
+                            aria-pressed="true">
+
+                            <img
+                                src="vr-control-room.png"
+                                alt=""
+                                loading="lazy">
+
+                            <span>CONTROL</span>
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="vr-thumbnail"
+                            data-environment="emotional"
+                            aria-label="View Family Connection"
+                            aria-pressed="false">
+
+                            <img
+                                src="vr-emotional.png"
+                                alt=""
+                                loading="lazy">
+
+                            <span>EMOTIONAL</span>
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="vr-thumbnail"
+                            data-environment="social"
+                            aria-label="View Social Nightlife"
+                            aria-pressed="false">
+
+                            <img
+                                src="vr-social.png"
+                                alt=""
+                                loading="lazy">
+
+                            <span>SOCIAL</span>
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="vr-thumbnail"
+                            data-environment="mindful"
+                            aria-label="View Mindful Escape"
+                            aria-pressed="false">
+
+                            <img
+                                src="vr-mindful.png"
+                                alt=""
+                                loading="lazy">
+
+                            <span>MINDFUL</span>
+
+                        </button>
+
+                    </div>
+
+                    <p class="vr-gallery-instruction">
+                        Select a thumbnail to explore each environment.
+                    </p>
+
+                    <div class="vr-launch">
+
+                        <p class="create-label">
+                            Beyond the Screenshot
+                        </p>
+
+                        <h3>Step Inside My Creation.</h3>
+
+                        <p>
+                            Don't just look at the experience.
+                            Explore it for yourself and choose
+                            your own grounding path.
+                        </p>
+
+                        <a
+                            class="create-button"
+                            href="https://play.unity.com/en/games/b727974a-6cb2-4b08-97a5-12c5d119b40f/decompress-your-stress-vr"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            &#9654; Launch Interactive Experience
+
+                        </a>
+
+                        <span class="vr-platform-note">
+                            Published on Unity Play.
+                            Opens in a new tab.
+                        </span>
+
+                    </div>
+
                 </div>
 
             </div>
@@ -477,7 +849,7 @@
                     Project 02 / Virtual Reality
                 </p>
 
-                <h2>Decompress Your Stress</h2>
+                <h2>Decompress Your Stress VR</h2>
 
                 <dl class="create-meta">
 
@@ -488,7 +860,7 @@
 
                     <div>
                         <dt>Media</dt>
-                        <dd>Virtual Reality Experience</dd>
+                        <dd>Interactive Virtual Reality Experience</dd>
                     </div>
 
                     <div>
@@ -498,7 +870,17 @@
 
                     <div>
                         <dt>Platform</dt>
-                        <dd>Unity</dd>
+                        <dd>Unity 6.2 / Unity Play</dd>
+                    </div>
+
+                    <div>
+                        <dt>Role</dt>
+                        <dd>VR Designer &amp; Developer</dd>
+                    </div>
+
+                    <div>
+                        <dt>Project Type</dt>
+                        <dd>Academic</dd>
                     </div>
 
                 </dl>
@@ -506,22 +888,88 @@
                 <h3>About the Project</h3>
 
                 <p class="create-project-description">
-                    A virtual reality design project exploring
-                    immersive environments and their potential
-                    to support relaxation and personal
-                    well-being.
+                    Decompress Your Stress VR is an immersive
+                    virtual reality experience that explores
+                    emotional regulation through interactive
+                    environmental design. The experience begins
+                    in a Control Room representing the brain,
+                    where users choose between three grounding
+                    paths: emotional family connection, social
+                    nightlife energy, and mindful calming spaces.
                 </p>
+
+                <p class="create-project-description">
+                    Rather than assuming relaxation looks the
+                    same for everyone, I designed environments
+                    that acknowledge different emotional needs
+                    and personal preferences. Lighting, spatial
+                    composition, materials, and teleportation
+                    mechanics help communicate the distinct
+                    purpose of each environment while supporting
+                    user autonomy.
+                </p>
+
+                <p class="create-project-description">
+                    Developed using Unity 6.2, the project
+                    required troubleshooting material
+                    compatibility, lighting configurations,
+                    navigation mechanics, and extended reality
+                    package integration. This experience
+                    demonstrates my ability to combine creative
+                    storytelling, technical development, and
+                    human-centered design while exploring
+                    applications of virtual reality beyond
+                    traditional entertainment.
+                </p>
+
+                <h3>Three Paths. One Purpose.</h3>
+
+                <div class="vr-paths">
+
+                    <div class="vr-path">
+                        <strong>01 / Emotional</strong>
+                        <p>
+                            Family connection, familiarity,
+                            and a sense of belonging.
+                        </p>
+                    </div>
+
+                    <div class="vr-path">
+                        <strong>02 / Social</strong>
+                        <p>
+                            Vibrant surroundings, social energy,
+                            and emotional release.
+                        </p>
+                    </div>
+
+                    <div class="vr-path">
+                        <strong>03 / Mindful</strong>
+                        <p>
+                            Nature-inspired surroundings,
+                            tranquility, and personal reflection.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="create-tags">
+                    <span class="create-tag">Unity 6.2</span>
+                    <span class="create-tag">Visual Studio Code</span>
+                    <span class="create-tag">XR Development</span>
+                    <span class="create-tag">Teleportation</span>
+                    <span class="create-tag">Baked Lighting</span>
+                    <span class="create-tag">Epic Games Fab</span>
+                    <span class="create-tag">Unity Asset Store</span>
+                </div>
 
             </div>
 
         </div>
-
     </section>
 
     <!-- PROJECT 03 -->
 
     <section class="create-project" id="project-03">
-
         <div class="create-wrap create-project-grid">
 
             <div class="create-media">
@@ -578,13 +1026,11 @@
             </div>
 
         </div>
-
     </section>
 
     <!-- PROJECT 04 -->
 
     <section class="create-project" id="project-04">
-
         <div class="create-wrap create-project-grid">
 
             <div class="create-media">
@@ -640,13 +1086,11 @@
             </div>
 
         </div>
-
     </section>
 
     <!-- PROJECT 05 -->
 
     <section class="create-project" id="project-05">
-
         <div class="create-wrap create-project-grid">
 
             <div class="create-media">
@@ -698,11 +1142,11 @@
             </div>
 
         </div>
-
     </section>
 
-    <section class="create-next">
+    <!-- CONTINUE EXPLORING -->
 
+    <section class="create-next">
         <div class="create-wrap">
 
             <p class="create-label">
@@ -735,19 +1179,89 @@
             </div>
 
         </div>
-
     </section>
 
 </main>
 
 <footer class="create-footer">
-
     <div class="create-wrap">
         TYVERSE. &copy; 2026 TyVita Tucker.
         Imagine. Design. Transform.
     </div>
-
 </footer>
+
+<script>
+    const vrEnvironments = {
+        control: {
+            image: "vr-control-room.png",
+            title: "The Control Room",
+            alt: "Virtual reality control room with three illuminated navigation panels labeled Emotional, Social, and Mindful.",
+            description: "A symbolic representation of the brain, serving as the central navigation hub where users select their preferred grounding experience."
+        },
+
+        emotional: {
+            image: "vr-emotional.png",
+            title: "Family Connection",
+            alt: "Virtual dining room with a red dining table, patterned chairs, chandelier, decorative artwork, and VR controllers.",
+            description: "An intimate domestic environment designed to evoke familiarity, belonging, and emotional grounding through family-centered surroundings."
+        },
+
+        social: {
+            image: "vr-social.png",
+            title: "Social Nightlife",
+            alt: "Virtual nightlife lounge featuring neon wall art, an illuminated bar, colorful flooring, seating, and VR controllers.",
+            description: "A vibrant social environment that uses neon lighting, bold colors, and contemporary lounge design to communicate energy, social connection, and emotional release."
+        },
+
+        mindful: {
+            image: "vr-mindful.png",
+            title: "Mindful Escape",
+            alt: "Nature-inspired virtual environment with leafy trees, stepping stones, wildlife imagery, beach scenery, and VR controllers.",
+            description: "A nature-inspired environment incorporating greenery, natural textures, wildlife, and scenic imagery to communicate tranquility and encourage mindful reflection."
+        }
+    };
+
+    const featuredImage = document.getElementById(
+        "vr-featured-image"
+    );
+
+    const featuredTitle = document.getElementById(
+        "vr-featured-title"
+    );
+
+    const featuredDescription = document.getElementById(
+        "vr-featured-description"
+    );
+
+    const thumbnails = document.querySelectorAll(
+        ".vr-thumbnail"
+    );
+
+    thumbnails.forEach(function(thumbnail) {
+
+        thumbnail.addEventListener("click", function() {
+
+            const environment =
+                vrEnvironments[thumbnail.dataset.environment];
+
+            if (!environment) return;
+
+            featuredImage.src = environment.image;
+            featuredImage.alt = environment.alt;
+            featuredTitle.textContent = environment.title;
+            featuredDescription.textContent =
+                environment.description;
+
+            thumbnails.forEach(function(item) {
+                item.setAttribute("aria-pressed", "false");
+            });
+
+            thumbnail.setAttribute("aria-pressed", "true");
+
+        });
+
+    });
+</script>
 
 </body>
 </html>
