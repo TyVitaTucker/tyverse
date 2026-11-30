@@ -1,324 +1,335 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="TYVERSE — The professional portfolio of TyVita Tucker.">
-<title>TYVERSE | TyVita Tucker</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-:root {
-  --background: #100d19;
-  --surface: #21182f;
-  --pink: #ff1493;
-  --lime: #d4ff00;
-  --purple: #8b5cf6;
-  --white: #ffffff;
-  --muted: #c9beda;
-}
+  <meta name="description" content="TYVERSE is the professional portfolio of TyVita Tucker, showcasing digital design, extended reality, digital transformation, cybersecurity, and marketing.">
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+  <meta name="theme-color" content="#100d19">
 
-html {
-  scroll-behavior: smooth;
-}
+  <title>TYVERSE | TyVita Tucker</title>
 
-body {
-  background: var(--background);
-  color: var(--white);
-  font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.6;
-}
-
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 20px;
-  padding: 24px 7%;
-  border-bottom: 1px solid #392c49;
-}
-
-.logo {
-  font-size: 30px;
-  font-weight: 900;
-  letter-spacing: -1px;
-}
-
-.pink { color: var(--pink); }
-.lime { color: var(--lime); }
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 25px;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: bold;
-}
-
-nav a:hover {
-  color: var(--lime);
-}
-
-a:focus-visible {
-  outline: 3px solid var(--lime);
-  outline-offset: 5px;
-}
-
-.hero {
-  padding: 100px 7%;
-  background: radial-gradient(
-    ellipse at top right,
-    #402064 0%,
-    #100d19 65%
-  );
-}
-
-.eyebrow {
-  color: var(--lime);
-  font-size: 13px;
-  letter-spacing: 3px;
-  font-weight: bold;
-  margin-bottom: 20px;
-}
-
-h1 {
-  font-size: clamp(42px, 7vw, 100px);
-  line-height: 1.05;
-  letter-spacing: -2px;
-  margin-bottom: 25px;
-}
-
-.hero p {
-  font-size: 20px;
-  color: var(--muted);
-  max-width: 750px;
-}
-
-.button {
-  display: inline-block;
-  background: var(--lime);
-  color: #100d19;
-  padding: 14px 26px;
-  margin-top: 30px;
-  text-decoration: none;
-  font-weight: bold;
-  border-radius: 5px;
-}
-
-section {
-  padding: 65px 7%;
-}
-
-h2 {
-  font-size: 36px;
-  margin-bottom: 20px;
-}
-
-.intro {
-  color: var(--muted);
-  max-width: 850px;
-  margin-bottom: 35px;
-}
-
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
-}
-
-.project-card {
-  background: var(--surface);
-  padding: 35px;
-  border: 1px solid #49365f;
-  border-radius: 12px;
-  transition: transform 0.25s, border-color 0.25s;
-}
-
-.project-card:hover {
-  transform: translateY(-5px);
-  border-color: var(--pink);
-}
-
-.number {
-  color: var(--lime);
-  font-size: 15px;
-  font-weight: bold;
-}
-
-.project-card h3 {
-  font-size: 30px;
-  margin: 10px 0;
-}
-
-.project-card p {
-  color: var(--muted);
-}
-
-#about {
-  background: #181122;
-}
-
-footer {
-  padding: 30px 7%;
-  border-top: 1px solid #392c49;
-  color: var(--muted);
-  font-size: 14px;
-}
-
-@media (max-width: 700px) {
-  .project-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .hero {
-    padding: 70px 7%;
-  }
-
-  nav {
-    gap: 15px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  .project-card {
-    transition: none;
-  }
-}
-</style>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+<a class="skip-link" href="#main-content">
+  Skip to main content
+</a>
+
+<!-- MAIN NAVIGATION -->
+
 <header>
-  <div class="logo">
+
+  <a class="logo" href="index.html" aria-label="TYVERSE Home">
     TY<span class="pink">VERSE</span><span class="lime">.</span>
-  </div>
+  </a>
 
   <nav aria-label="Main navigation">
-    <a href="#home">HOME</a>
-    <a href="#about">ABOUT</a>
+    <a href="index.html" aria-current="page">HOME</a>
+    <a href="about.html">ABOUT</a>
     <a href="#portfolio">PORTFOLIO</a>
+    <a href="resume.html">RÉSUMÉ</a>
+    <a href="contact.html">CONTACT</a>
   </nav>
+
 </header>
 
-<main>
+<main id="main-content">
+
+<!-- HERO SECTION -->
 
 <section class="hero" id="home">
-  <div class="eyebrow">
-    WELCOME TO MY CREATIVE UNIVERSE
+
+  <div class="hero-grid">
+
+    <div class="hero-content">
+
+      <div class="eyebrow">
+        Welcome to my creative universe
+      </div>
+
+      <h1>
+        I Dreamed It.<br>
+        <span class="pink">Then I Created It.</span>
+      </h1>
+
+      <p>
+        Creative Technologist. Strategic Leader.
+        Transformation Architect.
+      </p>
+
+      <div class="button-group">
+
+        <a class="button" href="#portfolio">
+          Explore My Work
+        </a>
+
+        <a class="button button-outline" href="about.html">
+          Get to Know Me
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- Professional portrait will be added here -->
+
   </div>
 
-  <h1>
-    I Dreamed It.<br>
-    <span class="pink">Then I Created It.</span>
-  </h1>
+</section>
 
-  <p>
-    Creative Technologist. Strategic Leader.
-    Transformation Architect.
+<!-- PROFESSIONAL INTRODUCTION -->
+
+<section class="section-dark">
+
+  <div class="eyebrow">
+    Beyond a single discipline
+  </div>
+
+  <h2>
+    I See Possibilities.
+    <span class="pink">I Create Solutions.</span>
+  </h2>
+
+  <p class="intro">
+    I exist at the intersection of creativity, technology,
+    business, and innovation. I am not confined to one
+    discipline, one medium, or one way of thinking.
+    Whether I am designing immersive experiences,
+    transforming business processes, exploring cloud
+    technologies, or developing visual communications,
+    my approach begins with curiosity and ends with
+    creating something purposeful.
   </p>
 
-  <a class="button" href="#portfolio">
-    Explore My Work
+  <a class="button button-outline" href="about.html">
+    Discover My Story
   </a>
+
 </section>
+
+<!-- FOUR PORTFOLIO DIMENSIONS -->
 
 <section id="portfolio">
 
-  <div class="eyebrow">ONE VISION. MULTIPLE DISCIPLINES.</div>
+  <div class="eyebrow">
+    Explore the TYVERSE
+  </div>
 
-  <h2>Explore the TYVERSE.</h2>
+  <h2>One Vision. Four Dimensions.</h2>
 
   <p class="intro">
-    My work exists at the intersection of creativity,
-    technology, strategy, and innovation.
-    Explore the different dimensions of what I create.
+    Different disciplines. Different possibilities.
+    One creative mind bringing them together.
+    Explore the four dimensions of my professional
+    and creative journey.
   </p>
 
-  <div class="project-grid">
+  <div class="category-grid">
 
-    <article class="project-card">
-      <span class="number">01 / DESIGN</span>
+    <!-- CREATE -->
+
+    <a class="category-card create" href="create.html">
+
+      <span class="number">
+        01 / DESIGN
+      </span>
+
       <h3>CREATE.</h3>
+
+      <h4>Where Dreams Become Experiences.</h4>
+
       <p>
         Web and digital design, extended reality,
-        game design, 3D modeling, and immersive experiences.
+        game design, 3D modeling, and immersive
+        experiences that bring imagination to life.
       </p>
-    </article>
 
-    <article class="project-card">
-      <span class="number">02 / INNOVATION</span>
+      <span class="card-link">
+        Explore Design Projects &rarr;
+      </span>
+
+    </a>
+
+    <!-- TRANSFORM -->
+
+    <a class="category-card transform" href="transform.html">
+
+      <span class="number">
+        02 / INNOVATION
+      </span>
+
       <h3>TRANSFORM.</h3>
+
+      <h4>To Break or Not Break, Still Improve.</h4>
+
       <p>
         Digital transformation, business intelligence,
-        process automation, and strategic solutions.
+        process automation, and strategic solutions
+        that challenge how organizations operate.
       </p>
-    </article>
 
-    <article class="project-card">
-      <span class="number">03 / TECHNOLOGY</span>
+      <span class="card-link">
+        Explore Transformation Projects &rarr;
+      </span>
+
+    </a>
+
+    <!-- PROTECT -->
+
+    <a class="category-card protect" href="protect.html">
+
+      <span class="number">
+        03 / TECHNOLOGY
+      </span>
+
       <h3>PROTECT.</h3>
-      <p>
-        Cybersecurity, cloud technologies,
-        security principles, and technical projects.
-      </p>
-    </article>
 
-    <article class="project-card">
-      <span class="number">04 / COMMUNICATION</span>
-      <h3>CONNECT.</h3>
+      <h4>Creativity, Meet Security.</h4>
+
       <p>
-        Marketing, visual communications,
-        branding, and audience engagement.
+        Cybersecurity, cloud technologies, and
+        technical solutions that consider the
+        importance of security in digital innovation.
       </p>
-    </article>
+
+      <span class="card-link">
+        Explore Technology Projects &rarr;
+      </span>
+
+    </a>
+
+    <!-- CONNECT -->
+
+    <a class="category-card connect" href="connect.html">
+
+      <span class="number">
+        04 / COMMUNICATION
+      </span>
+
+      <h3>CONNECT.</h3>
+
+      <h4>Creativity With a Purpose.</h4>
+
+      <p>
+        Marketing, visual communications, branding,
+        and audience engagement that turn ideas
+        into meaningful connections.
+      </p>
+
+      <span class="card-link">
+        Explore Marketing Projects &rarr;
+      </span>
+
+    </a>
 
   </div>
+
 </section>
 
-<section id="about">
-  <div class="eyebrow">THE MIND BEHIND THE TYVERSE</div>
+<!-- PROFESSIONAL IDENTITY -->
 
-  <h2>Meet TyVita Tucker.</h2>
+<section class="section-dark">
+
+  <div class="eyebrow">
+    What makes me different
+  </div>
+
+  <h2>
+    Business. Technology.
+    <span class="pink">People. Design.</span>
+  </h2>
 
   <p class="intro">
-    I am a multidisciplinary creative technologist
-    with a background in strategic operations,
-    digital transformation, and interactive design.
-    My work combines imagination with practical
-    solutions that serve a purpose.
+    My professional experience allows me to approach
+    design from more than a visual perspective.
+    I understand how people interact with technology,
+    how organizations function, and how creative
+    solutions can address real-world challenges.
+    I bring those perspectives together to create
+    experiences and solutions with intention.
   </p>
 
+  <div class="skills">
+
+    <span class="skill">Extended Reality</span>
+    <span class="skill">Web Design</span>
+    <span class="skill">Digital Transformation</span>
+    <span class="skill">Strategic Leadership</span>
+    <span class="skill">Process Automation</span>
+    <span class="skill">Cybersecurity</span>
+    <span class="skill">Marketing</span>
+    <span class="skill">Visual Communications</span>
+    <span class="skill">Business Intelligence</span>
+
+  </div>
+
+  <a class="button" href="resume.html">
+    Explore My Professional Experience
+  </a>
+
+</section>
+
+<!-- CONTACT CALL TO ACTION -->
+
+<section>
+
+  <div class="eyebrow">
+    Let's create something
+  </div>
+
+  <h2>
+    The possibilities don't end here<span class="pink">.</span>
+  </h2>
+
   <p class="intro">
-    I believe creativity should not be confined to
-    one discipline. My goal is to design experiences,
-    develop solutions, and create things that do not
-    exist yet.
+    I am interested in opportunities that allow me
+    to combine imagination, technology, strategic
+    thinking, and innovation to create meaningful
+    experiences and solutions.
   </p>
+
+  <a class="button" href="contact.html">
+    Let's Connect
+  </a>
+
 </section>
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
-  <strong>TYVERSE.</strong>
-  &copy; 2026 TyVita Tucker.
-  Imagine. Design. Transform.
+
+  <div class="footer-content">
+
+    <div>
+      <strong>
+        TY<span class="pink">VERSE</span><span class="lime">.</span>
+      </strong>
+
+      <p>
+        &copy; 2026 TyVita Tucker.
+        Imagine. Design. Transform.
+      </p>
+    </div>
+
+    <div class="footer-links">
+
+      <a href="about.html">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="resume.html">Résumé</a>
+      <a href="contact.html">Contact</a>
+
+    </div>
+
+  </div>
+
 </footer>
 
 </body>
