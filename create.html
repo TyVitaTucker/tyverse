@@ -416,6 +416,163 @@
             margin: 0;
         }
 
+        /* PROJECT 03: REFERENCE AND RECREATION */
+
+        .mug-showcase {
+            padding: 20px;
+        }
+
+        .mug-showcase-heading {
+            color: #ff1493;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .mug-featured {
+            border: 1px solid #594375;
+            border-radius: 10px;
+            overflow: hidden;
+            background: #383838;
+        }
+
+        .mug-featured img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .mug-featured-caption {
+            padding: 20px;
+            background: #100d19;
+        }
+
+        .mug-featured-caption strong {
+            display: block;
+            color: #ffffff;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .mug-featured-caption p {
+            color: var(--create-muted);
+            font-size: 14px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .mug-comparison {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 24px;
+        }
+
+        .mug-comparison-card {
+            background: #100d19;
+            border: 1px solid #594375;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .mug-comparison-card a {
+            display: block;
+            overflow: hidden;
+        }
+
+        .mug-comparison-card img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+
+        .mug-reference-image {
+            background: #ffffff;
+        }
+
+        .mug-render-image {
+            background: #383838;
+        }
+
+        .mug-comparison-card a:hover img {
+            transform: scale(1.05);
+        }
+
+        .mug-comparison-caption {
+            padding: 16px;
+        }
+
+        .mug-comparison-caption strong {
+            display: block;
+            color: #ffffff;
+            font-size: 16px;
+            margin-bottom: 6px;
+        }
+
+        .mug-comparison-caption p {
+            color: var(--create-muted);
+            font-size: 13px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .mug-original-label {
+            display: inline-block;
+            color: #d4ff00;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .mug-source-note {
+            color: var(--create-muted);
+            font-size: 12px;
+            line-height: 1.7;
+            margin-top: 18px;
+        }
+
+        .mug-process {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .mug-process-step {
+            background: #21182f;
+            border: 1px solid #594375;
+            border-radius: 8px;
+            padding: 16px;
+        }
+
+        .mug-process-number {
+            display: block;
+            color: #ff1493;
+            font-size: 24px;
+            font-weight: 900;
+            margin-bottom: 8px;
+        }
+
+        .mug-process-step strong {
+            display: block;
+            color: #ffffff;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .mug-process-step p {
+            color: var(--create-muted);
+            font-size: 13px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* SHARED NAVIGATION AND FOOTER */
+
         .create-next {
             padding: 65px 0;
             background: #191322;
@@ -458,9 +615,10 @@
         .create-nav a:focus-visible,
         .create-button:focus-visible,
         .create-breadcrumb a:focus-visible,
-        .vr-thumbnail:focus-visible {
+        .vr-thumbnail:focus-visible,
+        .mug-showcase a:focus-visible {
             outline: 3px solid #00d9ff;
-            outline-offset: 5px;
+            outline-offset: 4px;
         }
 
         .create-footer {
@@ -501,17 +659,25 @@
                 grid-template-columns: repeat(2, minmax(0, 1fr));
             }
 
-            .vr-gallery {
+            .vr-gallery,
+            .mug-showcase {
                 padding: 12px;
+            }
+
+            .mug-comparison,
+            .mug-process {
+                grid-template-columns: 1fr;
             }
         }
 
         @media (prefers-reduced-motion: reduce) {
-            .vr-thumbnail {
+            .vr-thumbnail,
+            .mug-comparison-card img {
                 transition: none;
             }
 
-            .vr-thumbnail:hover {
+            .vr-thumbnail:hover,
+            .mug-comparison-card a:hover img {
                 transform: none;
             }
         }
@@ -974,10 +1140,116 @@
 
             <div class="create-media">
 
-                <div class="create-placeholder">
-                    <span class="create-placeholder-number">03</span>
-                    <p>3D Coffee Cup</p>
-                    <p>Project media coming soon</p>
+                <div class="mug-showcase">
+
+                    <p class="mug-showcase-heading">
+                        From Inspiration to Execution
+                    </p>
+
+                    <figure class="mug-featured">
+
+                        <a
+                            href="coffee-mug-render.png"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="View the full-size Sunny Side Up Blender render">
+
+                            <img
+                                src="coffee-mug-render.png"
+                                alt="Original Blender render of a yellow coffee mug with a white fried egg design, yellow yolk, and curved open-ended handle against a dark gray background."
+                                loading="lazy">
+
+                        </a>
+
+                        <figcaption class="mug-featured-caption">
+
+                            <span class="mug-original-label">
+                                ORIGINAL 3D MODEL
+                            </span>
+
+                            <strong>Sunny Side Up</strong>
+
+                            <p>
+                                A digital recreation of an everyday
+                                object with an unconventional shape
+                                and a playful personality.
+                            </p>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <div class="mug-comparison">
+
+                        <figure class="mug-comparison-card">
+
+                            <a
+                                href="coffee-mug-reference.png"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="View the full-size original reference image">
+
+                                <img
+                                    class="mug-reference-image"
+                                    src="coffee-mug-reference.png"
+                                    alt="World Market yellow ceramic coffee mug with a fried egg decoration and curved open-ended handle."
+                                    loading="lazy">
+
+                            </a>
+
+                            <figcaption class="mug-comparison-caption">
+
+                                <strong>The Inspiration</strong>
+
+                                <p>
+                                    Original World Market product
+                                    used as a visual reference.
+                                </p>
+
+                            </figcaption>
+
+                        </figure>
+
+                        <figure class="mug-comparison-card">
+
+                            <a
+                                href="coffee-mug-render.png"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="View the full-size recreated 3D model">
+
+                                <img
+                                    class="mug-render-image"
+                                    src="coffee-mug-render.png"
+                                    alt="TyVita Tucker's digital recreation of the yellow fried egg coffee mug modeled and rendered in Blender."
+                                    loading="lazy">
+
+                            </a>
+
+                            <figcaption class="mug-comparison-caption">
+
+                                <strong>My Recreation</strong>
+
+                                <p>
+                                    Independently modeled,
+                                    textured, and rendered
+                                    using Blender.
+                                </p>
+
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <p class="mug-source-note">
+                        Select either image to view it at full size.
+                        The original product reference is credited
+                        to World Market and is presented for academic
+                        design comparison. The digital recreation
+                        is my own modeling work.
+                    </p>
+
                 </div>
 
             </div>
@@ -985,10 +1257,12 @@
             <div>
 
                 <p class="create-label">
-                    Project 03 / 3D Modeling
+                    Project 03 / Three-Dimensional Modeling
                 </p>
 
-                <h2>3D Coffee Cup</h2>
+                <h2>Sunny Side Up<span class="create-pink">.</span></h2>
+
+                <h3>From Reality to Render</h3>
 
                 <dl class="create-meta">
 
@@ -999,7 +1273,7 @@
 
                     <div>
                         <dt>Media</dt>
-                        <dd>Three-Dimensional Model</dd>
+                        <dd>3D Model &amp; Digital Render</dd>
                     </div>
 
                     <div>
@@ -1012,16 +1286,124 @@
                         <dd>Blender</dd>
                     </div>
 
+                    <div>
+                        <dt>Role</dt>
+                        <dd>3D Modeler &amp; Designer</dd>
+                    </div>
+
+                    <div>
+                        <dt>Project Type</dt>
+                        <dd>Academic</dd>
+                    </div>
+
                 </dl>
 
                 <h3>About the Project</h3>
 
                 <p class="create-project-description">
-                    A three-dimensional modeling project
-                    exploring the transformation of an
-                    everyday physical object into a
-                    digital representation.
+                    Sunny Side Up is a three-dimensional
+                    modeling project inspired by a playful
+                    yellow coffee mug featuring a fried egg
+                    design from World Market. My objective
+                    was to translate a physical object into
+                    a recognizable digital representation
+                    while preserving its distinctive shape,
+                    color, and personality.
                 </p>
+
+                <p class="create-project-description">
+                    Using Blender, I modeled the interior
+                    and exterior of the mug, manipulated
+                    a torus to recreate its unconventional
+                    handle, and experimented with vertices,
+                    edges, faces, beveling, modifiers,
+                    and textures. The project challenged
+                    me to move beyond basic geometric shapes
+                    and develop greater control over mesh
+                    geometry and object proportions.
+                </p>
+
+                <p class="create-project-description">
+                    Through its playful aesthetic, the model
+                    communicates how everyday objects can
+                    become opportunities for creative expression.
+                    This project demonstrates my adaptability,
+                    attention to detail, independent learning,
+                    and ability to transform visual references
+                    into three-dimensional digital assets.
+                </p>
+
+                <h3>The Creative Process</h3>
+
+                <div class="mug-process">
+
+                    <div class="mug-process-step">
+
+                        <span class="mug-process-number">01</span>
+
+                        <strong>Observe</strong>
+
+                        <p>
+                            Evaluate the reference object's
+                            proportions, colors, silhouette,
+                            and distinctive handle.
+                        </p>
+
+                    </div>
+
+                    <div class="mug-process-step">
+
+                        <span class="mug-process-number">02</span>
+
+                        <strong>Construct</strong>
+
+                        <p>
+                            Build the interior and exterior
+                            geometry of the mug and shape
+                            the handle using a torus.
+                        </p>
+
+                    </div>
+
+                    <div class="mug-process-step">
+
+                        <span class="mug-process-number">03</span>
+
+                        <strong>Refine</strong>
+
+                        <p>
+                            Manipulate vertices, edges,
+                            and faces while experimenting
+                            with beveling and modifiers.
+                        </p>
+
+                    </div>
+
+                    <div class="mug-process-step">
+
+                        <span class="mug-process-number">04</span>
+
+                        <strong>Bring It to Life</strong>
+
+                        <p>
+                            Apply colors and textures to
+                            communicate the playful character
+                            of the original object.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="create-tags">
+                    <span class="create-tag">Blender</span>
+                    <span class="create-tag">Mesh Modeling</span>
+                    <span class="create-tag">Geometry Manipulation</span>
+                    <span class="create-tag">Beveling</span>
+                    <span class="create-tag">Modifiers</span>
+                    <span class="create-tag">Texture Application</span>
+                    <span class="create-tag">3D Rendering</span>
+                </div>
 
             </div>
 
