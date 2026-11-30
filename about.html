@@ -1,0 +1,483 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet TyVita Tucker, creative technologist, strategic leader, and transformation architect.">
+    <title>About | TYVERSE</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .about-wrap {
+            width: 86%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .about-section {
+            padding: 80px 0;
+        }
+
+        .about-hero {
+            padding: 90px 0;
+            background: radial-gradient(
+                ellipse at top right,
+                #382052,
+                #100d19 70%
+            );
+        }
+
+        .about-label {
+            color: #d4ff00;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 22px;
+        }
+
+        .about-hero h1 {
+            font-size: clamp(36px, 5vw, 72px);
+            line-height: 1.12;
+            margin-bottom: 28px;
+        }
+
+        .about-section h2 {
+            font-size: clamp(28px, 3vw, 46px);
+            margin-bottom: 24px;
+        }
+
+        .about-pink {
+            color: #ff1493;
+        }
+
+        .about-copy {
+            color: #c9beda;
+            font-size: 18px;
+            line-height: 1.85;
+            max-width: 1050px;
+            margin-bottom: 24px;
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-top: 45px;
+        }
+
+        .about-stat {
+            background: #21182f;
+            border: 1px solid #594375;
+            border-top: 3px solid #ff1493;
+            border-radius: 12px;
+            padding: 28px 20px;
+        }
+
+        .about-stat strong {
+            display: block;
+            font-size: 42px;
+            color: #d4ff00;
+            margin-bottom: 10px;
+        }
+
+        .about-stat span {
+            color: #ffffff;
+            font-size: 16px;
+        }
+
+        .about-alternate {
+            background: #191322;
+        }
+
+        .honors-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .honor-card {
+            padding: 28px;
+            border: 1px solid #594375;
+            border-radius: 12px;
+            background: #21182f;
+        }
+
+        .honor-card h3 {
+            color: #ffffff;
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .honor-card p {
+            color: #c9beda;
+            line-height: 1.7;
+        }
+
+        .about-button {
+            display: inline-block;
+            padding: 18px 30px;
+            background: #d4ff00;
+            color: #100d19;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        .about-button:hover {
+            background: #ffffff;
+            color: #100d19;
+        }
+
+        .about-button:focus-visible,
+        .about-nav a:focus-visible {
+            outline: 3px solid #00d9ff;
+            outline-offset: 5px;
+        }
+
+        .about-header {
+            background: #100d19;
+            border-bottom: 1px solid #594375;
+            padding: 28px 0;
+        }
+
+        .about-header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .about-logo {
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        .about-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .about-nav a {
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .about-nav a:hover,
+        .about-nav a[aria-current="page"] {
+            color: #d4ff00;
+        }
+
+        .about-footer {
+            border-top: 1px solid #594375;
+            padding: 28px 0;
+            color: #c9beda;
+            font-size: 14px;
+        }
+
+        @media (max-width: 850px) {
+            .about-stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 550px) {
+            .about-section,
+            .about-hero {
+                padding: 50px 0;
+            }
+
+            .honors-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-nav {
+                gap: 14px;
+            }
+
+            .about-copy {
+                font-size: 16px;
+            }
+
+            .about-stat strong {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="about-header">
+    <div class="about-wrap about-header-inner">
+
+        <a class="about-logo" href="index.html">
+            TY<span style="color:#ff1493;">VERSE</span><span style="color:#d4ff00;">.</span>
+        </a>
+
+        <nav class="about-nav" aria-label="Main navigation">
+            <a href="index.html">HOME</a>
+            <a href="about.html" aria-current="page">ABOUT</a>
+            <a href="portfolio.html">PORTFOLIO</a>
+            <a href="resume.html">RÉSUMÉ</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+    <section class="about-hero">
+        <div class="about-wrap">
+
+            <p class="about-label">The Mind Behind the TYVERSE</p>
+
+            <h1>
+                More Than a Designer.<br>
+                <span class="about-pink">
+                    More Than a Technologist.
+                </span>
+            </h1>
+
+            <p class="about-copy">
+                I am TyVita Tucker, a creative technologist,
+                strategic leader, and transformation architect.
+                I am a creator, a strategist, and a problem
+                solver who refuses to be confined to a single
+                discipline.
+            </p>
+
+            <p class="about-copy">
+                My curiosity has never allowed me to settle
+                for knowing just one thing. I want to understand
+                how things work, why they work, and how they
+                can work better. Sometimes that means improving
+                what already exists. Other times, it means
+                creating something that does not exist yet.
+            </p>
+
+            <div class="about-stats">
+
+                <div class="about-stat">
+                    <strong>4.0</strong>
+                    <span>Academic GPA</span>
+                </div>
+
+                <div class="about-stat">
+                    <strong>4</strong>
+                    <span>Honor Societies</span>
+                </div>
+
+                <div class="about-stat">
+                    <strong>16+</strong>
+                    <span>Years of Federal Experience</span>
+                </div>
+
+                <div class="about-stat">
+                    <strong>2026</strong>
+                    <span>Graduating Class</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about-section about-alternate">
+        <div class="about-wrap">
+
+            <p class="about-label">My Professional Journey</p>
+
+            <h2>
+                Experience Meets
+                <span class="about-pink">Imagination.</span>
+            </h2>
+
+            <p class="about-copy">
+                My professional journey began in federal
+                operations, where I developed an understanding
+                of how people, processes, and technology
+                influence the way organizations function.
+                Throughout my career, I have contributed to
+                organizational development, strategic
+                communications, accessibility, process
+                improvement, and digital transformation.
+            </p>
+
+            <p class="about-copy">
+                My experience has taught me that innovation
+                is not always about introducing something new.
+                Sometimes the greatest opportunity is hidden
+                within an existing process that no one has
+                stopped to question. I enjoy identifying those
+                opportunities and transforming them into
+                practical solutions.
+            </p>
+
+            <p class="about-copy">
+                From developing automated workflows and
+                interactive dashboards to designing immersive
+                environments and visual communications,
+                I approach each challenge with a combination
+                of creativity, strategy, and intention.
+            </p>
+
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="about-wrap">
+
+            <p class="about-label">My Academic Journey</p>
+
+            <h2>
+                Curiosity Became
+                <span class="about-pink">Capability.</span>
+            </h2>
+
+            <p class="about-copy">
+                In Fall 2024, I began pursuing my Bachelor
+                of Science in Web and Digital Design at the
+                University of Maryland Global Campus, with
+                a concentration in Extended Reality and a
+                minor in Cybersecurity.
+            </p>
+
+            <p class="about-copy">
+                I initially thought I wanted to become a game
+                developer. However, I found myself drawn to
+                extended reality because it allowed me to
+                explore possibilities beyond traditional
+                gaming. Virtual reality, augmented reality,
+                3D modeling, and virtual world-building
+                introduced me to new ways of creating
+                experiences and communicating ideas.
+            </p>
+
+            <p class="about-copy">
+                My academic journey has expanded my creative
+                and technical capabilities while reinforcing
+                something I have always believed: knowledge
+                should not be limited to one discipline.
+                Understanding multiple technologies and
+                design practices gives me more opportunities
+                to approach problems differently.
+            </p>
+
+        </div>
+    </section>
+
+    <section class="about-section about-alternate">
+        <div class="about-wrap">
+
+            <p class="about-label">Academic Excellence</p>
+
+            <h2 class="about-pink">Summa Cum Laude</h2>
+
+            <p class="about-copy">
+                My academic accomplishments reflect my
+                commitment to learning, leadership, and
+                personal growth.
+            </p>
+
+            <div class="honors-grid">
+
+                <article class="honor-card">
+                    <h3>Phi Kappa Phi</h3>
+                    <p>Multidisciplinary academic excellence.</p>
+                </article>
+
+                <article class="honor-card">
+                    <h3>Alpha Sigma Lambda</h3>
+                    <p>Academic achievement among adult learners.</p>
+                </article>
+
+                <article class="honor-card">
+                    <h3>Upsilon Pi Epsilon</h3>
+                    <p>Academic excellence in computing and information disciplines.</p>
+                </article>
+
+                <article class="honor-card">
+                    <h3>National Society of Leadership and Success</h3>
+                    <p>Leadership development and personal achievement.</p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="about-wrap">
+
+            <p class="about-label">My Career Goals</p>
+
+            <h2>
+                Designing What
+                <span class="about-pink">Doesn't Exist Yet.</span>
+            </h2>
+
+            <p class="about-copy">
+                My goal is to design experiences that do not
+                exist and will outlive me. I am particularly
+                interested in developing multiplayer extended
+                reality experiences that businesses can use
+                for training, collaboration, customer
+                engagement, and virtual events.
+            </p>
+
+            <p class="about-copy">
+                Emerging technologies such as spatial
+                computing, artificial intelligence, mixed
+                reality, and cloud-based immersive platforms
+                present opportunities to rethink how people
+                interact with digital environments. I want
+                to explore how these technologies can be
+                combined to create experiences that are
+                engaging, accessible, secure, and purposeful.
+            </p>
+
+            <p class="about-copy">
+                By combining human-centered design,
+                interactive storytelling, game design
+                principles, cybersecurity awareness, and
+                strategic leadership, I intend to contribute
+                to the evolution of immersive technology
+                beyond entertainment and into meaningful
+                business applications.
+            </p>
+
+            <p class="about-copy">
+                I do not want to simply participate in the
+                future of technology. I want to help create it.
+            </p>
+
+            <a class="about-button" href="portfolio.html">
+                Explore My Work
+            </a>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="about-footer">
+    <div class="about-wrap">
+        TYVERSE. &copy; 2026 TyVita Tucker.
+        Imagine. Design. Transform.
+    </div>
+</footer>
+
+</body>
+</html>
