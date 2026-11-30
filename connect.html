@@ -1,0 +1,945 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore TyVita Tucker's multimedia design, digital marketing, web design, storytelling, and community engagement projects.">
+
+    <title>CONNECT. | TYVERSE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        :root {
+            --connect-accent: #00d9ff;
+            --connect-background: #100d19;
+            --connect-surface: #21182f;
+            --connect-muted: #c9beda;
+        }
+
+        .connect-wrap {
+            width: 86%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .connect-header {
+            background: #100d19;
+            border-bottom: 1px solid #594375;
+            padding: 28px 0;
+        }
+
+        .connect-header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .connect-logo {
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        .connect-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .connect-nav a {
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .connect-nav a:hover {
+            color: #d4ff00;
+        }
+
+        .connect-hero {
+            padding: 85px 0;
+            background: radial-gradient(
+                ellipse at top right,
+                #12465c,
+                #100d19 70%
+            );
+        }
+
+        .connect-label {
+            color: var(--connect-accent);
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        .connect-hero h1 {
+            font-size: clamp(42px, 10vw, 135px);
+            line-height: 1.1;
+            margin-bottom: 20px;
+            overflow-wrap: anywhere;
+        }
+
+        .connect-hero h2 {
+            font-size: clamp(25px, 4vw, 45px);
+            margin-bottom: 24px;
+        }
+
+        .connect-cyan {
+            color: var(--connect-accent);
+        }
+
+        .connect-copy {
+            color: var(--connect-muted);
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 1050px;
+            margin-bottom: 24px;
+        }
+
+        .connect-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .connect-tag {
+            border: 1px solid var(--connect-accent);
+            border-radius: 30px;
+            padding: 10px 18px;
+            font-size: 14px;
+            color: #ffffff;
+        }
+
+        .connect-breadcrumb {
+            padding: 25px 0;
+            font-size: 14px;
+            color: var(--connect-muted);
+        }
+
+        .connect-breadcrumb a {
+            color: #d4ff00;
+            text-decoration: none;
+        }
+
+        .connect-section {
+            padding: 65px 0;
+            border-bottom: 1px solid #594375;
+        }
+
+        .connect-alternate {
+            background: #191322;
+        }
+
+        .connect-project-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            align-items: start;
+            gap: 50px;
+        }
+
+        .connect-video-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
+            align-items: center;
+            gap: 65px;
+        }
+
+        .connect-media {
+            background: var(--connect-surface);
+            border: 1px solid #594375;
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        .connect-video {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 9 / 16;
+            background: #100d19;
+            border: 1px solid var(--connect-accent);
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(0, 217, 255, 0.15);
+        }
+
+        .connect-video iframe {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            border: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .connect-video-caption {
+            margin-top: 16px;
+            font-size: 14px;
+            color: var(--connect-muted);
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        .connect-video-caption a {
+            color: var(--connect-accent);
+        }
+
+        .connect-placeholder {
+            aspect-ratio: 4 / 3;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 30px;
+            background: radial-gradient(
+                ellipse at center,
+                #17465b,
+                #21182f 75%
+            );
+        }
+
+        .connect-placeholder-number {
+            font-size: 80px;
+            font-weight: 900;
+            color: var(--connect-accent);
+        }
+
+        .connect-placeholder p {
+            color: var(--connect-muted);
+            font-size: 16px;
+            line-height: 1.6;
+            margin-top: 15px;
+        }
+
+        .connect-media img,
+        .connect-media video {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .connect-section h2 {
+            font-size: clamp(28px, 4vw, 45px);
+            line-height: 1.2;
+            margin-bottom: 24px;
+            overflow-wrap: anywhere;
+        }
+
+        .connect-section h3 {
+            font-size: 20px;
+            color: #ffffff;
+            margin-top: 24px;
+            margin-bottom: 15px;
+        }
+
+        .connect-description {
+            color: var(--connect-muted);
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .connect-meta {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 25px 0;
+            padding: 24px 0;
+            border-top: 1px solid #594375;
+            border-bottom: 1px solid #594375;
+        }
+
+        .connect-meta dt {
+            color: var(--connect-accent);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .connect-meta dd {
+            color: #ffffff;
+            font-size: 15px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .connect-card-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 35px;
+        }
+
+        .connect-card {
+            background: var(--connect-surface);
+            border: 1px solid #594375;
+            border-top: 3px solid var(--connect-accent);
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        .connect-card-label {
+            color: var(--connect-accent);
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 18px;
+        }
+
+        .connect-card h3 {
+            font-size: 24px;
+            line-height: 1.3;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .connect-card p {
+            color: var(--connect-muted);
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .connect-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .connect-button {
+            display: inline-block;
+            padding: 17px 26px;
+            background: #d4ff00;
+            color: #100d19;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .connect-button-secondary {
+            background: transparent;
+            color: #ffffff;
+            border: 1px solid #8b5cf6;
+        }
+
+        .connect-button:hover {
+            background: #ffffff;
+            color: #100d19;
+        }
+
+        .connect-nav a:focus-visible,
+        .connect-button:focus-visible,
+        .connect-breadcrumb a:focus-visible,
+        .connect-video-caption a:focus-visible,
+        .connect-video iframe:focus-visible {
+            outline: 3px solid #00d9ff;
+            outline-offset: 5px;
+        }
+
+        .connect-dimensions {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+            margin-top: 35px;
+        }
+
+        .connect-dimension {
+            display: block;
+            padding: 24px 18px;
+            border: 1px solid #594375;
+            border-radius: 10px;
+            background: #21182f;
+            text-decoration: none;
+            font-size: clamp(16px, 2vw, 24px);
+            font-weight: 900;
+            text-align: center;
+            overflow-wrap: anywhere;
+        }
+
+        .connect-dimension:hover {
+            border-color: currentColor;
+        }
+
+        .connect-dimension:focus-visible {
+            outline: 3px solid #ffffff;
+            outline-offset: 5px;
+        }
+
+        .connect-footer {
+            border-top: 1px solid #594375;
+            padding: 28px 0;
+            color: var(--connect-muted);
+            font-size: 14px;
+        }
+
+        @media (max-width: 850px) {
+
+            .connect-project-grid,
+            .connect-video-grid,
+            .connect-card-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .connect-video-container {
+                width: 100%;
+                max-width: 400px;
+                margin: 0 auto;
+            }
+
+            .connect-dimensions {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .connect-section,
+            .connect-hero {
+                padding: 45px 0;
+            }
+
+            .connect-nav {
+                gap: 14px;
+            }
+
+        }
+
+        @media (max-width: 450px) {
+
+            .connect-meta {
+                grid-template-columns: 1fr;
+            }
+
+            .connect-copy,
+            .connect-description {
+                font-size: 16px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header class="connect-header">
+
+    <div class="connect-wrap connect-header-inner">
+
+        <a class="connect-logo" href="index.html">
+            TY<span style="color:#ff1493;">VERSE</span><span style="color:#d4ff00;">.</span>
+        </a>
+
+        <nav class="connect-nav" aria-label="Main navigation">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="portfolio.html">PORTFOLIO</a>
+            <a href="resume.html">RÉSUMÉ</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+
+    <section class="connect-hero">
+
+        <div class="connect-wrap">
+
+            <p class="connect-label">
+                04 / The Communication Dimension
+            </p>
+
+            <h1>
+                CONNECT<span class="connect-cyan">.</span>
+            </h1>
+
+            <h2>Creativity With a Purpose.</h2>
+
+            <p class="connect-copy">
+                Creating something is one thing.
+                Creating something that resonates
+                with people is another.
+            </p>
+
+            <p class="connect-copy">
+                I use digital media, visual storytelling,
+                technology, and strategic communication
+                to connect ideas with audiences,
+                organizations with communities,
+                and information with the people
+                who need it.
+            </p>
+
+            <div class="connect-tags">
+
+                <span class="connect-tag">
+                    Digital Marketing
+                </span>
+
+                <span class="connect-tag">
+                    Multimedia Design
+                </span>
+
+                <span class="connect-tag">
+                    Visual Storytelling
+                </span>
+
+                <span class="connect-tag">
+                    Web Design
+                </span>
+
+                <span class="connect-tag">
+                    Strategic Communication
+                </span>
+
+                <span class="connect-tag">
+                    Community Engagement
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <div class="connect-wrap connect-breadcrumb">
+
+        <a href="portfolio.html">Portfolio</a>
+        / CONNECT.
+
+    </div>
+
+    <!-- PROJECT 09: RAM MARKETING VIDEO -->
+
+    <section class="connect-section" id="project-09">
+
+        <div class="connect-wrap connect-video-grid">
+
+            <div class="connect-video-container">
+
+                <div class="connect-video">
+
+                    <iframe
+                        loading="lazy"
+                        title="Show Us Your Ram automotive marketing video by TyVita Tucker"
+                        src="https://www.canva.com/design/DAG03bIcLjc/iJNKG8ByTgxJ-tk-ogsAuQ/watch?embed"
+                        allowfullscreen="allowfullscreen"
+                        allow="fullscreen">
+                    </iframe>
+
+                </div>
+
+                <p class="connect-video-caption">
+
+                    <a href="https://www.canva.com/design/DAG03bIcLjc/iJNKG8ByTgxJ-tk-ogsAuQ/watch?utm_content=DAG03bIcLjc&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        #ShowUsYourRam
+
+                    </a>
+
+                    by TyVita Tucker
+
+                </p>
+
+            </div>
+
+            <div>
+
+                <p class="connect-label">
+                    Project 09 / Digital Marketing
+                </p>
+
+                <h2>
+                    #ShowUsYour<span class="connect-cyan">Ram</span>
+                </h2>
+
+                <p class="connect-copy">
+                    Automotive Marketing &amp;
+                    Multimedia Storytelling
+                </p>
+
+                <dl class="connect-meta">
+
+                    <div>
+                        <dt>Media</dt>
+                        <dd>Digital Marketing Video</dd>
+                    </div>
+
+                    <div>
+                        <dt>Format</dt>
+                        <dd>Vertical Video / 9:16</dd>
+                    </div>
+
+                    <div>
+                        <dt>Creator</dt>
+                        <dd>TyVita Tucker</dd>
+                    </div>
+
+                    <div>
+                        <dt>Platform</dt>
+                        <dd>Canva</dd>
+                    </div>
+
+                </dl>
+
+                <h3>About the Project</h3>
+
+                <p class="connect-description">
+                    #ShowUsYourRam is a multimedia
+                    marketing project that explores
+                    automotive identity, visual
+                    storytelling, and audience engagement
+                    through digital video.
+                </p>
+
+                <h3>Communication Objective</h3>
+
+                <p class="connect-description">
+                    The project explores how digital
+                    media can communicate an identity
+                    and encourage audiences to connect
+                    with a message through visual
+                    storytelling.
+                </p>
+
+                <!-- Add confirmed year, course information
+                     and final project synopsis later. -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECT 10: PTSO WEBSITE -->
+
+    <section class="connect-section connect-alternate"
+             id="project-10">
+
+        <div class="connect-wrap connect-project-grid">
+
+            <div>
+
+                <div class="connect-media">
+
+                    <!-- Replace with actual website screenshots -->
+
+                    <div class="connect-placeholder">
+
+                        <span class="connect-placeholder-number">
+                            10
+                        </span>
+
+                        <p>Benjamin Tasker Middle School PTSO</p>
+
+                        <p>Website showcase coming soon</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div>
+
+                <p class="connect-label">
+                    Project 10 / Community Engagement
+                </p>
+
+                <h2>
+                    Connecting a
+                    <span class="connect-cyan">
+                        Community.
+                    </span>
+                </h2>
+
+                <dl class="connect-meta">
+
+                    <div>
+                        <dt>Year</dt>
+                        <dd>2026</dd>
+                    </div>
+
+                    <div>
+                        <dt>Media</dt>
+                        <dd>Website and Digital Communications</dd>
+                    </div>
+
+                    <div>
+                        <dt>Role</dt>
+                        <dd>PTSO President and Website Contributor</dd>
+                    </div>
+
+                    <div>
+                        <dt>Platform</dt>
+                        <dd>WordPress</dd>
+                    </div>
+
+                </dl>
+
+                <h3>The Opportunity</h3>
+
+                <p class="connect-description">
+                    Effective community engagement begins
+                    with accessible information.
+                    Families, educators, students, and
+                    community partners benefit from
+                    having a centralized digital space
+                    where they can find resources,
+                    discover upcoming events, and
+                    identify opportunities to participate.
+                </p>
+
+                <h3>My Contribution</h3>
+
+                <p class="connect-description">
+                    As President of the Benjamin Tasker
+                    Middle School Parent Teacher Student
+                    Organization, I contribute to the
+                    organization's digital presence
+                    through website development and
+                    updates, visual communications,
+                    event promotion, and community
+                    engagement initiatives.
+                </p>
+
+                <h3>Communication Objective</h3>
+
+                <p class="connect-description">
+                    My approach combines design,
+                    organization, accessibility, and
+                    strategic communication to make
+                    information easier to discover
+                    and encourage meaningful community
+                    participation.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- COMMUNICATION PHILOSOPHY -->
+
+    <section class="connect-section">
+
+        <div class="connect-wrap">
+
+            <p class="connect-label">
+                My Communication Philosophy
+            </p>
+
+            <h2>
+                Make It Mean
+                <span class="connect-cyan">
+                    Something.
+                </span>
+            </h2>
+
+            <p class="connect-copy">
+                Communication is not simply the
+                distribution of information. It is
+                the intentional design of a message,
+                an experience, or an opportunity
+                for people to connect.
+            </p>
+
+            <div class="connect-card-grid">
+
+                <article class="connect-card">
+
+                    <p class="connect-card-label">
+                        01 / AUDIENCE
+                    </p>
+
+                    <h3>Know Your People.</h3>
+
+                    <p>
+                        Understand who the audience is,
+                        what matters to them, and how
+                        they interact with information
+                        before developing the message.
+                    </p>
+
+                </article>
+
+                <article class="connect-card">
+
+                    <p class="connect-card-label">
+                        02 / MESSAGE
+                    </p>
+
+                    <h3>Design With Purpose.</h3>
+
+                    <p>
+                        Use visual design, storytelling,
+                        accessible content, and the
+                        appropriate technology to
+                        communicate ideas with clarity
+                        and intention.
+                    </p>
+
+                </article>
+
+                <article class="connect-card">
+
+                    <p class="connect-card-label">
+                        03 / IMPACT
+                    </p>
+
+                    <h3>Create a Connection.</h3>
+
+                    <p>
+                        Move beyond simply delivering
+                        information by creating meaningful
+                        opportunities for engagement,
+                        participation, and shared experiences.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ALL FOUR DIMENSIONS -->
+
+    <section class="connect-section connect-alternate">
+
+        <div class="connect-wrap">
+
+            <p class="connect-label">
+                The TYVERSE Experience
+            </p>
+
+            <h2>
+                Four Dimensions.
+                <span class="connect-cyan">
+                    One Creative Universe.
+                </span>
+            </h2>
+
+            <p class="connect-copy">
+                Design. Innovation. Technology.
+                Communication. These are not separate
+                identities. They are interconnected
+                dimensions of how I think, create,
+                lead, and solve problems.
+            </p>
+
+            <div class="connect-dimensions">
+
+                <a class="connect-dimension"
+                   href="create.html"
+                   style="color:#ff1493;">
+                    CREATE.
+                </a>
+
+                <a class="connect-dimension"
+                   href="transform.html"
+                   style="color:#00ed88;">
+                    TRANSFORM.
+                </a>
+
+                <a class="connect-dimension"
+                   href="protect.html"
+                   style="color:#cc66ff;">
+                    PROTECT.
+                </a>
+
+                <a class="connect-dimension"
+                   href="connect.html"
+                   style="color:#00d9ff;"
+                   aria-current="page">
+                    CONNECT.
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FINAL CALL TO ACTION -->
+
+    <section class="connect-section">
+
+        <div class="connect-wrap">
+
+            <p class="connect-label">
+                Beyond the Portfolio
+            </p>
+
+            <h2>
+                Imagine What We
+                <span class="connect-cyan">
+                    Could Create.
+                </span>
+            </h2>
+
+            <p class="connect-copy">
+                I want to design experiences that
+                do not exist and will outlive me.
+                This portfolio represents where
+                I have been, what I have created,
+                and the possibilities I continue
+                to explore.
+            </p>
+
+            <div class="connect-buttons">
+
+                <a class="connect-button"
+                   href="resume.html">
+                    Explore My Professional Experience &rarr;
+                </a>
+
+                <a class="connect-button connect-button-secondary"
+                   href="contact.html">
+                    Let's Connect
+                </a>
+
+                <a class="connect-button connect-button-secondary"
+                   href="portfolio.html">
+                    Back to Portfolio
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="connect-footer">
+
+    <div class="connect-wrap">
+        TYVERSE. &copy; 2026 TyVita Tucker.
+        Imagine. Design. Transform.
+    </div>
+
+</footer>
+
+</body>
+</html>
