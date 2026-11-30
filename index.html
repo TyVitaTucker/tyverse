@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TYVERSE — The professional portfolio of TyVita Tucker.">
+<title>TYVERSE | TyVita Tucker</title>
+
+<style>
+:root {
+  --background: #100d19;
+  --surface: #21182f;
+  --pink: #ff1493;
+  --lime: #d4ff00;
+  --purple: #8b5cf6;
+  --white: #ffffff;
+  --muted: #c9beda;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--white);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 24px 7%;
+  border-bottom: 1px solid #392c49;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.pink { color: var(--pink); }
+.lime { color: var(--lime); }
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--lime);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--lime);
+  outline-offset: 5px;
+}
+
+.hero {
+  padding: 100px 7%;
+  background: radial-gradient(
+    ellipse at top right,
+    #402064 0%,
+    #100d19 65%
+  );
+}
+
+.eyebrow {
+  color: var(--lime);
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: clamp(42px, 7vw, 100px);
+  line-height: 1.05;
+  letter-spacing: -2px;
+  margin-bottom: 25px;
+}
+
+.hero p {
+  font-size: 20px;
+  color: var(--muted);
+  max-width: 750px;
+}
+
+.button {
+  display: inline-block;
+  background: var(--lime);
+  color: #100d19;
+  padding: 14px 26px;
+  margin-top: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+section {
+  padding: 65px 7%;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.intro {
+  color: var(--muted);
+  max-width: 850px;
+  margin-bottom: 35px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.project-card {
+  background: var(--surface);
+  padding: 35px;
+  border: 1px solid #49365f;
+  border-radius: 12px;
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--pink);
+}
+
+.number {
+  color: var(--lime);
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.project-card h3 {
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+.project-card p {
+  color: var(--muted);
+}
+
+#about {
+  background: #181122;
+}
+
+footer {
+  padding: 30px 7%;
+  border-top: 1px solid #392c49;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 70px 7%;
+  }
+
+  nav {
+    gap: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .project-card {
+    transition: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    TY<span class="pink">VERSE</span><span class="lime">.</span>
+  </div>
+
+  <nav aria-label="Main navigation">
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#portfolio">PORTFOLIO</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="eyebrow">
+    WELCOME TO MY CREATIVE UNIVERSE
+  </div>
+
+  <h1>
+    I Dreamed It.<br>
+    <span class="pink">Then I Created It.</span>
+  </h1>
+
+  <p>
+    Creative Technologist. Strategic Leader.
+    Transformation Architect.
+  </p>
+
+  <a class="button" href="#portfolio">
+    Explore My Work
+  </a>
+</section>
+
+<section id="portfolio">
+
+  <div class="eyebrow">ONE VISION. MULTIPLE DISCIPLINES.</div>
+
+  <h2>Explore the TYVERSE.</h2>
+
+  <p class="intro">
+    My work exists at the intersection of creativity,
+    technology, strategy, and innovation.
+    Explore the different dimensions of what I create.
+  </p>
+
+  <div class="project-grid">
+
+    <article class="project-card">
+      <span class="number">01 / DESIGN</span>
+      <h3>CREATE.</h3>
+      <p>
+        Web and digital design, extended reality,
+        game design, 3D modeling, and immersive experiences.
+      </p>
+    </article>
+
+    <article class="project-card">
+      <span class="number">02 / INNOVATION</span>
+      <h3>TRANSFORM.</h3>
+      <p>
+        Digital transformation, business intelligence,
+        process automation, and strategic solutions.
+      </p>
+    </article>
+
+    <article class="project-card">
+      <span class="number">03 / TECHNOLOGY</span>
+      <h3>PROTECT.</h3>
+      <p>
+        Cybersecurity, cloud technologies,
+        security principles, and technical projects.
+      </p>
+    </article>
+
+    <article class="project-card">
+      <span class="number">04 / COMMUNICATION</span>
+      <h3>CONNECT.</h3>
+      <p>
+        Marketing, visual communications,
+        branding, and audience engagement.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<section id="about">
+  <div class="eyebrow">THE MIND BEHIND THE TYVERSE</div>
+
+  <h2>Meet TyVita Tucker.</h2>
+
+  <p class="intro">
+    I am a multidisciplinary creative technologist
+    with a background in strategic operations,
+    digital transformation, and interactive design.
+    My work combines imagination with practical
+    solutions that serve a purpose.
+  </p>
+
+  <p class="intro">
+    I believe creativity should not be confined to
+    one discipline. My goal is to design experiences,
+    develop solutions, and create things that do not
+    exist yet.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <strong>TYVERSE.</strong>
+  &copy; 2026 TyVita Tucker.
+  Imagine. Design. Transform.
+</footer>
+
+</body>
+</html>
