@@ -1,0 +1,773 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore TyVita Tucker's cybersecurity, cloud computing, and secure digital design capabilities.">
+
+    <title>PROTECT. | TYVERSE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        :root {
+            --protect-accent: #cc66ff;
+            --protect-background: #100d19;
+            --protect-surface: #21182f;
+            --protect-muted: #c9beda;
+        }
+
+        .protect-wrap {
+            width: 86%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .protect-header {
+            background: #100d19;
+            border-bottom: 1px solid #594375;
+            padding: 28px 0;
+        }
+
+        .protect-header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .protect-logo {
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        .protect-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .protect-nav a {
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .protect-nav a:hover {
+            color: #d4ff00;
+        }
+
+        .protect-hero {
+            padding: 85px 0;
+            background: radial-gradient(
+                ellipse at top right,
+                #43205e,
+                #100d19 70%
+            );
+        }
+
+        .protect-label {
+            color: var(--protect-accent);
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        .protect-hero h1 {
+            font-size: clamp(42px, 10vw, 135px);
+            line-height: 1.1;
+            margin-bottom: 20px;
+            overflow-wrap: anywhere;
+        }
+
+        .protect-hero h2 {
+            font-size: clamp(25px, 4vw, 45px);
+            margin-bottom: 24px;
+        }
+
+        .protect-purple {
+            color: var(--protect-accent);
+        }
+
+        .protect-copy {
+            color: var(--protect-muted);
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 1050px;
+            margin-bottom: 24px;
+        }
+
+        .protect-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .protect-tag {
+            border: 1px solid var(--protect-accent);
+            border-radius: 30px;
+            padding: 10px 18px;
+            font-size: 14px;
+            color: #ffffff;
+        }
+
+        .protect-breadcrumb {
+            padding: 25px 0;
+            font-size: 14px;
+            color: var(--protect-muted);
+        }
+
+        .protect-breadcrumb a {
+            color: #d4ff00;
+            text-decoration: none;
+        }
+
+        .protect-section {
+            padding: 65px 0;
+            border-bottom: 1px solid #594375;
+        }
+
+        .protect-alternate {
+            background: #191322;
+        }
+
+        .protect-project-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            align-items: start;
+            gap: 50px;
+        }
+
+        .protect-media {
+            background: var(--protect-surface);
+            border: 1px solid #594375;
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        .protect-placeholder {
+            aspect-ratio: 4 / 3;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 30px;
+            background: radial-gradient(
+                ellipse at center,
+                #48255f,
+                #21182f 75%
+            );
+        }
+
+        .protect-placeholder-number {
+            font-size: 80px;
+            font-weight: 900;
+            color: var(--protect-accent);
+        }
+
+        .protect-placeholder p {
+            color: var(--protect-muted);
+            font-size: 16px;
+            line-height: 1.6;
+            margin-top: 15px;
+        }
+
+        .protect-media img,
+        .protect-media video {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .protect-section h2 {
+            font-size: clamp(28px, 4vw, 45px);
+            line-height: 1.2;
+            margin-bottom: 24px;
+        }
+
+        .protect-section h3 {
+            font-size: 20px;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
+        .protect-description {
+            color: var(--protect-muted);
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .protect-meta {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 25px 0;
+            padding: 24px 0;
+            border-top: 1px solid #594375;
+            border-bottom: 1px solid #594375;
+        }
+
+        .protect-meta dt {
+            color: var(--protect-accent);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .protect-meta dd {
+            color: #ffffff;
+            font-size: 15px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .protect-card-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 35px;
+        }
+
+        .protect-card {
+            background: var(--protect-surface);
+            border: 1px solid #594375;
+            border-top: 3px solid var(--protect-accent);
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        .protect-card-label {
+            color: var(--protect-accent);
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 18px;
+        }
+
+        .protect-card h3 {
+            font-size: 24px;
+            line-height: 1.3;
+            margin-bottom: 15px;
+        }
+
+        .protect-card p {
+            color: var(--protect-muted);
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .protect-note {
+            color: var(--protect-muted);
+            font-size: 14px;
+            line-height: 1.7;
+            padding: 18px;
+            border-left: 3px solid var(--protect-accent);
+            background: #191322;
+            margin-top: 25px;
+        }
+
+        .protect-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .protect-button {
+            display: inline-block;
+            padding: 17px 26px;
+            background: #d4ff00;
+            color: #100d19;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .protect-button-secondary {
+            background: transparent;
+            color: #ffffff;
+            border: 1px solid #8b5cf6;
+        }
+
+        .protect-button:hover {
+            background: #ffffff;
+            color: #100d19;
+        }
+
+        .protect-nav a:focus-visible,
+        .protect-button:focus-visible,
+        .protect-breadcrumb a:focus-visible {
+            outline: 3px solid #00d9ff;
+            outline-offset: 5px;
+        }
+
+        .protect-footer {
+            border-top: 1px solid #594375;
+            padding: 28px 0;
+            color: var(--protect-muted);
+            font-size: 14px;
+        }
+
+        @media (max-width: 850px) {
+
+            .protect-project-grid,
+            .protect-card-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .protect-section,
+            .protect-hero {
+                padding: 45px 0;
+            }
+
+            .protect-nav {
+                gap: 14px;
+            }
+
+        }
+
+        @media (max-width: 450px) {
+
+            .protect-meta {
+                grid-template-columns: 1fr;
+            }
+
+            .protect-copy,
+            .protect-description {
+                font-size: 16px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header class="protect-header">
+
+    <div class="protect-wrap protect-header-inner">
+
+        <a class="protect-logo" href="index.html">
+            TY<span style="color:#ff1493;">VERSE</span><span style="color:#d4ff00;">.</span>
+        </a>
+
+        <nav class="protect-nav" aria-label="Main navigation">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="portfolio.html">PORTFOLIO</a>
+            <a href="resume.html">RÉSUMÉ</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+
+    <section class="protect-hero">
+
+        <div class="protect-wrap">
+
+            <p class="protect-label">
+                03 / The Technology Dimension
+            </p>
+
+            <h1>
+                PROTECT<span class="protect-purple">.</span>
+            </h1>
+
+            <h2>Creativity, Meet Security.</h2>
+
+            <p class="protect-copy">
+                The future isn't just about what we can
+                create. It's about how we protect what
+                we create.
+            </p>
+
+            <p class="protect-copy">
+                My interest in cybersecurity extends beyond
+                protecting systems and information. It
+                influences how I approach digital design,
+                emerging technologies, cloud environments,
+                and the development of responsible,
+                sustainable digital solutions.
+            </p>
+
+            <div class="protect-tags">
+
+                <span class="protect-tag">
+                    Cybersecurity
+                </span>
+
+                <span class="protect-tag">
+                    Cloud Computing
+                </span>
+
+                <span class="protect-tag">
+                    Amazon Web Services
+                </span>
+
+                <span class="protect-tag">
+                    Risk Management
+                </span>
+
+                <span class="protect-tag">
+                    Secure Design
+                </span>
+
+                <span class="protect-tag">
+                    Information Protection
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <div class="protect-wrap protect-breadcrumb">
+
+        <a href="portfolio.html">Portfolio</a>
+        / PROTECT.
+
+    </div>
+
+    <!-- PROJECT 08 -->
+
+    <section class="protect-section" id="project-08">
+
+        <div class="protect-wrap protect-project-grid">
+
+            <div>
+
+                <div class="protect-media">
+
+                    <!-- Replace with actual academic project media -->
+
+                    <div class="protect-placeholder">
+
+                        <span class="protect-placeholder-number">
+                            08
+                        </span>
+
+                        <p>Cloud Security Project</p>
+
+                        <p>Project media coming soon</p>
+
+                    </div>
+
+                </div>
+
+                <p class="protect-note">
+                    Academic project documentation will
+                    be presented without exposing account
+                    credentials, access keys, or sensitive
+                    configuration information.
+                </p>
+
+            </div>
+
+            <div>
+
+                <p class="protect-label">
+                    Project 08 / Cloud Security
+                </p>
+
+                <h2>
+                    Innovation Without
+                    <span class="protect-purple">
+                        Compromise.
+                    </span>
+                </h2>
+
+                <dl class="protect-meta">
+
+                    <div>
+                        <dt>Year</dt>
+                        <dd>2026</dd>
+                    </div>
+
+                    <div>
+                        <dt>Media</dt>
+                        <dd>Technical Project Documentation</dd>
+                    </div>
+
+                    <div>
+                        <dt>Course</dt>
+                        <dd>CMIT 436: Security in the Cloud</dd>
+                    </div>
+
+                    <div>
+                        <dt>Project Type</dt>
+                        <dd>Academic Cybersecurity Project</dd>
+                    </div>
+
+                </dl>
+
+                <h3>About the Project</h3>
+
+                <p class="protect-description">
+                    Cloud security requires an understanding
+                    of the relationship between infrastructure,
+                    information, access, and risk. This academic
+                    project represents my exploration of
+                    security principles within cloud computing
+                    environments.
+                </p>
+
+                <p class="protect-description">
+                    My cybersecurity education complements
+                    my background in digital design and
+                    business transformation by encouraging
+                    me to consider security throughout
+                    the development process, rather than
+                    after a solution has been implemented.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TECHNICAL EDUCATION -->
+
+    <section class="protect-section protect-alternate">
+
+        <div class="protect-wrap">
+
+            <p class="protect-label">
+                My Technical Foundation
+            </p>
+
+            <h2>
+                Beyond the
+                <span class="protect-purple">
+                    Interface.
+                </span>
+            </h2>
+
+            <p class="protect-copy">
+                My minor in Cybersecurity complements
+                my Web and Digital Design education by
+                expanding my understanding of the
+                technologies, infrastructure, and security
+                considerations behind digital experiences.
+            </p>
+
+            <div class="protect-card-grid">
+
+                <article class="protect-card">
+
+                    <p class="protect-card-label">
+                        CMIT 326
+                    </p>
+
+                    <h3>Cloud Technologies</h3>
+
+                    <p>
+                        Exploring cloud computing concepts,
+                        service models, infrastructure,
+                        and the role of cloud technologies
+                        in modern organizations.
+                    </p>
+
+                </article>
+
+                <article class="protect-card">
+
+                    <p class="protect-card-label">
+                        CMIT 426
+                    </p>
+
+                    <h3>AWS Cloud</h3>
+
+                    <p>
+                        Developing an understanding of
+                        Amazon Web Services, cloud
+                        environments, and the technologies
+                        that support scalable digital
+                        solutions.
+                    </p>
+
+                </article>
+
+                <article class="protect-card">
+
+                    <p class="protect-card-label">
+                        CMIT 436
+                    </p>
+
+                    <h3>Security in the Cloud</h3>
+
+                    <p>
+                        Exploring security considerations,
+                        information protection, risk,
+                        and responsible management of
+                        cloud computing environments.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SECURITY PHILOSOPHY -->
+
+    <section class="protect-section">
+
+        <div class="protect-wrap">
+
+            <p class="protect-label">
+                My Security Philosophy
+            </p>
+
+            <h2>
+                Security Is Part of
+                <span class="protect-purple">
+                    the Design.
+                </span>
+            </h2>
+
+            <p class="protect-copy">
+                I believe security, accessibility, usability,
+                and innovation should not exist independently
+                of one another. They should be considered
+                together throughout the design and
+                development lifecycle.
+            </p>
+
+            <div class="protect-card-grid">
+
+                <article class="protect-card">
+
+                    <p class="protect-card-label">01 / DESIGN</p>
+
+                    <h3>Build With Awareness.</h3>
+
+                    <p>
+                        Consider potential risks, user
+                        privacy, and information protection
+                        during the earliest stages of
+                        solution development.
+                    </p>
+
+                </article>
+
+                <article class="protect-card">
+
+                    <p class="protect-card-label">02 / PEOPLE</p>
+
+                    <h3>Design for Trust.</h3>
+
+                    <p>
+                        Create digital experiences that
+                        respect the people using them,
+                        the information they share, and
+                        their expectations of privacy
+                        and security.
+                    </p>
+
+                </article>
+
+                <article class="protect-card">
+
+                    <p class="protect-card-label">03 / FUTURE</p>
+
+                    <h3>Innovate Responsibly.</h3>
+
+                    <p>
+                        Explore emerging technologies
+                        while considering their security
+                        implications, ethical responsibilities,
+                        and long-term impact.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- NEXT DIMENSION -->
+
+    <section class="protect-section protect-alternate">
+
+        <div class="protect-wrap">
+
+            <p class="protect-label">
+                Continue Exploring
+            </p>
+
+            <h2>
+                Technology Creates
+                <span class="protect-purple">
+                    Possibilities.
+                </span>
+            </h2>
+
+            <p class="protect-copy">
+                Communication gives those possibilities
+                meaning. Explore how I combine creativity,
+                storytelling, marketing, and digital
+                media to connect ideas with people.
+            </p>
+
+            <div class="protect-buttons">
+
+                <a class="protect-button"
+                   href="connect.html">
+                    Next Dimension: CONNECT. &rarr;
+                </a>
+
+                <a class="protect-button protect-button-secondary"
+                   href="transform.html">
+                    &larr; Previous Dimension
+                </a>
+
+                <a class="protect-button protect-button-secondary"
+                   href="portfolio.html">
+                    Back to Portfolio
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="protect-footer">
+
+    <div class="protect-wrap">
+        TYVERSE. &copy; 2026 TyVita Tucker.
+        Imagine. Design. Transform.
+    </div>
+
+</footer>
+
+</body>
+</html>
