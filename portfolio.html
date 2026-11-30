@@ -1,0 +1,452 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the four dimensions of TyVita Tucker's professional and creative portfolio.">
+    <title>Portfolio | TYVERSE</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .portfolio-wrap {
+            width: 86%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .portfolio-header {
+            background: #100d19;
+            border-bottom: 1px solid #594375;
+            padding: 28px 0;
+        }
+
+        .portfolio-header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .portfolio-logo {
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        .portfolio-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .portfolio-nav a {
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .portfolio-nav a:hover,
+        .portfolio-nav a[aria-current="page"] {
+            color: #d4ff00;
+        }
+
+        .portfolio-hero {
+            padding: 80px 0;
+            background: radial-gradient(
+                ellipse at top right,
+                #382052,
+                #100d19 70%
+            );
+        }
+
+        .portfolio-label {
+            color: #d4ff00;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        .portfolio-hero h1 {
+            font-size: clamp(40px, 6vw, 85px);
+            line-height: 1.1;
+            margin-bottom: 28px;
+        }
+
+        .portfolio-pink {
+            color: #ff1493;
+        }
+
+        .portfolio-copy {
+            color: #c9beda;
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 950px;
+        }
+
+        .portfolio-section {
+            padding: 65px 0;
+        }
+
+        .portfolio-section h2 {
+            font-size: clamp(28px, 3vw, 46px);
+            margin-bottom: 20px;
+        }
+
+        .dimension-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+            margin-top: 40px;
+        }
+
+        .dimension-card {
+            --accent: #ff1493;
+            display: flex;
+            flex-direction: column;
+            min-height: 320px;
+            padding: 35px;
+            background: #21182f;
+            border: 1px solid #594375;
+            border-top: 4px solid var(--accent);
+            border-radius: 14px;
+            text-decoration: none;
+            color: #ffffff;
+            transition: transform 0.2s ease,
+                        border-color 0.2s ease,
+                        box-shadow 0.2s ease;
+        }
+
+        .dimension-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+            box-shadow: 0 0 25px #8b5cf633;
+        }
+
+        .dimension-card:focus-visible,
+        .portfolio-nav a:focus-visible,
+        .portfolio-button:focus-visible {
+            outline: 3px solid #ffffff;
+            outline-offset: 5px;
+        }
+
+        .dimension-create {
+            --accent: #ff1493;
+        }
+
+        .dimension-transform {
+            --accent: #00ed88;
+        }
+
+        .dimension-protect {
+            --accent: #cc66ff;
+        }
+
+        .dimension-connect {
+            --accent: #00d9ff;
+        }
+
+        .dimension-number {
+            color: var(--accent);
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 24px;
+        }
+
+        .dimension-card h3 {
+            font-size: clamp(28px, 3vw, 44px);
+            margin-bottom: 15px;
+        }
+
+        .dimension-card h4 {
+            font-size: 19px;
+            margin-bottom: 12px;
+        }
+
+        .dimension-card p {
+            color: #c9beda;
+            font-size: 17px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .dimension-link {
+            color: var(--accent);
+            font-weight: 700;
+            margin-top: auto;
+        }
+
+        .portfolio-closing {
+            background: #191322;
+        }
+
+        .portfolio-button {
+            display: inline-block;
+            background: #d4ff00;
+            color: #100d19;
+            padding: 18px 30px;
+            border-radius: 6px;
+            font-weight: 700;
+            text-decoration: none;
+            margin-top: 30px;
+        }
+
+        .portfolio-button:hover {
+            background: #ffffff;
+            color: #100d19;
+        }
+
+        .portfolio-footer {
+            border-top: 1px solid #594375;
+            padding: 28px 0;
+            color: #c9beda;
+            font-size: 14px;
+        }
+
+        @media (max-width: 750px) {
+            .dimension-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .portfolio-hero,
+            .portfolio-section {
+                padding: 50px 0;
+            }
+
+            .portfolio-nav {
+                gap: 14px;
+            }
+
+            .dimension-card {
+                min-height: 280px;
+                padding: 25px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .dimension-card {
+                transition: none;
+            }
+
+            .dimension-card:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="portfolio-header">
+    <div class="portfolio-wrap portfolio-header-inner">
+
+        <a class="portfolio-logo" href="index.html">
+            TY<span style="color:#ff1493;">VERSE</span><span style="color:#d4ff00;">.</span>
+        </a>
+
+        <nav class="portfolio-nav" aria-label="Main navigation">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="portfolio.html" aria-current="page">PORTFOLIO</a>
+            <a href="resume.html">RÉSUMÉ</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+    <section class="portfolio-hero">
+        <div class="portfolio-wrap">
+
+            <p class="portfolio-label">
+                The Art of Possibility
+            </p>
+
+            <h1>
+                Imagine. Design.<br>
+                <span class="portfolio-pink">Transform.</span>
+            </h1>
+
+            <p class="portfolio-copy">
+                Welcome to my collection of experiences,
+                experiments, and solutions. Each piece
+                represents a different dimension of my
+                creativity, technical capabilities, and
+                approach to problem-solving.
+            </p>
+
+        </div>
+    </section>
+
+    <section class="portfolio-section">
+        <div class="portfolio-wrap">
+
+            <p class="portfolio-label">
+                Choose Your Dimension
+            </p>
+
+            <h2>Explore the TYVERSE.</h2>
+
+            <p class="portfolio-copy">
+                My work is not confined to one medium or
+                discipline. Explore the four dimensions
+                that represent my academic, professional,
+                and creative journey.
+            </p>
+
+            <div class="dimension-grid">
+
+                <a class="dimension-card dimension-create"
+                   href="create.html">
+
+                    <span class="dimension-number">
+                        01 / DESIGN
+                    </span>
+
+                    <h3>CREATE.</h3>
+
+                    <h4>Where Dreams Become Experiences.</h4>
+
+                    <p>
+                        Explore virtual reality, augmented
+                        reality, game design, 3D modeling,
+                        virtual environments, and digital
+                        design projects that bring
+                        imagination to life.
+                    </p>
+
+                    <span class="dimension-link">
+                        Explore Design Projects &rarr;
+                    </span>
+
+                </a>
+
+                <a class="dimension-card dimension-transform"
+                   href="transform.html">
+
+                    <span class="dimension-number">
+                        02 / INNOVATION
+                    </span>
+
+                    <h3>TRANSFORM.</h3>
+
+                    <h4>To Break or Not Break, Still Improve.</h4>
+
+                    <p>
+                        Discover digital transformation,
+                        business intelligence, process
+                        automation, and strategic solutions
+                        designed to improve how
+                        organizations operate.
+                    </p>
+
+                    <span class="dimension-link">
+                        Explore Transformation Projects &rarr;
+                    </span>
+
+                </a>
+
+                <a class="dimension-card dimension-protect"
+                   href="protect.html">
+
+                    <span class="dimension-number">
+                        03 / TECHNOLOGY
+                    </span>
+
+                    <h3>PROTECT.</h3>
+
+                    <h4>Creativity, Meet Security.</h4>
+
+                    <p>
+                        Explore cybersecurity, cloud
+                        technologies, and technical projects
+                        that demonstrate the importance of
+                        security in the development of
+                        digital solutions.
+                    </p>
+
+                    <span class="dimension-link">
+                        Explore Technology Projects &rarr;
+                    </span>
+
+                </a>
+
+                <a class="dimension-card dimension-connect"
+                   href="connect.html">
+
+                    <span class="dimension-number">
+                        04 / COMMUNICATION
+                    </span>
+
+                    <h3>CONNECT.</h3>
+
+                    <h4>Creativity With a Purpose.</h4>
+
+                    <p>
+                        Discover marketing, branding,
+                        visual communications, web design,
+                        and audience engagement projects
+                        that transform ideas into
+                        meaningful connections.
+                    </p>
+
+                    <span class="dimension-link">
+                        Explore Marketing Projects &rarr;
+                    </span>
+
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="portfolio-section portfolio-closing">
+        <div class="portfolio-wrap">
+
+            <p class="portfolio-label">
+                Beyond the Finished Product
+            </p>
+
+            <h2>
+                Different Disciplines.
+                <span class="portfolio-pink">
+                    One Creative Mind.
+                </span>
+            </h2>
+
+            <p class="portfolio-copy">
+                Every project begins with a question,
+                an idea, or an opportunity to do something
+                differently. What connects my work is not
+                the technology I use, but my desire to
+                create something purposeful.
+            </p>
+
+            <a class="portfolio-button" href="about.html">
+                Discover My Story
+            </a>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="portfolio-footer">
+    <div class="portfolio-wrap">
+        TYVERSE. &copy; 2026 TyVita Tucker.
+        Imagine. Design. Transform.
+    </div>
+</footer>
+
+</body>
+</html>
