@@ -4,927 +4,1288 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore TyVita Tucker's digital transformation, process automation, business intelligence, and strategic innovation projects.">
-
-    <title>TRANSFORM. | TYVERSE</title>
-
+    <meta name="description" content="Explore TyVita Tucker's professional work in business transformation, process automation, operational excellence, and business intelligence.">
+    <title>TRANSFORM. | TYVERSE.</title>
     <link rel="stylesheet" href="style.css">
 
     <style>
-
         :root {
-            --transform-accent: #00ed88;
-            --transform-background: #100d19;
-            --transform-surface: #21182f;
-            --transform-muted: #c9beda;
+            --t-bg: #100d19;
+            --t-surface: #21182f;
+            --t-green: #00ed88;
+            --t-pink: #ff1493;
+            --t-lime: #d4ff00;
+            --t-muted: #c9beda;
+            --t-border: #594375;
         }
 
-        .transform-wrap {
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--t-bg);
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
+
+        .t-wrap {
             width: 86%;
             max-width: 1400px;
-            margin: 0 auto;
+            margin: auto;
         }
 
-        .transform-header {
-            background: #100d19;
-            border-bottom: 1px solid #594375;
-            padding: 28px 0;
+        .t-header {
+            position: relative;
+            padding: 24px 0;
+            background: var(--t-bg);
+            border-bottom: 1px solid var(--t-border);
         }
 
-        .transform-header-inner {
+        .t-nav {
             display: flex;
-            align-items: center;
             justify-content: space-between;
-            flex-wrap: wrap;
+            align-items: center;
             gap: 24px;
+            flex-wrap: wrap;
         }
 
-        .transform-logo {
+        .t-logo {
             font-size: 32px;
             font-weight: 900;
-            color: #ffffff;
+            letter-spacing: -1.5px;
             text-decoration: none;
+            color: #ffffff !important;
         }
 
-        .transform-nav {
+        .t-logo span {
+            color: var(--t-pink);
+        }
+
+        .t-logo b {
+            color: var(--t-lime);
+        }
+
+        .t-links {
             display: flex;
             flex-wrap: wrap;
             gap: 24px;
         }
 
-        .transform-nav a {
+        .t-links a {
             color: #ffffff;
-            font-size: 14px;
-            font-weight: 700;
             text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
             letter-spacing: 1px;
         }
 
-        .transform-nav a:hover {
-            color: #d4ff00;
+        .t-links a:hover,
+        .t-links a.active {
+            color: var(--t-green);
         }
 
-        .transform-hero {
-            padding: 85px 0;
-            background: radial-gradient(
-                ellipse at top right,
-                #164b3b,
-                #100d19 70%
-            );
+        .t-hero {
+            padding: 100px 0 85px;
+            background:
+                radial-gradient(
+                    ellipse at 85% 25%,
+                    rgba(0, 237, 136, 0.13),
+                    transparent 45%
+                ),
+                linear-gradient(
+                    135deg,
+                    #100d19,
+                    #241735,
+                    #100d19
+                );
+            border-bottom: 1px solid var(--t-border);
         }
 
-        .transform-label {
-            color: var(--transform-accent);
-            font-size: 14px;
-            font-weight: 700;
+        .t-eyebrow {
+            color: var(--t-green);
+            font-size: 13px;
+            font-weight: 800;
             letter-spacing: 3px;
             text-transform: uppercase;
-            margin-bottom: 24px;
-        }
-
-        .transform-hero h1 {
-            font-size: clamp(36px, 9vw, 125px);
-            line-height: 1.1;
-            margin-bottom: 20px;
-            overflow-wrap: anywhere;
-        }
-
-        .transform-hero h2 {
-            font-size: clamp(25px, 4vw, 45px);
-            margin-bottom: 24px;
-        }
-
-        .transform-green {
-            color: var(--transform-accent);
-        }
-
-        .transform-copy {
-            color: var(--transform-muted);
-            font-size: 18px;
-            line-height: 1.8;
-            max-width: 1050px;
-            margin-bottom: 24px;
-        }
-
-        .transform-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-top: 30px;
-        }
-
-        .transform-tag {
-            border: 1px solid var(--transform-accent);
-            border-radius: 30px;
-            padding: 10px 18px;
-            font-size: 14px;
-            color: #ffffff;
-        }
-
-        .transform-stats {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 22px;
-            margin-top: 45px;
-        }
-
-        .transform-stat {
-            background: var(--transform-surface);
-            border: 1px solid #594375;
-            border-top: 3px solid var(--transform-accent);
-            border-radius: 12px;
-            padding: 30px;
-        }
-
-        .transform-stat strong {
-            display: block;
-            font-size: clamp(30px, 4vw, 48px);
-            color: var(--transform-accent);
-            margin-bottom: 10px;
-        }
-
-        .transform-stat span {
-            display: block;
-            color: #ffffff;
-            font-size: 16px;
-            line-height: 1.6;
-        }
-
-        .transform-breadcrumb {
-            padding: 25px 0;
-            font-size: 14px;
-            color: var(--transform-muted);
-        }
-
-        .transform-breadcrumb a {
-            color: #d4ff00;
-            text-decoration: none;
-        }
-
-        .transform-project {
-            padding: 65px 0;
-            border-bottom: 1px solid #594375;
-        }
-
-        .transform-alternate {
-            background: #191322;
-        }
-
-        .transform-project-grid {
-            display: grid;
-            grid-template-columns: 1.1fr 1fr;
-            align-items: start;
-            gap: 50px;
-        }
-
-        .transform-media {
-            background: var(--transform-surface);
-            border: 1px solid #594375;
-            border-radius: 14px;
-            overflow: hidden;
-        }
-
-        .transform-placeholder {
-            aspect-ratio: 4 / 3;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 30px;
-            background: radial-gradient(
-                ellipse at center,
-                #194a3b,
-                #21182f 75%
-            );
-        }
-
-        .transform-placeholder-number {
-            font-size: 80px;
-            font-weight: 900;
-            color: var(--transform-accent);
-        }
-
-        .transform-placeholder p {
-            color: var(--transform-muted);
-            font-size: 16px;
-            line-height: 1.6;
-            margin-top: 15px;
-        }
-
-        .transform-media img,
-        .transform-media video {
-            display: block;
-            width: 100%;
-            height: auto;
-        }
-
-        .transform-project h2 {
-            font-size: clamp(28px, 4vw, 44px);
-            line-height: 1.2;
             margin-bottom: 18px;
         }
 
-        .transform-project h3 {
-            font-size: 19px;
+        .t-hero h1 {
+            font-size: clamp(55px, 9vw, 125px);
+            line-height: 1;
+            letter-spacing: -5px;
+            margin: 0 0 24px;
             color: #ffffff;
-            margin-top: 25px;
+        }
+
+        .t-hero h1 span {
+            color: var(--t-green);
+        }
+
+        .t-hero h2 {
+            font-size: clamp(26px, 4vw, 48px);
+            line-height: 1.2;
+            margin: 0 0 24px;
+            color: #ffffff;
+        }
+
+        .t-hero p {
+            color: var(--t-muted);
+            font-size: 18px;
+            max-width: 850px;
+        }
+
+        .t-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 28px;
+        }
+
+        .t-tag {
+            padding: 8px 15px;
+            border: 1px solid var(--t-border);
+            border-radius: 30px;
+            background: rgba(33, 24, 47, 0.8);
+            color: var(--t-muted);
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .t-section {
+            padding: 65px 0;
+        }
+
+        .t-section-title {
+            font-size: clamp(30px, 4vw, 48px);
+            line-height: 1.2;
+            color: #ffffff;
+            margin: 0 0 18px;
+        }
+
+        .t-intro {
+            color: var(--t-muted);
+            max-width: 900px;
+            margin-bottom: 30px;
+        }
+
+        .t-index {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .t-index-card {
+            display: block;
+            padding: 30px;
+            border: 1px solid var(--t-border);
+            border-radius: 16px;
+            background: var(--t-surface);
+            text-decoration: none;
+            color: #ffffff !important;
+            transition: transform 0.25s, border-color 0.25s;
+        }
+
+        .t-index-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--t-green);
+        }
+
+        .t-index-number {
+            display: block;
+            font-size: 38px;
+            font-weight: 900;
+            color: var(--t-green);
+        }
+
+        .t-index-card h3 {
+            color: #ffffff;
+            font-size: 23px;
+            line-height: 1.3;
+            margin: 8px 0;
+        }
+
+        .t-index-card p {
+            color: var(--t-muted);
             margin-bottom: 12px;
         }
 
-        .transform-project-description {
-            color: var(--transform-muted);
-            font-size: 17px;
-            line-height: 1.8;
-            margin-bottom: 20px;
-        }
-
-        .transform-meta {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
-            margin: 25px 0;
-            padding: 24px 0;
-            border-top: 1px solid #594375;
-            border-bottom: 1px solid #594375;
-        }
-
-        .transform-meta dt {
-            color: var(--transform-accent);
-            font-size: 12px;
-            font-weight: 700;
+        .t-index-link {
+            color: var(--t-green);
+            font-size: 13px;
+            font-weight: 800;
             letter-spacing: 1px;
-            text-transform: uppercase;
-            margin-bottom: 8px;
         }
 
-        .transform-meta dd {
+        .t-project {
+            padding: 65px 0;
+            border-top: 1px solid var(--t-border);
+            scroll-margin-top: 30px;
+        }
+
+        .t-project-title {
+            font-size: clamp(32px, 5vw, 58px);
+            line-height: 1.15;
+            margin: 10px 0 16px;
             color: #ffffff;
-            font-size: 15px;
-            line-height: 1.6;
-            margin: 0;
         }
 
-        .transform-workflow {
+        .t-project-subtitle {
+            color: var(--t-green);
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+
+        .t-meta {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
+            grid-template-columns: repeat(4, minmax(0, 1fr));
             gap: 12px;
-            margin-top: 25px;
+            margin: 30px 0;
         }
 
-        .transform-step {
-            padding: 20px 10px;
-            background: #18352c;
-            border: 1px solid var(--transform-accent);
-            border-radius: 8px;
-            text-align: center;
-            color: #ffffff;
-            font-size: 14px;
+        .t-meta-item {
+            background: var(--t-surface);
+            border: 1px solid var(--t-border);
+            border-radius: 12px;
+            padding: 18px;
         }
 
-        .transform-step strong {
+        .t-meta-label {
             display: block;
-            color: var(--transform-accent);
+            color: var(--t-green);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 7px;
+        }
+
+        .t-meta-value {
+            font-size: 14px;
+            color: #ffffff;
+        }
+
+        .t-content-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 30px;
+            align-items: start;
+            margin: 30px 0;
+        }
+
+        .t-copy h3 {
+            color: #ffffff;
             font-size: 24px;
+            margin: 0 0 14px;
+        }
+
+        .t-copy p {
+            color: var(--t-muted);
+            font-size: 16px;
+            margin: 0 0 20px;
+        }
+
+        .t-challenge {
+            background: var(--t-surface);
+            border: 1px solid var(--t-border);
+            border-left: 4px solid var(--t-green);
+            border-radius: 12px;
+            padding: 28px;
+        }
+
+        .t-challenge h3 {
+            color: var(--t-green);
+            font-size: 20px;
+            margin: 0 0 14px;
+        }
+
+        .t-challenge p {
+            color: var(--t-muted);
+            margin: 0 0 20px;
+        }
+
+        .t-challenge ul {
+            padding-left: 20px;
+            color: var(--t-muted);
+            margin-bottom: 0;
+        }
+
+        .t-challenge li {
             margin-bottom: 10px;
         }
 
-        .transform-note {
-            color: var(--transform-muted);
-            font-size: 14px;
-            line-height: 1.7;
-            padding: 18px;
-            border-left: 3px solid var(--transform-accent);
-            background: #191322;
-            margin-top: 25px;
-        }
-
-        .transform-philosophy {
-            padding: 65px 0;
-        }
-
-        .transform-philosophy h2,
-        .transform-next h2 {
-            font-size: clamp(28px, 4vw, 45px);
-            margin-bottom: 20px;
-        }
-
-        .transform-principles {
+        .t-gallery {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 24px;
-            margin-top: 35px;
+            margin: 35px 0;
         }
 
-        .transform-principle {
-            background: var(--transform-surface);
-            border: 1px solid #594375;
-            border-radius: 12px;
-            padding: 30px;
+        .t-media {
+            margin: 0;
+            background: var(--t-surface);
+            border: 1px solid var(--t-border);
+            border-radius: 15px;
+            overflow: hidden;
         }
 
-        .transform-principle h3 {
-            color: var(--transform-accent);
-            font-size: 24px;
-            margin-bottom: 15px;
+        .t-media a {
+            display: block;
+            background: #100d19;
         }
 
-        .transform-principle p {
-            color: var(--transform-muted);
-            font-size: 16px;
-            line-height: 1.7;
+        .t-media img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: contain;
+            transition: opacity 0.25s;
         }
 
-        .transform-next {
-            padding: 65px 0;
-            background: #191322;
+        .t-media a:hover img {
+            opacity: 0.85;
         }
 
-        .transform-buttons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px;
-            margin-top: 30px;
+        .t-media figcaption {
+            padding: 20px;
+            color: var(--t-muted);
+            font-size: 14px;
         }
 
-        .transform-button {
-            display: inline-block;
-            padding: 17px 26px;
-            background: #d4ff00;
-            color: #100d19;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: 700;
-        }
-
-        .transform-button-secondary {
-            background: transparent;
+        .t-media figcaption strong {
+            display: block;
             color: #ffffff;
-            border: 1px solid #8b5cf6;
+            font-size: 17px;
+            margin-bottom: 6px;
         }
 
-        .transform-button:hover {
-            background: #ffffff;
-            color: #100d19;
+        .t-media-label {
+            display: block;
+            color: var(--t-green);
+            font-size: 10px;
+            letter-spacing: 1.5px;
+            font-weight: 800;
+            margin-bottom: 7px;
         }
 
-        .transform-nav a:focus-visible,
-        .transform-button:focus-visible,
-        .transform-breadcrumb a:focus-visible {
-            outline: 3px solid #00d9ff;
+        .t-flow {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .t-flow-step {
+            background: var(--t-surface);
+            border: 1px solid var(--t-border);
+            border-top: 3px solid var(--t-green);
+            border-radius: 12px;
+            padding: 22px;
+        }
+
+        .t-flow-step span {
+            color: var(--t-green);
+            font-size: 28px;
+            font-weight: 900;
+        }
+
+        .t-flow-step h4 {
+            color: #ffffff;
+            font-size: 17px;
+            margin: 8px 0;
+        }
+
+        .t-flow-step p {
+            color: var(--t-muted);
+            font-size: 13px;
+            margin: 0;
+        }
+
+        .t-outcome {
+            background: linear-gradient(
+                135deg,
+                rgba(0, 237, 136, 0.08),
+                var(--t-surface)
+            );
+            border: 1px solid rgba(0, 237, 136, 0.4);
+            border-radius: 16px;
+            padding: 30px;
+            margin: 35px 0 0;
+        }
+
+        .t-outcome h3 {
+            color: var(--t-green);
+            font-size: 24px;
+            margin: 0 0 12px;
+        }
+
+        .t-outcome p {
+            color: var(--t-muted);
+            margin: 0;
+        }
+
+        .t-disclosure {
+            margin: 20px 0 60px;
+            padding: 24px;
+            border: 1px solid var(--t-border);
+            border-radius: 12px;
+            background: rgba(33, 24, 47, 0.7);
+        }
+
+        .t-disclosure h3 {
+            color: var(--t-green);
+            font-size: 15px;
+            margin: 0 0 8px;
+        }
+
+        .t-disclosure p {
+            font-size: 13px;
+            color: var(--t-muted);
+            margin: 0;
+        }
+
+        .t-next {
+            padding: 65px 0;
+            text-align: center;
+            background: linear-gradient(
+                135deg,
+                #21182f,
+                #100d19
+            );
+            border-top: 1px solid var(--t-border);
+        }
+
+        .t-next h2 {
+            color: #ffffff;
+            font-size: clamp(28px, 4vw, 46px);
+            line-height: 1.2;
+            margin: 0 0 15px;
+        }
+
+        .t-next p {
+            color: var(--t-muted);
+            max-width: 700px;
+            margin: 0 auto 28px;
+        }
+
+        .t-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        body a.t-button {
+            display: inline-block;
+            padding: 15px 25px;
+            background: var(--t-green);
+            border: 2px solid var(--t-green);
+            border-radius: 8px;
+            color: #100d19 !important;
+            font-size: 14px;
+            font-weight: 800;
+            text-decoration: none;
+            transition: transform 0.2s;
+        }
+
+        body a.t-button.secondary {
+            background: transparent;
+            color: #ffffff !important;
+            border-color: var(--t-border);
+        }
+
+        .t-button:hover {
+            transform: translateY(-3px);
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--t-lime);
             outline-offset: 5px;
         }
 
-        .transform-footer {
-            border-top: 1px solid #594375;
-            padding: 28px 0;
-            color: var(--transform-muted);
-            font-size: 14px;
+        .t-footer {
+            padding: 35px 0;
+            border-top: 1px solid var(--t-border);
+            text-align: center;
+            color: var(--t-muted);
+            font-size: 13px;
         }
 
-        @media (max-width: 850px) {
+        .t-footer .t-logo {
+            display: inline-block;
+            margin-bottom: 10px;
+            font-size: 25px;
+        }
 
-            .transform-project-grid {
+        @media (max-width: 900px) {
+            .t-meta,
+            .t-flow {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .t-content-grid {
                 grid-template-columns: 1fr;
-                gap: 30px;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .t-wrap {
+                width: 92%;
             }
 
-            .transform-stats,
-            .transform-principles {
+            .t-hero {
+                padding: 65px 0;
+            }
+
+            .t-hero h1 {
+                letter-spacing: -2px;
+            }
+
+            .t-index,
+            .t-gallery {
                 grid-template-columns: 1fr;
             }
 
-            .transform-project,
-            .transform-hero,
-            .transform-philosophy,
-            .transform-next {
-                padding: 45px 0;
-            }
-
-            .transform-nav {
+            .t-links {
                 gap: 14px;
             }
 
-            .transform-workflow {
-                grid-template-columns: repeat(2, 1fr);
+            .t-links a {
+                font-size: 11px;
             }
 
+            .t-section,
+            .t-project {
+                padding: 45px 0;
+            }
+
+            .t-meta-item,
+            .t-flow-step {
+                padding: 14px;
+            }
+
+            .t-challenge,
+            .t-outcome {
+                padding: 22px;
+            }
         }
 
-        @media (max-width: 450px) {
-
-            .transform-meta {
-                grid-template-columns: 1fr;
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
             }
 
-            .transform-copy,
-            .transform-project-description {
-                font-size: 16px;
+            * {
+                transition: none !important;
             }
-
         }
-
     </style>
 </head>
 
 <body>
 
-<header class="transform-header">
+    <header class="t-header">
+        <div class="t-wrap t-nav">
+            <a href="index.html" class="t-logo">
+                TY<span>VERSE</span><b>.</b>
+            </a>
 
-    <div class="transform-wrap transform-header-inner">
-
-        <a class="transform-logo" href="index.html">
-            TY<span style="color:#ff1493;">VERSE</span><span style="color:#d4ff00;">.</span>
-        </a>
-
-        <nav class="transform-nav" aria-label="Main navigation">
-            <a href="index.html">HOME</a>
-            <a href="about.html">ABOUT</a>
-            <a href="portfolio.html">PORTFOLIO</a>
-            <a href="resume.html">RÉSUMÉ</a>
-            <a href="contact.html">CONTACT</a>
-        </nav>
-
-    </div>
-
-</header>
-
-<main>
-
-    <section class="transform-hero">
-
-        <div class="transform-wrap">
-
-            <p class="transform-label">
-                02 / The Innovation Dimension
-            </p>
-
-            <h1>
-                TRANSFORM<span class="transform-green">.</span>
-            </h1>
-
-            <h2>To Break or Not Break, Still Improve.</h2>
-
-            <p class="transform-copy">
-                Something doesn't have to be broken for me
-                to see an opportunity to make it better.
-            </p>
-
-            <p class="transform-copy">
-                I approach digital transformation as more
-                than the implementation of technology.
-                It is an opportunity to challenge existing
-                processes, improve organizational performance,
-                empower people, and create solutions that
-                deliver meaningful results.
-            </p>
-
-            <div class="transform-tags">
-
-                <span class="transform-tag">
-                    Strategic Leadership
-                </span>
-
-                <span class="transform-tag">
-                    Digital Transformation
-                </span>
-
-                <span class="transform-tag">
-                    Process Automation
-                </span>
-
-                <span class="transform-tag">
-                    Business Intelligence
-                </span>
-
-                <span class="transform-tag">
-                    Customer Experience
-                </span>
-
-                <span class="transform-tag">
-                    Operational Excellence
-                </span>
-
-            </div>
-
-            <div class="transform-stats">
-
-                <div class="transform-stat">
-                    <strong>100%</strong>
-                    <span>
-                        Reported Customer Satisfaction
-                    </span>
-                </div>
-
-                <div class="transform-stat">
-                    <strong>14 Days</strong>
-                    <span>
-                        Performance Scorecard Reporting Cycle
-                    </span>
-                </div>
-
-                <div class="transform-stat">
-                    <strong>16+</strong>
-                    <span>
-                        Years of Federal Experience
-                    </span>
-                </div>
-
-            </div>
-
+            <nav class="t-links" aria-label="Main navigation">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="portfolio.html" class="active">PORTFOLIO</a>
+                <a href="resume.html">RÉSUMÉ</a>
+                <a href="contact.html">CONTACT</a>
+            </nav>
         </div>
+    </header>
 
-    </section>
+    <main>
 
-    <div class="transform-wrap transform-breadcrumb">
+        <section class="t-hero">
+            <div class="t-wrap">
 
-        <a href="portfolio.html">Portfolio</a>
-        / TRANSFORM.
-
-    </div>
-
-    <!-- PROJECT 06 -->
-
-    <section class="transform-project" id="project-06">
-
-        <div class="transform-wrap transform-project-grid">
-
-            <div>
-
-                <div class="transform-media">
-
-                    <!-- Replace with approved or sanitized project media -->
-
-                    <div class="transform-placeholder">
-
-                        <span class="transform-placeholder-number">
-                            06
-                        </span>
-
-                        <p>Automated Work Request System</p>
-
-                        <p>
-                            Project visualization coming soon
-                        </p>
-
-                    </div>
-
+                <div class="t-eyebrow">
+                    02 / The Innovation Dimension
                 </div>
 
-                <div class="transform-workflow"
-                     aria-label="Conceptual work request workflow">
+                <h1>TRANSFORM<span>.</span></h1>
 
-                    <div class="transform-step">
-                        <strong>01</strong>
-                        Intake
-                    </div>
+                <h2>To Break or Not Break, Still Improve.</h2>
 
-                    <div class="transform-step">
-                        <strong>02</strong>
-                        Approval
-                    </div>
-
-                    <div class="transform-step">
-                        <strong>03</strong>
-                        Tracking
-                    </div>
-
-                    <div class="transform-step">
-                        <strong>04</strong>
-                        Feedback
-                    </div>
-
-                </div>
-
-                <p class="transform-note">
-                    Conceptual representation of the
-                    work request lifecycle.
+                <p>
+                    I don't wait for a process to break before
+                    questioning whether it can be better.
+                    I identify opportunities, challenge existing
+                    practices, and design solutions that connect
+                    people, technology, and organizational goals.
+                    Transformation begins with understanding the
+                    problem, not selecting the technology.
                 </p>
+
+                <div class="t-tags">
+                    <span class="t-tag">Business Transformation</span>
+                    <span class="t-tag">Process Automation</span>
+                    <span class="t-tag">Business Intelligence</span>
+                    <span class="t-tag">Human-Centered Design</span>
+                    <span class="t-tag">Operational Excellence</span>
+                    <span class="t-tag">Microsoft Power Platform</span>
+                </div>
 
             </div>
+        </section>
 
-            <div>
+        <section class="t-section">
+            <div class="t-wrap">
 
-                <p class="transform-label">
-                    Project 06 / Process Automation
-                </p>
+                <div class="t-eyebrow">Selected Professional Work</div>
 
-                <h2>
-                    From Request to
-                    <span class="transform-green">
-                        Resolution.
-                    </span>
+                <h2 class="t-section-title">
+                    Innovation With Intention.
                 </h2>
 
-                <dl class="transform-meta">
-
-                    <div>
-                        <dt>Year</dt>
-                        <dd>2026</dd>
-                    </div>
-
-                    <div>
-                        <dt>Media</dt>
-                        <dd>Automated Workflow System</dd>
-                    </div>
-
-                    <div>
-                        <dt>Project Type</dt>
-                        <dd>Professional Innovation</dd>
-                    </div>
-
-                    <div>
-                        <dt>Technologies</dt>
-                        <dd>
-                            Microsoft Forms,
-                            Power Automate,
-                            SharePoint
-                        </dd>
-                    </div>
-
-                </dl>
-
-                <h3>The Opportunity</h3>
-
-                <p class="transform-project-description">
-                    Effective work management requires
-                    more than receiving requests.
-                    Organizations need visibility into
-                    the request lifecycle, clear approval
-                    processes, consistent communication,
-                    and opportunities to evaluate customer
-                    satisfaction.
+                <p class="t-intro">
+                    These professional case studies demonstrate
+                    how I translate organizational challenges into
+                    practical digital solutions. My work extends
+                    beyond building applications to establishing
+                    governance, improving communication, supporting
+                    decision-making, and designing sustainable
+                    operational practices.
                 </p>
 
-                <h3>The Solution</h3>
+                <div class="t-index">
 
-                <p class="transform-project-description">
-                    I developed an integrated work request
-                    and approval system that connects
-                    digital intake, automated workflows,
-                    centralized tracking, and customer
-                    feedback mechanisms.
-                </p>
+                    <a href="#project-06" class="t-index-card">
+                        <span class="t-index-number">06.</span>
 
-                <h3>The Impact</h3>
-
-                <p class="transform-project-description">
-                    The solution supports greater process
-                    visibility, consistency, accountability,
-                    and opportunities for continuous
-                    improvement throughout the request
-                    lifecycle.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- PROJECT 07 -->
-
-    <section class="transform-project transform-alternate"
-             id="project-07">
-
-        <div class="transform-wrap transform-project-grid">
-
-            <div>
-
-                <div class="transform-media">
-
-                    <!-- Replace with approved or sanitized project media -->
-
-                    <div class="transform-placeholder">
-
-                        <span class="transform-placeholder-number">
-                            07
-                        </span>
-
-                        <p>Executive Performance Scorecard</p>
+                        <h3>
+                            Automated Work Request &amp;
+                            Lifecycle Management
+                        </h3>
 
                         <p>
-                            Dashboard visualization coming soon
+                            Business process redesign,
+                            workflow automation, and customer experience.
                         </p>
 
+                        <span class="t-index-link">
+                            EXPLORE PROJECT &rarr;
+                        </span>
+                    </a>
+
+                    <a href="#project-07" class="t-index-card">
+                        <span class="t-index-number">07.</span>
+
+                        <h3>
+                            Executive Scorecard &amp;
+                            Performance Management
+                        </h3>
+
+                        <p>
+                            Performance reporting, application
+                            development, and executive decision support.
+                        </p>
+
+                        <span class="t-index-link">
+                            EXPLORE PROJECT &rarr;
+                        </span>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECT 06 -->
+
+        <article class="t-project" id="project-06">
+            <div class="t-wrap">
+
+                <div class="t-eyebrow">
+                    Project 06 / Business Process Automation
+                </div>
+
+                <h2 class="t-project-title">
+                    Automated Work Request &amp;
+                    Lifecycle Management
+                </h2>
+
+                <div class="t-project-subtitle">
+                    From Request to Results.
+                </div>
+
+                <div class="t-meta">
+
+                    <div class="t-meta-item">
+                        <span class="t-meta-label">Year</span>
+                        <span class="t-meta-value">2026</span>
+                    </div>
+
+                    <div class="t-meta-item">
+                        <span class="t-meta-label">Project Type</span>
+                        <span class="t-meta-value">
+                            Professional / Business Transformation
+                        </span>
+                    </div>
+
+                    <div class="t-meta-item">
+                        <span class="t-meta-label">My Role</span>
+                        <span class="t-meta-value">
+                            Process Designer &amp;
+                            Automation Developer
+                        </span>
+                    </div>
+
+                    <div class="t-meta-item">
+                        <span class="t-meta-label">Media</span>
+                        <span class="t-meta-value">
+                            Digital Interface &amp; Workflow Visualization
+                        </span>
                     </div>
 
                 </div>
 
-                <p class="transform-note">
-                    Portfolio demonstrations will use
-                    fictional data to protect internal
-                    organizational information.
-                </p>
+                <div class="t-content-grid">
+
+                    <div class="t-copy">
+
+                        <h3>Project Overview</h3>
+
+                        <p>
+                            I designed and implemented an automated
+                            work request and lifecycle management
+                            system to establish a consistent approach
+                            to requesting, authorizing, tracking,
+                            and evaluating organizational services.
+                            The solution combines Microsoft Forms,
+                            Power Automate, and Microsoft Lists to
+                            connect the initial request with management
+                            authorization, project tracking, scope
+                            changes, and customer feedback.
+                        </p>
+
+                        <p>
+                            The interface communicates expectations
+                            through structured questions, clearly
+                            defined deliverables, business justification,
+                            and authorization requirements. Automated
+                            workflows generate unique request identifiers
+                            and support visibility throughout the project
+                            lifecycle. Mid-project and closeout surveys
+                            create opportunities to evaluate customer
+                            satisfaction and identify improvements.
+                            This project demonstrates how digital
+                            design and automation can strengthen
+                            communication, accountability, governance,
+                            and the overall service delivery experience.
+                        </p>
+
+                    </div>
+
+                    <aside class="t-challenge">
+
+                        <h3>The Business Challenge</h3>
+
+                        <p>
+                            Establish a repeatable service delivery
+                            process that communicates expectations
+                            before work begins and maintains visibility
+                            through project completion.
+                        </p>
+
+                        <h3>My Contributions</h3>
+
+                        <ul>
+                            <li>Business requirements analysis</li>
+                            <li>Process and governance redesign</li>
+                            <li>Digital intake form development</li>
+                            <li>Automated approval workflows</li>
+                            <li>Lifecycle tracking and request IDs</li>
+                            <li>Customer feedback mechanisms</li>
+                        </ul>
+
+                    </aside>
+
+                </div>
+
+                <div class="t-eyebrow">
+                    Visual Documentation
+                </div>
+
+                <div class="t-gallery">
+
+                    <figure class="t-media">
+
+                        <a href="intake-form.png"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img src="intake-form.png"
+                                 alt="Reconstructed enterprise work request and authorization interface showing request details, business requirements, authorization, and deliverables."
+                                 loading="lazy">
+
+                        </a>
+
+                        <figcaption>
+                            <span class="t-media-label">
+                                06A / Reconstructed Interface
+                            </span>
+
+                            <strong>
+                                Enterprise Work Request Form
+                            </strong>
+
+                            A structured intake experience designed
+                            to communicate business needs, project
+                            scope, authorization requirements,
+                            and expected outcomes.
+                            Click the image to enlarge.
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="t-media">
+
+                        <a href="workflow-process.png"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img src="workflow-process.png"
+                                 alt="Illustrative four-stage work request lifecycle showing intake, approval, tracking, and feedback."
+                                 loading="lazy">
+
+                        </a>
+
+                        <figcaption>
+                            <span class="t-media-label">
+                                06B / Process Visualization
+                            </span>
+
+                            <strong>
+                                Work Request Lifecycle
+                            </strong>
+
+                            A visual representation of the connected
+                            service delivery process, from initial
+                            request through continuous improvement.
+                            Click the image to enlarge.
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+                <div class="t-eyebrow">
+                    Solution Architecture
+                </div>
+
+                <div class="t-flow">
+
+                    <div class="t-flow-step">
+                        <span>01.</span>
+                        <h4>Capture</h4>
+                        <p>
+                            Microsoft Forms standardizes business
+                            requirements, scope, and service requests.
+                        </p>
+                    </div>
+
+                    <div class="t-flow-step">
+                        <span>02.</span>
+                        <h4>Authorize</h4>
+                        <p>
+                            Power Automate supports approval routing
+                            and request record creation.
+                        </p>
+                    </div>
+
+                    <div class="t-flow-step">
+                        <span>03.</span>
+                        <h4>Track</h4>
+                        <p>
+                            Microsoft Lists maintains project records,
+                            status, identifiers, and lifecycle details.
+                        </p>
+                    </div>
+
+                    <div class="t-flow-step">
+                        <span>04.</span>
+                        <h4>Improve</h4>
+                        <p>
+                            Customer feedback informs service
+                            evaluation and continuous improvement.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="t-tags">
+                    <span class="t-tag">Microsoft Forms</span>
+                    <span class="t-tag">Power Automate</span>
+                    <span class="t-tag">Microsoft Lists</span>
+                    <span class="t-tag">SharePoint</span>
+                    <span class="t-tag">Workflow Design</span>
+                    <span class="t-tag">Customer Experience</span>
+                </div>
+
+                <div class="t-outcome">
+
+                    <h3>Beyond Automation.</h3>
+
+                    <p>
+                        The value of this solution is not simply
+                        replacing manual tasks with automated ones.
+                        It establishes a structured service delivery
+                        framework that connects business requirements,
+                        management authorization, project visibility,
+                        and customer feedback. The technology supports
+                        a broader operational transformation.
+                    </p>
+
+                </div>
 
             </div>
+        </article>
 
-            <div>
+        <!-- PROJECT 07 -->
 
-                <p class="transform-label">
+        <article class="t-project" id="project-07">
+            <div class="t-wrap">
+
+                <div class="t-eyebrow">
                     Project 07 / Business Intelligence
-                </p>
+                </div>
 
-                <h2>
-                    Turning Data Into
-                    <span class="transform-green">
-                        Direction.
-                    </span>
+                <h2 class="t-project-title">
+                    Executive Scorecard &amp;
+                    Performance Management
                 </h2>
 
-                <dl class="transform-meta">
+                <div class="t-project-subtitle">
+                    Turning Data Into Decisions.
+                </div>
 
-                    <div>
-                        <dt>Year</dt>
-                        <dd>2026</dd>
+                <div class="t-meta">
+
+                    <div class="t-meta-item">
+                        <span class="t-meta-label">Year</span>
+                        <span class="t-meta-value">2026</span>
                     </div>
 
-                    <div>
-                        <dt>Media</dt>
-                        <dd>Interactive Performance Dashboard</dd>
+                    <div class="t-meta-item">
+                        <span class="t-meta-label">Project Type</span>
+                        <span class="t-meta-value">
+                            Professional / Business Intelligence
+                        </span>
                     </div>
 
-                    <div>
-                        <dt>Project Type</dt>
-                        <dd>Professional Innovation</dd>
+                    <div class="t-meta-item">
+                        <span class="t-meta-label">My Role</span>
+                        <span class="t-meta-value">
+                            Solution Designer &amp;
+                            Power Platform Developer
+                        </span>
                     </div>
 
-                    <div>
-                        <dt>Technologies</dt>
-                        <dd>
-                            Power Apps,
-                            SharePoint,
-                            Power Automate,
-                            Power BI
-                        </dd>
+                    <div class="t-meta-item">
+                        <span class="t-meta-label">Media</span>
+                        <span class="t-meta-value">
+                            Application Interface &amp;
+                            Dashboard Visualization
+                        </span>
                     </div>
 
-                </dl>
+                </div>
 
-                <h3>The Opportunity</h3>
+                <div class="t-content-grid">
 
-                <p class="transform-project-description">
-                    Organizational performance data is
-                    most valuable when it is accessible,
-                    understandable, and actionable.
-                    Disconnected reporting processes can
-                    make it difficult to identify trends,
-                    communicate progress, and support
-                    informed decisions.
-                </p>
+                    <div class="t-copy">
 
-                <h3>The Solution</h3>
+                        <h3>Project Overview</h3>
 
-                <p class="transform-project-description">
-                    I developed an integrated performance
-                    scorecard solution that connects
-                    structured data collection, automated
-                    processes, centralized information,
-                    and interactive visual reporting.
-                </p>
+                        <p>
+                            I enhanced an organizational executive
+                            scorecard by developing connected reporting
+                            solutions using Microsoft Power Apps,
+                            Power Automate, Microsoft Lists, and
+                            Power BI. The project focused on improving
+                            how performance metrics are collected,
+                            organized, monitored, and communicated
+                            to stakeholders and leadership.
+                        </p>
 
-                <h3>The Impact</h3>
+                        <p>
+                            The application provides a structured
+                            experience for submitting performance
+                            information, identifying outstanding
+                            requirements, and monitoring reporting
+                            cycles. Dashboard visualizations communicate
+                            complex information through status
+                            indicators, performance trends, summary
+                            cards, and filtering options. By connecting
+                            the data collection experience with
+                            executive reporting, the solution supports
+                            consistent communication and makes
+                            performance information easier to interpret.
+                            This project demonstrates my ability to
+                            combine interface design, business
+                            intelligence, process improvement, and
+                            organizational requirements into a
+                            cohesive digital solution.
+                        </p>
 
-                <p class="transform-project-description">
-                    The solution supports recurring
-                    performance reporting and provides
-                    a more structured approach to
-                    communicating operational progress
-                    and organizational insights.
-                </p>
+                    </div>
+
+                    <aside class="t-challenge">
+
+                        <h3>The Business Challenge</h3>
+
+                        <p>
+                            Improve the consistency of performance
+                            reporting while making metric submission
+                            status and organizational performance
+                            information more accessible to stakeholders.
+                        </p>
+
+                        <h3>My Contributions</h3>
+
+                        <ul>
+                            <li>Reporting requirements analysis</li>
+                            <li>Power Apps interface development</li>
+                            <li>Metric submission and status tracking</li>
+                            <li>Reporting cycle management</li>
+                            <li>Automated reporting workflows</li>
+                            <li>Power BI dashboard development</li>
+                        </ul>
+
+                    </aside>
+
+                </div>
+
+                <div class="t-eyebrow">
+                    Visual Documentation
+                </div>
+
+                <div class="t-gallery">
+
+                    <figure class="t-media">
+
+                        <a href="scorecard-app.png"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img src="scorecard-app.png"
+                                 alt="Reconstructed Power Apps-style performance scorecard with reporting filters, metric submissions, and fictional status information."
+                                 loading="lazy">
+
+                        </a>
+
+                        <figcaption>
+
+                            <span class="t-media-label">
+                                07A / Reconstructed Interface
+                            </span>
+
+                            <strong>
+                                Performance Metric Submission Application
+                            </strong>
+
+                            An illustrative application interface
+                            demonstrating structured metric submission,
+                            reporting filters, and status visibility.
+                            Click the image to enlarge.
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="t-media">
+
+                        <a href="scorecard-dashboard.png"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img src="scorecard-dashboard.png"
+                                 alt="Illustrative Power BI-style executive dashboard with fictional performance indicators, bar charts, completion rates, and reporting trends."
+                                 loading="lazy">
+
+                        </a>
+
+                        <figcaption>
+
+                            <span class="t-media-label">
+                                07B / Illustrative Dashboard
+                            </span>
+
+                            <strong>
+                                Executive Performance Dashboard
+                            </strong>
+
+                            A Power BI-style visualization demonstrating
+                            how performance indicators, reporting
+                            trends, and submission status can support
+                            leadership decision-making.
+                            Click the image to enlarge.
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+                <div class="t-eyebrow">
+                    Solution Architecture
+                </div>
+
+                <div class="t-flow">
+
+                    <div class="t-flow-step">
+                        <span>01.</span>
+                        <h4>Collect</h4>
+                        <p>
+                            Power Apps provides a structured
+                            interface for metric submissions.
+                        </p>
+                    </div>
+
+                    <div class="t-flow-step">
+                        <span>02.</span>
+                        <h4>Organize</h4>
+                        <p>
+                            Microsoft Lists maintains metric
+                            definitions and submission records.
+                        </p>
+                    </div>
+
+                    <div class="t-flow-step">
+                        <span>03.</span>
+                        <h4>Automate</h4>
+                        <p>
+                            Power Automate supports connected
+                            reporting and tracking workflows.
+                        </p>
+                    </div>
+
+                    <div class="t-flow-step">
+                        <span>04.</span>
+                        <h4>Visualize</h4>
+                        <p>
+                            Power BI transforms reporting data
+                            into accessible visual information.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="t-tags">
+                    <span class="t-tag">Power Apps</span>
+                    <span class="t-tag">Power BI</span>
+                    <span class="t-tag">Power Automate</span>
+                    <span class="t-tag">Microsoft Lists</span>
+                    <span class="t-tag">Data Visualization</span>
+                    <span class="t-tag">Executive Reporting</span>
+                    <span class="t-tag">Interface Design</span>
+                </div>
+
+                <div class="t-outcome">
+
+                    <h3>Beyond the Dashboard.</h3>
+
+                    <p>
+                        A dashboard is only as valuable as the
+                        information behind it. This project reflects
+                        my approach to business intelligence:
+                        connecting the people who provide the data,
+                        the processes that govern it, and the leaders
+                        who rely on it. The objective is not simply
+                        to display information, but to make it
+                        meaningful and actionable.
+                    </p>
+
+                </div>
 
             </div>
+        </article>
+
+        <div class="t-wrap">
+
+            <aside class="t-disclosure">
+
+                <h3>Professional Portfolio Disclosure</h3>
+
+                <p>
+                    These case studies describe original professional
+                    work. The accompanying visuals are AI-assisted
+                    illustrative reconstructions created specifically
+                    for this public portfolio. They are not original
+                    production screenshots or functioning applications.
+                    Organizational identifiers and operational details
+                    have been generalized. All displayed metrics,
+                    records, names, ratings, and performance figures
+                    are fictional demonstration data and do not
+                    represent actual organizational results.
+                </p>
+
+            </aside>
 
         </div>
 
-    </section>
+        <section class="t-next">
+            <div class="t-wrap">
 
-    <!-- TRANSFORMATION PHILOSOPHY -->
+                <div class="t-eyebrow">
+                    Innovation Meets Responsibility
+                </div>
 
-    <section class="transform-philosophy">
+                <h2>
+                    Building Better Is Only Part of the Equation.
+                </h2>
 
-        <div class="transform-wrap">
+                <p>
+                    The solutions we create must also be secure,
+                    resilient, and responsible. Explore how my
+                    cybersecurity background complements my
+                    creative and transformation capabilities.
+                </p>
 
-            <p class="transform-label">
-                My Transformation Philosophy
-            </p>
+                <div class="t-buttons">
 
-            <h2>
-                Innovation With
-                <span class="transform-green">
-                    Intention.
-                </span>
-            </h2>
+                    <a href="protect.html" class="t-button">
+                        Next: PROTECT. &rarr;
+                    </a>
 
-            <p class="transform-copy">
-                Technology alone does not transform
-                organizations. Transformation happens
-                when people, processes, and technology
-                work together toward a shared purpose.
-            </p>
+                    <a href="portfolio.html"
+                       class="t-button secondary">
+                        Back to Portfolio
+                    </a>
 
-            <div class="transform-principles">
+                </div>
 
-                <article class="transform-principle">
+            </div>
+        </section>
 
-                    <h3>People.</h3>
+    </main>
 
-                    <p>
-                        Understand the people who use
-                        the process before designing
-                        the technology that supports it.
-                    </p>
+    <footer class="t-footer">
+        <div class="t-wrap">
 
-                </article>
+            <a href="index.html" class="t-logo">
+                TY<span>VERSE</span><b>.</b>
+            </a>
 
-                <article class="transform-principle">
-
-                    <h3>Processes.</h3>
-
-                    <p>
-                        Question existing practices,
-                        identify opportunities, and
-                        design workflows that create
-                        clarity rather than complexity.
-                    </p>
-
-                </article>
-
-                <article class="transform-principle">
-
-                    <h3>Technology.</h3>
-
-                    <p>
-                        Select and integrate technologies
-                        that solve meaningful problems,
-                        support informed decisions, and
-                        enable sustainable improvement.
-                    </p>
-
-                </article>
-
+            <div>
+                &copy; 2026 TyVita Tucker.
+                Imagine. Design. Transform.
             </div>
 
         </div>
-
-    </section>
-
-    <section class="transform-next">
-
-        <div class="transform-wrap">
-
-            <p class="transform-label">
-                Continue Exploring
-            </p>
-
-            <h2>
-                Innovation Requires
-                <span class="transform-green">
-                    Protection.
-                </span>
-            </h2>
-
-            <p class="transform-copy">
-                Creating innovative solutions is only
-                part of the equation. Understanding
-                how to protect information, systems,
-                and digital experiences is equally
-                important.
-            </p>
-
-            <div class="transform-buttons">
-
-                <a class="transform-button"
-                   href="protect.html">
-                    Next Dimension: PROTECT. &rarr;
-                </a>
-
-                <a class="transform-button transform-button-secondary"
-                   href="create.html">
-                    &larr; Previous Dimension
-                </a>
-
-                <a class="transform-button transform-button-secondary"
-                   href="portfolio.html">
-                    Back to Portfolio
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-</main>
-
-<footer class="transform-footer">
-
-    <div class="transform-wrap">
-        TYVERSE. &copy; 2026 TyVita Tucker.
-        Imagine. Design. Transform.
-    </div>
-
-</footer>
+    </footer>
 
 </body>
 </html>
