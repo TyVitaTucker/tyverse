@@ -4,770 +4,1615 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore TyVita Tucker's cybersecurity, cloud computing, and secure digital design capabilities.">
-
-    <title>PROTECT. | TYVERSE</title>
+    <meta name="description" content="Explore TyVita Tucker's cybersecurity work in cloud security, enterprise risk management, governance, and industrial resilience.">
+    <title>PROTECT. | TYVERSE.</title>
 
     <link rel="stylesheet" href="style.css">
 
     <style>
-
         :root {
-            --protect-accent: #cc66ff;
-            --protect-background: #100d19;
-            --protect-surface: #21182f;
-            --protect-muted: #c9beda;
+            --p-bg: #100d19;
+            --p-surface: #21182f;
+            --p-purple: #cc66ff;
+            --p-pink: #ff1493;
+            --p-lime: #d4ff00;
+            --p-muted: #c9beda;
+            --p-border: #594375;
         }
 
-        .protect-wrap {
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--p-bg);
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
+
+        .p-wrap {
             width: 86%;
             max-width: 1400px;
-            margin: 0 auto;
+            margin: auto;
         }
 
-        .protect-header {
-            background: #100d19;
-            border-bottom: 1px solid #594375;
-            padding: 28px 0;
+        .p-header {
+            position: relative;
+            padding: 24px 0;
+            background: var(--p-bg);
+            border-bottom: 1px solid var(--p-border);
         }
 
-        .protect-header-inner {
+        .p-nav {
             display: flex;
-            align-items: center;
             justify-content: space-between;
+            align-items: center;
             flex-wrap: wrap;
             gap: 24px;
         }
 
-        .protect-logo {
+        .p-logo {
             font-size: 32px;
             font-weight: 900;
-            color: #ffffff;
+            letter-spacing: -1.5px;
             text-decoration: none;
+            color: #ffffff !important;
         }
 
-        .protect-nav {
+        .p-logo span {
+            color: var(--p-pink);
+        }
+
+        .p-logo b {
+            color: var(--p-lime);
+        }
+
+        .p-links {
             display: flex;
             flex-wrap: wrap;
             gap: 24px;
         }
 
-        .protect-nav a {
+        .p-links a {
             color: #ffffff;
-            font-size: 14px;
-            font-weight: 700;
             text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
             letter-spacing: 1px;
         }
 
-        .protect-nav a:hover {
-            color: #d4ff00;
+        .p-links a:hover,
+        .p-links a.active {
+            color: var(--p-purple);
         }
 
-        .protect-hero {
-            padding: 85px 0;
-            background: radial-gradient(
-                ellipse at top right,
-                #43205e,
-                #100d19 70%
-            );
+        .p-hero {
+            padding: 100px 0 85px;
+            background:
+                radial-gradient(
+                    ellipse at 85% 25%,
+                    rgba(204, 102, 255, 0.18),
+                    transparent 45%
+                ),
+                linear-gradient(
+                    135deg,
+                    #100d19,
+                    #28173e,
+                    #100d19
+                );
+            border-bottom: 1px solid var(--p-border);
         }
 
-        .protect-label {
-            color: var(--protect-accent);
-            font-size: 14px;
-            font-weight: 700;
+        .p-eyebrow {
+            color: var(--p-purple);
+            font-size: 13px;
+            font-weight: 800;
             letter-spacing: 3px;
             text-transform: uppercase;
-            margin-bottom: 24px;
-        }
-
-        .protect-hero h1 {
-            font-size: clamp(42px, 10vw, 135px);
-            line-height: 1.1;
-            margin-bottom: 20px;
-            overflow-wrap: anywhere;
-        }
-
-        .protect-hero h2 {
-            font-size: clamp(25px, 4vw, 45px);
-            margin-bottom: 24px;
-        }
-
-        .protect-purple {
-            color: var(--protect-accent);
-        }
-
-        .protect-copy {
-            color: var(--protect-muted);
-            font-size: 18px;
-            line-height: 1.8;
-            max-width: 1050px;
-            margin-bottom: 24px;
-        }
-
-        .protect-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-top: 30px;
-        }
-
-        .protect-tag {
-            border: 1px solid var(--protect-accent);
-            border-radius: 30px;
-            padding: 10px 18px;
-            font-size: 14px;
-            color: #ffffff;
-        }
-
-        .protect-breadcrumb {
-            padding: 25px 0;
-            font-size: 14px;
-            color: var(--protect-muted);
-        }
-
-        .protect-breadcrumb a {
-            color: #d4ff00;
-            text-decoration: none;
-        }
-
-        .protect-section {
-            padding: 65px 0;
-            border-bottom: 1px solid #594375;
-        }
-
-        .protect-alternate {
-            background: #191322;
-        }
-
-        .protect-project-grid {
-            display: grid;
-            grid-template-columns: 1.1fr 1fr;
-            align-items: start;
-            gap: 50px;
-        }
-
-        .protect-media {
-            background: var(--protect-surface);
-            border: 1px solid #594375;
-            border-radius: 14px;
-            overflow: hidden;
-        }
-
-        .protect-placeholder {
-            aspect-ratio: 4 / 3;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 30px;
-            background: radial-gradient(
-                ellipse at center,
-                #48255f,
-                #21182f 75%
-            );
-        }
-
-        .protect-placeholder-number {
-            font-size: 80px;
-            font-weight: 900;
-            color: var(--protect-accent);
-        }
-
-        .protect-placeholder p {
-            color: var(--protect-muted);
-            font-size: 16px;
-            line-height: 1.6;
-            margin-top: 15px;
-        }
-
-        .protect-media img,
-        .protect-media video {
-            display: block;
-            width: 100%;
-            height: auto;
-        }
-
-        .protect-section h2 {
-            font-size: clamp(28px, 4vw, 45px);
-            line-height: 1.2;
-            margin-bottom: 24px;
-        }
-
-        .protect-section h3 {
-            font-size: 20px;
-            color: #ffffff;
-            margin-bottom: 15px;
-        }
-
-        .protect-description {
-            color: var(--protect-muted);
-            font-size: 17px;
-            line-height: 1.8;
-            margin-bottom: 20px;
-        }
-
-        .protect-meta {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
-            margin: 25px 0;
-            padding: 24px 0;
-            border-top: 1px solid #594375;
-            border-bottom: 1px solid #594375;
-        }
-
-        .protect-meta dt {
-            color: var(--protect-accent);
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            margin-bottom: 8px;
-        }
-
-        .protect-meta dd {
-            color: #ffffff;
-            font-size: 15px;
-            line-height: 1.6;
-            margin: 0;
-        }
-
-        .protect-card-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-            margin-top: 35px;
-        }
-
-        .protect-card {
-            background: var(--protect-surface);
-            border: 1px solid #594375;
-            border-top: 3px solid var(--protect-accent);
-            border-radius: 12px;
-            padding: 30px;
-        }
-
-        .protect-card-label {
-            color: var(--protect-accent);
-            font-size: 14px;
-            font-weight: 700;
-            letter-spacing: 2px;
             margin-bottom: 18px;
         }
 
-        .protect-card h3 {
-            font-size: 24px;
-            line-height: 1.3;
-            margin-bottom: 15px;
+        .p-hero h1 {
+            font-size: clamp(55px, 9vw, 125px);
+            line-height: 1;
+            letter-spacing: -5px;
+            margin: 0 0 24px;
+            color: #ffffff;
         }
 
-        .protect-card p {
-            color: var(--protect-muted);
-            font-size: 16px;
-            line-height: 1.7;
+        .p-hero h1 span {
+            color: var(--p-purple);
         }
 
-        .protect-note {
-            color: var(--protect-muted);
-            font-size: 14px;
-            line-height: 1.7;
-            padding: 18px;
-            border-left: 3px solid var(--protect-accent);
-            background: #191322;
-            margin-top: 25px;
+        .p-hero h2 {
+            font-size: clamp(26px, 4vw, 48px);
+            line-height: 1.2;
+            margin: 0 0 24px;
+            color: #ffffff;
         }
 
-        .protect-buttons {
+        .p-hero p {
+            color: var(--p-muted);
+            font-size: 18px;
+            max-width: 850px;
+        }
+
+        .p-tags {
             display: flex;
             flex-wrap: wrap;
-            gap: 20px;
-            margin-top: 30px;
+            gap: 10px;
+            margin-top: 28px;
         }
 
-        .protect-button {
-            display: inline-block;
-            padding: 17px 26px;
-            background: #d4ff00;
-            color: #100d19;
-            border-radius: 6px;
-            text-decoration: none;
+        .p-tag {
+            padding: 8px 15px;
+            border: 1px solid var(--p-border);
+            border-radius: 30px;
+            background: rgba(33, 24, 47, 0.8);
+            color: var(--p-muted);
+            font-size: 12px;
             font-weight: 700;
         }
 
-        .protect-button-secondary {
-            background: transparent;
+        .p-section {
+            padding: 65px 0;
+        }
+
+        .p-section-title {
+            font-size: clamp(30px, 4vw, 48px);
+            line-height: 1.2;
             color: #ffffff;
-            border: 1px solid #8b5cf6;
+            margin: 0 0 18px;
         }
 
-        .protect-button:hover {
-            background: #ffffff;
-            color: #100d19;
+        .p-intro {
+            color: var(--p-muted);
+            max-width: 900px;
+            margin-bottom: 30px;
         }
 
-        .protect-nav a:focus-visible,
-        .protect-button:focus-visible,
-        .protect-breadcrumb a:focus-visible {
-            outline: 3px solid #00d9ff;
-            outline-offset: 5px;
+        .p-index {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
         }
 
-        .protect-footer {
-            border-top: 1px solid #594375;
-            padding: 28px 0;
-            color: var(--protect-muted);
+        .p-index-card {
+            display: block;
+            padding: 30px;
+            border: 1px solid var(--p-border);
+            border-radius: 16px;
+            background: var(--p-surface);
+            text-decoration: none;
+            color: #ffffff !important;
+            transition: transform 0.25s, border-color 0.25s;
+        }
+
+        .p-index-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--p-purple);
+        }
+
+        .p-index-number {
+            display: block;
+            font-size: 38px;
+            font-weight: 900;
+            color: var(--p-purple);
+        }
+
+        .p-index-card h3 {
+            color: #ffffff;
+            font-size: 23px;
+            line-height: 1.3;
+            margin: 8px 0;
+        }
+
+        .p-index-card p {
+            color: var(--p-muted);
+            margin-bottom: 12px;
+        }
+
+        .p-index-link {
+            color: var(--p-purple);
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .p-project {
+            padding: 65px 0;
+            border-top: 1px solid var(--p-border);
+            scroll-margin-top: 30px;
+        }
+
+        .p-project-title {
+            font-size: clamp(32px, 5vw, 58px);
+            line-height: 1.15;
+            margin: 10px 0 16px;
+            color: #ffffff;
+        }
+
+        .p-project-subtitle {
+            color: var(--p-purple);
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+
+        .p-meta {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+            margin: 30px 0;
+        }
+
+        .p-meta-item {
+            background: var(--p-surface);
+            border: 1px solid var(--p-border);
+            border-radius: 12px;
+            padding: 18px;
+        }
+
+        .p-meta-label {
+            display: block;
+            color: var(--p-purple);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 7px;
+        }
+
+        .p-meta-value {
+            font-size: 14px;
+            color: #ffffff;
+        }
+
+        .p-content-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 30px;
+            align-items: start;
+            margin: 30px 0;
+        }
+
+        .p-copy h3 {
+            color: #ffffff;
+            font-size: 24px;
+            margin: 0 0 14px;
+        }
+
+        .p-copy p {
+            color: var(--p-muted);
+            font-size: 16px;
+            margin: 0 0 20px;
+        }
+
+        .p-challenge {
+            background: var(--p-surface);
+            border: 1px solid var(--p-border);
+            border-left: 4px solid var(--p-purple);
+            border-radius: 12px;
+            padding: 28px;
+        }
+
+        .p-challenge h3 {
+            color: var(--p-purple);
+            font-size: 20px;
+            margin: 0 0 14px;
+        }
+
+        .p-challenge p {
+            color: var(--p-muted);
+            margin: 0 0 20px;
+        }
+
+        .p-challenge ul {
+            padding-left: 20px;
+            color: var(--p-muted);
+            margin-bottom: 0;
+        }
+
+        .p-challenge li {
+            margin-bottom: 10px;
+        }
+
+        .p-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+            margin: 30px 0;
+        }
+
+        .p-media {
+            margin: 0;
+            background: var(--p-surface);
+            border: 1px solid var(--p-border);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .p-media a {
+            display: block;
+            background: #100d19;
+        }
+
+        .p-media img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: contain;
+            transition: opacity 0.25s;
+        }
+
+        .p-media a:hover img {
+            opacity: 0.85;
+        }
+
+        .p-media.featured {
+            grid-column: 1 / -1;
+        }
+
+        .p-media.featured img {
+            max-height: 600px;
+        }
+
+        .p-report-gallery .p-media img {
+            aspect-ratio: auto;
+            height: 480px;
+            padding: 16px;
+        }
+
+        .p-media figcaption {
+            padding: 20px;
+            color: var(--p-muted);
             font-size: 14px;
         }
 
-        @media (max-width: 850px) {
+        .p-media figcaption strong {
+            display: block;
+            color: #ffffff;
+            font-size: 17px;
+            margin-bottom: 6px;
+        }
 
-            .protect-project-grid,
-            .protect-card-grid {
+        .p-media-label {
+            display: block;
+            color: var(--p-purple);
+            font-size: 10px;
+            letter-spacing: 1.5px;
+            font-weight: 800;
+            margin-bottom: 7px;
+        }
+
+        .p-framework {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .p-framework-item {
+            background: var(--p-surface);
+            border: 1px solid var(--p-border);
+            border-top: 3px solid var(--p-purple);
+            border-radius: 12px;
+            padding: 22px;
+        }
+
+        .p-framework-item span {
+            color: var(--p-purple);
+            font-size: 28px;
+            font-weight: 900;
+        }
+
+        .p-framework-item h4 {
+            color: #ffffff;
+            font-size: 17px;
+            margin: 8px 0;
+        }
+
+        .p-framework-item p {
+            color: var(--p-muted);
+            font-size: 13px;
+            margin: 0;
+        }
+
+        .p-document {
+            background: var(--p-surface);
+            border: 1px solid var(--p-border);
+            border-radius: 16px;
+            overflow: hidden;
+            margin: 35px 0;
+        }
+
+        .p-document-header {
+            padding: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .p-document-header h3 {
+            color: #ffffff;
+            font-size: 23px;
+            margin: 0 0 6px;
+        }
+
+        .p-document-header p {
+            color: var(--p-muted);
+            font-size: 14px;
+            margin: 0;
+        }
+
+        .p-document-viewer {
+            width: 100%;
+            height: 720px;
+            display: block;
+            border: none;
+            background: #ffffff;
+        }
+
+        .p-document-note {
+            padding: 15px 25px;
+            color: var(--p-muted);
+            font-size: 13px;
+            border-top: 1px solid var(--p-border);
+        }
+
+        .p-document-note a {
+            color: var(--p-purple);
+        }
+
+        .p-outcome {
+            background: linear-gradient(
+                135deg,
+                rgba(204, 102, 255, 0.09),
+                var(--p-surface)
+            );
+            border: 1px solid rgba(204, 102, 255, 0.45);
+            border-radius: 16px;
+            padding: 30px;
+            margin: 35px 0 0;
+        }
+
+        .p-outcome h3 {
+            color: var(--p-purple);
+            font-size: 24px;
+            margin: 0 0 12px;
+        }
+
+        .p-outcome p {
+            color: var(--p-muted);
+            margin: 0;
+        }
+
+        .p-disclosure {
+            margin: 20px 0 60px;
+            padding: 24px;
+            border: 1px solid var(--p-border);
+            border-radius: 12px;
+            background: rgba(33, 24, 47, 0.7);
+        }
+
+        .p-disclosure h3 {
+            color: var(--p-purple);
+            font-size: 15px;
+            margin: 0 0 8px;
+        }
+
+        .p-disclosure p {
+            font-size: 13px;
+            color: var(--p-muted);
+            margin: 0;
+        }
+
+        .p-next {
+            padding: 65px 0;
+            text-align: center;
+            background: linear-gradient(
+                135deg,
+                #28173e,
+                #100d19
+            );
+            border-top: 1px solid var(--p-border);
+        }
+
+        .p-next h2 {
+            color: #ffffff;
+            font-size: clamp(28px, 4vw, 46px);
+            line-height: 1.2;
+            margin: 0 0 15px;
+        }
+
+        .p-next p {
+            color: var(--p-muted);
+            max-width: 700px;
+            margin: 0 auto 28px;
+        }
+
+        .p-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        body a.p-button {
+            display: inline-block;
+            padding: 15px 25px;
+            background: var(--p-purple);
+            border: 2px solid var(--p-purple);
+            border-radius: 8px;
+            color: #100d19 !important;
+            font-size: 14px;
+            font-weight: 800;
+            text-decoration: none;
+            transition: transform 0.2s;
+        }
+
+        body a.p-button.secondary {
+            background: transparent;
+            color: #ffffff !important;
+            border-color: var(--p-border);
+        }
+
+        .p-button:hover {
+            transform: translateY(-3px);
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--p-lime);
+            outline-offset: 5px;
+        }
+
+        .p-footer {
+            padding: 35px 0;
+            border-top: 1px solid var(--p-border);
+            text-align: center;
+            color: var(--p-muted);
+            font-size: 13px;
+        }
+
+        .p-footer .p-logo {
+            display: inline-block;
+            margin-bottom: 10px;
+            font-size: 25px;
+        }
+
+        @media (max-width: 900px) {
+            .p-meta,
+            .p-framework {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .p-content-grid {
                 grid-template-columns: 1fr;
-                gap: 30px;
             }
 
-            .protect-section,
-            .protect-hero {
-                padding: 45px 0;
+            .p-document-viewer {
+                height: 600px;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .p-wrap {
+                width: 92%;
             }
 
-            .protect-nav {
+            .p-hero {
+                padding: 65px 0;
+            }
+
+            .p-hero h1 {
+                letter-spacing: -2px;
+            }
+
+            .p-index,
+            .p-gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .p-links {
                 gap: 14px;
             }
 
-        }
-
-        @media (max-width: 450px) {
-
-            .protect-meta {
-                grid-template-columns: 1fr;
+            .p-links a {
+                font-size: 11px;
             }
 
-            .protect-copy,
-            .protect-description {
-                font-size: 16px;
+            .p-section,
+            .p-project {
+                padding: 45px 0;
             }
 
+            .p-meta-item,
+            .p-framework-item {
+                padding: 14px;
+            }
+
+            .p-challenge,
+            .p-outcome {
+                padding: 22px;
+            }
+
+            .p-report-gallery .p-media img {
+                height: auto;
+                max-height: 500px;
+            }
+
+            .p-document-viewer {
+                height: 480px;
+            }
+
+            .p-document-header {
+                padding: 20px;
+            }
+
+            .p-document-header .p-button {
+                width: 100%;
+                text-align: center;
+            }
         }
 
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
     </style>
 </head>
 
 <body>
 
-<header class="protect-header">
+    <header class="p-header">
+        <div class="p-wrap p-nav">
 
-    <div class="protect-wrap protect-header-inner">
+            <a href="index.html" class="p-logo">
+                TY<span>VERSE</span><b>.</b>
+            </a>
 
-        <a class="protect-logo" href="index.html">
-            TY<span style="color:#ff1493;">VERSE</span><span style="color:#d4ff00;">.</span>
-        </a>
-
-        <nav class="protect-nav" aria-label="Main navigation">
-            <a href="index.html">HOME</a>
-            <a href="about.html">ABOUT</a>
-            <a href="portfolio.html">PORTFOLIO</a>
-            <a href="resume.html">RÉSUMÉ</a>
-            <a href="contact.html">CONTACT</a>
-        </nav>
-
-    </div>
-
-</header>
-
-<main>
-
-    <section class="protect-hero">
-
-        <div class="protect-wrap">
-
-            <p class="protect-label">
-                03 / The Technology Dimension
-            </p>
-
-            <h1>
-                PROTECT<span class="protect-purple">.</span>
-            </h1>
-
-            <h2>Creativity, Meet Security.</h2>
-
-            <p class="protect-copy">
-                The future isn't just about what we can
-                create. It's about how we protect what
-                we create.
-            </p>
-
-            <p class="protect-copy">
-                My interest in cybersecurity extends beyond
-                protecting systems and information. It
-                influences how I approach digital design,
-                emerging technologies, cloud environments,
-                and the development of responsible,
-                sustainable digital solutions.
-            </p>
-
-            <div class="protect-tags">
-
-                <span class="protect-tag">
-                    Cybersecurity
-                </span>
-
-                <span class="protect-tag">
-                    Cloud Computing
-                </span>
-
-                <span class="protect-tag">
-                    Amazon Web Services
-                </span>
-
-                <span class="protect-tag">
-                    Risk Management
-                </span>
-
-                <span class="protect-tag">
-                    Secure Design
-                </span>
-
-                <span class="protect-tag">
-                    Information Protection
-                </span>
-
-            </div>
+            <nav class="p-links" aria-label="Main navigation">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="portfolio.html" class="active">PORTFOLIO</a>
+                <a href="resume.html">RÉSUMÉ</a>
+                <a href="contact.html">CONTACT</a>
+            </nav>
 
         </div>
+    </header>
 
-    </section>
+    <main>
 
-    <div class="protect-wrap protect-breadcrumb">
+        <!-- HERO -->
 
-        <a href="portfolio.html">Portfolio</a>
-        / PROTECT.
+        <section class="p-hero">
+            <div class="p-wrap">
 
-    </div>
+                <div class="p-eyebrow">
+                    03 / The Technology Dimension
+                </div>
 
-    <!-- PROJECT 08 -->
+                <h1>PROTECT<span>.</span></h1>
 
-    <section class="protect-section" id="project-08">
+                <h2>Creativity, Meet Security.</h2>
 
-        <div class="protect-wrap protect-project-grid">
+                <p>
+                    I believe the responsibility of a designer
+                    extends beyond creating something that looks
+                    good or functions well. The experiences,
+                    systems, and solutions we build must also
+                    protect the people and organizations that
+                    depend on them. My cybersecurity background
+                    allows me to approach innovation with a
+                    deeper understanding of risk, resilience,
+                    governance, and responsible technology design.
+                </p>
 
-            <div>
+                <div class="p-tags">
+                    <span class="p-tag">Cybersecurity</span>
+                    <span class="p-tag">Cloud Security</span>
+                    <span class="p-tag">Enterprise Risk Management</span>
+                    <span class="p-tag">Security Governance</span>
+                    <span class="p-tag">Critical Infrastructure</span>
+                    <span class="p-tag">Digital Resilience</span>
+                </div>
 
-                <div class="protect-media">
+            </div>
+        </section>
 
-                    <!-- Replace with actual academic project media -->
+        <!-- PROJECT INDEX -->
 
-                    <div class="protect-placeholder">
+        <section class="p-section">
+            <div class="p-wrap">
 
-                        <span class="protect-placeholder-number">
-                            08
+                <div class="p-eyebrow">
+                    Selected Academic Work
+                </div>
+
+                <h2 class="p-section-title">
+                    Security With Purpose.
+                </h2>
+
+                <p class="p-intro">
+                    These projects demonstrate my ability to
+                    communicate complex cybersecurity concepts,
+                    evaluate technology risks, and develop
+                    strategies that align security with business
+                    objectives. They reflect the intersection
+                    of technical knowledge, visual communication,
+                    strategic leadership, and organizational
+                    resilience.
+                </p>
+
+                <div class="p-index">
+
+                    <a href="#project-08" class="p-index-card">
+
+                        <span class="p-index-number">08.</span>
+
+                        <h3>
+                            Cloud Security Architecture &amp;
+                            Shared Responsibility
+                        </h3>
+
+                        <p>
+                            Cloud service models, security
+                            responsibilities, business continuity,
+                            and executive communication.
+                        </p>
+
+                        <span class="p-index-link">
+                            EXPLORE PROJECT &rarr;
                         </span>
 
-                        <p>Cloud Security Project</p>
+                    </a>
 
-                        <p>Project media coming soon</p>
+                    <a href="#project-09" class="p-index-card">
+
+                        <span class="p-index-number">09.</span>
+
+                        <h3>
+                            Cybersecurity Governance &amp;
+                            Industrial Resilience
+                        </h3>
+
+                        <p>
+                            Enterprise risk management,
+                            critical infrastructure protection,
+                            and cross-sector collaboration.
+                        </p>
+
+                        <span class="p-index-link">
+                            EXPLORE PROJECT &rarr;
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECT 08 -->
+
+        <article class="p-project" id="project-08">
+            <div class="p-wrap">
+
+                <div class="p-eyebrow">
+                    Project 08 / Cloud Security
+                </div>
+
+                <h2 class="p-project-title">
+                    Cloud Security Architecture &amp;
+                    Shared Responsibility
+                </h2>
+
+                <div class="p-project-subtitle">
+                    Understanding Where Responsibility Lives.
+                </div>
+
+                <div class="p-meta">
+
+                    <div class="p-meta-item">
+                        <span class="p-meta-label">Year</span>
+                        <span class="p-meta-value">2026</span>
+                    </div>
+
+                    <div class="p-meta-item">
+                        <span class="p-meta-label">Course</span>
+                        <span class="p-meta-value">
+                            CMIT 436 / Security in the Cloud
+                        </span>
+                    </div>
+
+                    <div class="p-meta-item">
+                        <span class="p-meta-label">My Role</span>
+                        <span class="p-meta-value">
+                            Cloud Security Architect
+                            (Academic Scenario)
+                        </span>
+                    </div>
+
+                    <div class="p-meta-item">
+                        <span class="p-meta-label">Media</span>
+                        <span class="p-meta-value">
+                            Executive Presentation &amp;
+                            Visual Communication
+                        </span>
+                    </div>
+
+                </div>
+
+                <div class="p-content-grid">
+
+                    <div class="p-copy">
+
+                        <h3>Project Overview</h3>
+
+                        <p>
+                            For this academic project, I developed
+                            an executive presentation evaluating
+                            cloud computing and security
+                            considerations for Best Clothes Online
+                            Inc., a fictional business scenario.
+                            The presentation examines Infrastructure
+                            as a Service (IaaS), Platform as a
+                            Service (PaaS), and Software as a
+                            Service (SaaS), with particular
+                            attention to how security
+                            responsibilities change across
+                            different cloud service models.
+                        </p>
+
+                        <p>
+                            I used structured comparisons,
+                            visual explanations, and business-focused
+                            recommendations to communicate technical
+                            concepts to an executive audience.
+                            The presentation considers security
+                            responsibilities, recovery options,
+                            costs, and organizational needs to
+                            support informed cloud adoption
+                            decisions. Rather than presenting
+                            cybersecurity as an isolated technical
+                            function, this project connects cloud
+                            security with business continuity,
+                            operational requirements, and strategic
+                            decision-making. It demonstrates my
+                            ability to translate complex technical
+                            information into accessible and
+                            purposeful digital communication.
+                        </p>
+
+                    </div>
+
+                    <aside class="p-challenge">
+
+                        <h3>The Business Challenge</h3>
+
+                        <p>
+                            Help organizational leadership
+                            understand cloud service options,
+                            associated security responsibilities,
+                            and the business considerations
+                            involved in selecting an appropriate
+                            cloud strategy.
+                        </p>
+
+                        <h3>My Contributions</h3>
+
+                        <ul>
+                            <li>Cloud service model analysis</li>
+                            <li>Shared responsibility research</li>
+                            <li>Security considerations and controls</li>
+                            <li>Business continuity analysis</li>
+                            <li>Cloud strategy recommendations</li>
+                            <li>Executive presentation design</li>
+                        </ul>
+
+                    </aside>
+
+                </div>
+
+                <div class="p-eyebrow">
+                    Visual Documentation
+                </div>
+
+                <div class="p-gallery">
+
+                    <figure class="p-media featured">
+
+                        <a href="cloud-security-cover.png"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img src="cloud-security-cover.png"
+                                 alt="Cover slide from the original cloud security academic presentation."
+                                 loading="lazy">
+
+                        </a>
+
+                        <figcaption>
+
+                            <span class="p-media-label">
+                                08A / Original Presentation
+                            </span>
+
+                            <strong>
+                                Cloud Security Executive Briefing
+                            </strong>
+
+                            The opening slide establishes the
+                            business context for an executive
+                            discussion of cloud computing and
+                            security considerations.
+                            Click the image to enlarge.
+
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="p-media">
+
+                        <a href="cloud-security-responsibility.png"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img src="cloud-security-responsibility.png"
+                                 alt="Presentation slide explaining cloud security shared responsibility."
+                                 loading="lazy">
+
+                        </a>
+
+                        <figcaption>
+
+                            <span class="p-media-label">
+                                08B / Security Communication
+                            </span>
+
+                            <strong>
+                                Shared Responsibility
+                            </strong>
+
+                            A visual explanation of how security
+                            responsibilities are distributed
+                            between cloud providers and customers.
+                            Click the image to enlarge.
+
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="p-media">
+
+                        <a href="cloud-security-comparison.png"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img src="cloud-security-comparison.png"
+                                 alt="Original presentation slide comparing cloud service models."
+                                 loading="lazy">
+
+                        </a>
+
+                        <figcaption>
+
+                            <span class="p-media-label">
+                                08C / Comparative Analysis
+                            </span>
+
+                            <strong>
+                                Evaluating Cloud Service Models
+                            </strong>
+
+                            A structured comparison supporting
+                            informed decisions about cloud
+                            computing options and business needs.
+                            Click the image to enlarge.
+
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+                <div class="p-eyebrow">
+                    Strategic Considerations
+                </div>
+
+                <div class="p-framework">
+
+                    <div class="p-framework-item">
+
+                        <span>01.</span>
+
+                        <h4>Evaluate</h4>
+
+                        <p>
+                            Compare cloud service models against
+                            organizational requirements.
+                        </p>
+
+                    </div>
+
+                    <div class="p-framework-item">
+
+                        <span>02.</span>
+
+                        <h4>Understand</h4>
+
+                        <p>
+                            Identify provider and customer
+                            security responsibilities.
+                        </p>
+
+                    </div>
+
+                    <div class="p-framework-item">
+
+                        <span>03.</span>
+
+                        <h4>Protect</h4>
+
+                        <p>
+                            Consider security controls,
+                            recovery, and business continuity.
+                        </p>
+
+                    </div>
+
+                    <div class="p-framework-item">
+
+                        <span>04.</span>
+
+                        <h4>Recommend</h4>
+
+                        <p>
+                            Communicate a cloud strategy
+                            aligned with business needs.
+                        </p>
 
                     </div>
 
                 </div>
 
-                <p class="protect-note">
-                    Academic project documentation will
-                    be presented without exposing account
-                    credentials, access keys, or sensitive
-                    configuration information.
-                </p>
+                <div class="p-eyebrow">
+                    Complete Project
+                </div>
+
+                <div class="p-document">
+
+                    <div class="p-document-header">
+
+                        <div>
+
+                            <h3>
+                                Cloud Security Presentation
+                            </h3>
+
+                            <p>
+                                Original academic presentation
+                                / PDF edition
+                            </p>
+
+                        </div>
+
+                        <a href="cloud-security.pdf"
+                           class="p-button"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            Open Full Presentation &nearr;
+
+                        </a>
+
+                    </div>
+
+                    <iframe
+                        class="p-document-viewer"
+                        src="cloud-security.pdf"
+                        title="Complete cloud security academic presentation"
+                        loading="lazy">
+                    </iframe>
+
+                    <div class="p-document-note">
+
+                        This PDF edition preserves the visual
+                        presentation but does not include
+                        original audio narration.
+
+                        If the embedded viewer does not load,
+                        <a href="cloud-security.pdf"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            open the presentation directly
+                        </a>.
+
+                    </div>
+
+                </div>
+
+                <div class="p-tags">
+                    <span class="p-tag">Cloud Computing</span>
+                    <span class="p-tag">IaaS</span>
+                    <span class="p-tag">PaaS</span>
+                    <span class="p-tag">SaaS</span>
+                    <span class="p-tag">Shared Responsibility</span>
+                    <span class="p-tag">Business Continuity</span>
+                    <span class="p-tag">Executive Communication</span>
+                </div>
+
+                <div class="p-outcome">
+
+                    <h3>Beyond the Cloud.</h3>
+
+                    <p>
+                        Cloud adoption is not simply a
+                        technology decision. It is a business
+                        decision that requires a clear
+                        understanding of accountability,
+                        security, operational needs, and risk.
+                        This project reflects my ability to
+                        connect technical considerations with
+                        strategic priorities and communicate
+                        them to decision-makers.
+                    </p>
+
+                </div>
 
             </div>
+        </article>
 
-            <div>
+        <!-- PROJECT 09 -->
 
-                <p class="protect-label">
-                    Project 08 / Cloud Security
-                </p>
+        <article class="p-project" id="project-09">
+            <div class="p-wrap">
 
-                <h2>
-                    Innovation Without
-                    <span class="protect-purple">
-                        Compromise.
-                    </span>
+                <div class="p-eyebrow">
+                    Project 09 / Cybersecurity Strategy
+                </div>
+
+                <h2 class="p-project-title">
+                    Cybersecurity Governance &amp;
+                    Industrial Resilience
                 </h2>
 
-                <dl class="protect-meta">
+                <div class="p-project-subtitle">
+                    Protecting More Than Technology.
+                </div>
 
-                    <div>
-                        <dt>Year</dt>
-                        <dd>2026</dd>
+                <div class="p-meta">
+
+                    <div class="p-meta-item">
+                        <span class="p-meta-label">Year</span>
+                        <span class="p-meta-value">2025</span>
                     </div>
 
-                    <div>
-                        <dt>Media</dt>
-                        <dd>Technical Project Documentation</dd>
+                    <div class="p-meta-item">
+                        <span class="p-meta-label">Course</span>
+                        <span class="p-meta-value">
+                            CSIA 350 / Cybersecurity in
+                            Business and Industry
+                        </span>
                     </div>
 
-                    <div>
-                        <dt>Course</dt>
-                        <dd>CMIT 436: Security in the Cloud</dd>
+                    <div class="p-meta-item">
+                        <span class="p-meta-label">My Role</span>
+                        <span class="p-meta-value">
+                            Cybersecurity Researcher &amp;
+                            Strategy Designer
+                        </span>
                     </div>
 
-                    <div>
-                        <dt>Project Type</dt>
-                        <dd>Academic Cybersecurity Project</dd>
+                    <div class="p-meta-item">
+                        <span class="p-meta-label">Media</span>
+                        <span class="p-meta-value">
+                            31-Page Strategic Report &amp;
+                            Visual Frameworks
+                        </span>
                     </div>
 
-                </dl>
+                </div>
 
-                <h3>About the Project</h3>
+                <div class="p-content-grid">
 
-                <p class="protect-description">
-                    Cloud security requires an understanding
-                    of the relationship between infrastructure,
-                    information, access, and risk. This academic
-                    project represents my exploration of
-                    security principles within cloud computing
-                    environments.
+                    <div class="p-copy">
+
+                        <h3>Project Overview</h3>
+
+                        <p>
+                            I developed a comprehensive
+                            cybersecurity management and
+                            collaboration portfolio focused on
+                            the manufacturing and Industrial
+                            Control Systems (ICS) sector.
+                            The report examines the relationship
+                            between Information Technology (IT),
+                            Operational Technology (OT),
+                            enterprise risk management, and
+                            organizational resilience. It
+                            considers how cybersecurity threats
+                            can affect production continuity,
+                            worker safety, supply chains,
+                            and economic stability.
+                        </p>
+
+                        <p>
+                            Through research, structured analysis,
+                            visual frameworks, and strategic
+                            recommendations, I proposed a
+                            sector-wide approach to cybersecurity
+                            governance and collaboration.
+                            The strategy includes shared threat
+                            intelligence, coordinated incident
+                            response, joint testing exercises,
+                            workforce development, and a phased
+                            implementation roadmap. The report
+                            communicates complex cybersecurity
+                            challenges through an organized
+                            narrative designed for business
+                            leaders and technical stakeholders.
+                            This project demonstrates my ability
+                            to connect cybersecurity with
+                            governance, strategic planning,
+                            operational requirements, and
+                            organizational decision-making.
+                        </p>
+
+                    </div>
+
+                    <aside class="p-challenge">
+
+                        <h3>The Business Challenge</h3>
+
+                        <p>
+                            Develop a coordinated cybersecurity
+                            strategy that addresses the
+                            interconnected risks of industrial
+                            operations while supporting
+                            production reliability, operational
+                            safety, and long-term resilience.
+                        </p>
+
+                        <h3>My Contributions</h3>
+
+                        <ul>
+                            <li>Industry threat landscape research</li>
+                            <li>Enterprise risk management analysis</li>
+                            <li>Regulatory and compliance research</li>
+                            <li>Cybersecurity governance design</li>
+                            <li>Cross-sector collaboration strategy</li>
+                            <li>Phased implementation planning</li>
+                            <li>Strategic report and visual design</li>
+                        </ul>
+
+                    </aside>
+
+                </div>
+
+                <div class="p-eyebrow">
+                    Visual Documentation
+                </div>
+
+                <div class="p-gallery p-report-gallery">
+
+                    <figure class="p-media">
+
+                        <a href="ics-security-cover.png"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img src="ics-security-cover.png"
+                                 alt="Cover page of the original Manufacturing and Industrial Control Systems cybersecurity management and collaboration report."
+                                 loading="lazy">
+
+                        </a>
+
+                        <figcaption>
+
+                            <span class="p-media-label">
+                                09A / Original Academic Report
+                            </span>
+
+                            <strong>
+                                Manufacturing and Industrial
+                                Control Systems
+                            </strong>
+
+                            Comprehensive Cybersecurity Management
+                            and Collaboration Portfolio,
+                            prepared for Cybersecurity in
+                            Business and Industry.
+                            Click the image to enlarge.
+
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="p-media">
+
+                        <a href="ics-security-framework.png"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img src="ics-security-framework.png"
+                                 alt="Enterprise risk management framework from the original industrial cybersecurity report."
+                                 loading="lazy">
+
+                        </a>
+
+                        <figcaption>
+
+                            <span class="p-media-label">
+                                09B / Strategic Visualization
+                            </span>
+
+                            <strong>
+                                Enterprise Risk Management
+                                Framework
+                            </strong>
+
+                            A supporting visual from the
+                            original report communicating
+                            enterprise risk management concepts
+                            within the industrial cybersecurity
+                            context. Click the image to enlarge.
+
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+                <div class="p-eyebrow">
+                    Strategic Priorities
+                </div>
+
+                <div class="p-framework">
+
+                    <div class="p-framework-item">
+
+                        <span>01.</span>
+
+                        <h4>Govern</h4>
+
+                        <p>
+                            Align cybersecurity leadership,
+                            accountability, and enterprise
+                            risk management.
+                        </p>
+
+                    </div>
+
+                    <div class="p-framework-item">
+
+                        <span>02.</span>
+
+                        <h4>Collaborate</h4>
+
+                        <p>
+                            Establish shared threat intelligence
+                            and trusted information exchange.
+                        </p>
+
+                    </div>
+
+                    <div class="p-framework-item">
+
+                        <span>03.</span>
+
+                        <h4>Respond</h4>
+
+                        <p>
+                            Coordinate incident response,
+                            communication, and recovery
+                            across organizations.
+                        </p>
+
+                    </div>
+
+                    <div class="p-framework-item">
+
+                        <span>04.</span>
+
+                        <h4>Strengthen</h4>
+
+                        <p>
+                            Build workforce readiness and
+                            resilience through shared exercises
+                            and continuous improvement.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="p-eyebrow">
+                    Complete Project
+                </div>
+
+                <div class="p-document">
+
+                    <div class="p-document-header">
+
+                        <div>
+
+                            <h3>
+                                Comprehensive Cybersecurity
+                                Management &amp; Collaboration
+                                Portfolio
+                            </h3>
+
+                            <p>
+                                Original academic report
+                                / 31 pages / PDF
+                            </p>
+
+                        </div>
+
+                        <a href="ics-security.pdf"
+                           class="p-button"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            Open Full Report &nearr;
+
+                        </a>
+
+                    </div>
+
+                    <iframe
+                        class="p-document-viewer"
+                        src="ics-security.pdf"
+                        title="Complete industrial cybersecurity management and collaboration report"
+                        loading="lazy">
+                    </iframe>
+
+                    <div class="p-document-note">
+
+                        The complete report includes the
+                        original research, supporting
+                        visualizations, strategic recommendations,
+                        implementation roadmap, and references.
+
+                        If the embedded viewer does not load,
+                        <a href="ics-security.pdf"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            open the report directly
+                        </a>.
+
+                    </div>
+
+                </div>
+
+                <div class="p-tags">
+                    <span class="p-tag">Enterprise Risk Management</span>
+                    <span class="p-tag">Industrial Control Systems</span>
+                    <span class="p-tag">Operational Technology</span>
+                    <span class="p-tag">Security Governance</span>
+                    <span class="p-tag">Incident Response</span>
+                    <span class="p-tag">Threat Intelligence</span>
+                    <span class="p-tag">Strategic Planning</span>
+                </div>
+
+                <div class="p-outcome">
+
+                    <h3>Beyond the Threat.</h3>
+
+                    <p>
+                        Cybersecurity is not limited to
+                        protecting devices, networks, or data.
+                        In industrial environments, security
+                        also supports worker safety, production
+                        continuity, organizational trust,
+                        and economic stability. This project
+                        reflects my belief that effective
+                        cybersecurity requires technical
+                        knowledge, strategic leadership,
+                        collaboration, and a clear understanding
+                        of the business it protects.
+                    </p>
+
+                </div>
+
+            </div>
+        </article>
+
+        <!-- ACADEMIC CONTEXT -->
+
+        <div class="p-wrap">
+
+            <aside class="p-disclosure">
+
+                <h3>Academic Project Context</h3>
+
+                <p>
+                    The projects featured in this dimension
+                    were completed as part of my cybersecurity
+                    coursework at the University of Maryland
+                    Global Campus. They demonstrate academic
+                    research, technical analysis, visual
+                    communication, and strategic recommendations.
+                    Proposed architectures, strategies,
+                    and anticipated outcomes do not represent
+                    verified production implementations.
+                    Original references and source attributions
+                    are retained within the complete documents.
                 </p>
 
-                <p class="protect-description">
-                    My cybersecurity education complements
-                    my background in digital design and
-                    business transformation by encouraging
-                    me to consider security throughout
-                    the development process, rather than
-                    after a solution has been implemented.
+            </aside>
+
+        </div>
+
+        <!-- NEXT DIMENSION -->
+
+        <section class="p-next">
+            <div class="p-wrap">
+
+                <div class="p-eyebrow">
+                    Technology Meets Communication
+                </div>
+
+                <h2>
+                    Great Ideas Deserve to Be Understood.
+                </h2>
+
+                <p>
+                    Whether I am communicating a technical
+                    strategy, developing a digital experience,
+                    or telling a visual story, my objective
+                    remains the same: create meaningful
+                    connections between ideas and the people
+                    they are intended to reach.
                 </p>
 
+                <div class="p-buttons">
+
+                    <a href="connect.html" class="p-button">
+                        Next: CONNECT. &rarr;
+                    </a>
+
+                    <a href="portfolio.html"
+                       class="p-button secondary">
+                        Back to Portfolio
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="p-footer">
+        <div class="p-wrap">
+
+            <a href="index.html" class="p-logo">
+                TY<span>VERSE</span><b>.</b>
+            </a>
+
+            <div>
+                &copy; 2026 TyVita Tucker.
+                Imagine. Design. Transform.
             </div>
 
         </div>
-
-    </section>
-
-    <!-- TECHNICAL EDUCATION -->
-
-    <section class="protect-section protect-alternate">
-
-        <div class="protect-wrap">
-
-            <p class="protect-label">
-                My Technical Foundation
-            </p>
-
-            <h2>
-                Beyond the
-                <span class="protect-purple">
-                    Interface.
-                </span>
-            </h2>
-
-            <p class="protect-copy">
-                My minor in Cybersecurity complements
-                my Web and Digital Design education by
-                expanding my understanding of the
-                technologies, infrastructure, and security
-                considerations behind digital experiences.
-            </p>
-
-            <div class="protect-card-grid">
-
-                <article class="protect-card">
-
-                    <p class="protect-card-label">
-                        CMIT 326
-                    </p>
-
-                    <h3>Cloud Technologies</h3>
-
-                    <p>
-                        Exploring cloud computing concepts,
-                        service models, infrastructure,
-                        and the role of cloud technologies
-                        in modern organizations.
-                    </p>
-
-                </article>
-
-                <article class="protect-card">
-
-                    <p class="protect-card-label">
-                        CMIT 426
-                    </p>
-
-                    <h3>AWS Cloud</h3>
-
-                    <p>
-                        Developing an understanding of
-                        Amazon Web Services, cloud
-                        environments, and the technologies
-                        that support scalable digital
-                        solutions.
-                    </p>
-
-                </article>
-
-                <article class="protect-card">
-
-                    <p class="protect-card-label">
-                        CMIT 436
-                    </p>
-
-                    <h3>Security in the Cloud</h3>
-
-                    <p>
-                        Exploring security considerations,
-                        information protection, risk,
-                        and responsible management of
-                        cloud computing environments.
-                    </p>
-
-                </article>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- SECURITY PHILOSOPHY -->
-
-    <section class="protect-section">
-
-        <div class="protect-wrap">
-
-            <p class="protect-label">
-                My Security Philosophy
-            </p>
-
-            <h2>
-                Security Is Part of
-                <span class="protect-purple">
-                    the Design.
-                </span>
-            </h2>
-
-            <p class="protect-copy">
-                I believe security, accessibility, usability,
-                and innovation should not exist independently
-                of one another. They should be considered
-                together throughout the design and
-                development lifecycle.
-            </p>
-
-            <div class="protect-card-grid">
-
-                <article class="protect-card">
-
-                    <p class="protect-card-label">01 / DESIGN</p>
-
-                    <h3>Build With Awareness.</h3>
-
-                    <p>
-                        Consider potential risks, user
-                        privacy, and information protection
-                        during the earliest stages of
-                        solution development.
-                    </p>
-
-                </article>
-
-                <article class="protect-card">
-
-                    <p class="protect-card-label">02 / PEOPLE</p>
-
-                    <h3>Design for Trust.</h3>
-
-                    <p>
-                        Create digital experiences that
-                        respect the people using them,
-                        the information they share, and
-                        their expectations of privacy
-                        and security.
-                    </p>
-
-                </article>
-
-                <article class="protect-card">
-
-                    <p class="protect-card-label">03 / FUTURE</p>
-
-                    <h3>Innovate Responsibly.</h3>
-
-                    <p>
-                        Explore emerging technologies
-                        while considering their security
-                        implications, ethical responsibilities,
-                        and long-term impact.
-                    </p>
-
-                </article>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- NEXT DIMENSION -->
-
-    <section class="protect-section protect-alternate">
-
-        <div class="protect-wrap">
-
-            <p class="protect-label">
-                Continue Exploring
-            </p>
-
-            <h2>
-                Technology Creates
-                <span class="protect-purple">
-                    Possibilities.
-                </span>
-            </h2>
-
-            <p class="protect-copy">
-                Communication gives those possibilities
-                meaning. Explore how I combine creativity,
-                storytelling, marketing, and digital
-                media to connect ideas with people.
-            </p>
-
-            <div class="protect-buttons">
-
-                <a class="protect-button"
-                   href="connect.html">
-                    Next Dimension: CONNECT. &rarr;
-                </a>
-
-                <a class="protect-button protect-button-secondary"
-                   href="transform.html">
-                    &larr; Previous Dimension
-                </a>
-
-                <a class="protect-button protect-button-secondary"
-                   href="portfolio.html">
-                    Back to Portfolio
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-</main>
-
-<footer class="protect-footer">
-
-    <div class="protect-wrap">
-        TYVERSE. &copy; 2026 TyVita Tucker.
-        Imagine. Design. Transform.
-    </div>
-
-</footer>
+    </footer>
 
 </body>
 </html>
