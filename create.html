@@ -4,8 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore TyVita Tucker's extended reality, game design, 3D modeling, and virtual world-building projects.">
-
+    <meta name="description" content="Explore TyVita Tucker's virtual reality, augmented reality, game design, 3D modeling, and virtual world-building portfolio.">
     <title>CREATE. | TYVERSE</title>
 
     <link rel="stylesheet" href="style.css">
@@ -16,6 +15,13 @@
             --create-background: #100d19;
             --create-surface: #21182f;
             --create-muted: #c9beda;
+            --create-border: #594375;
+            --create-lime: #d4ff00;
+        }
+
+        body {
+            background: var(--create-background);
+            color: #ffffff;
         }
 
         .create-wrap {
@@ -27,7 +33,7 @@
         .create-header {
             position: relative;
             background: #100d19;
-            border-bottom: 1px solid #594375;
+            border-bottom: 1px solid var(--create-border);
             padding: 28px 0;
         }
 
@@ -61,7 +67,7 @@
         }
 
         .create-nav a:hover {
-            color: #d4ff00;
+            color: var(--create-lime);
         }
 
         .create-hero {
@@ -127,13 +133,59 @@
         }
 
         .create-breadcrumb a {
-            color: #d4ff00;
+            color: var(--create-lime);
             text-decoration: none;
         }
 
+        /* PROJECT NAVIGATION */
+
+        .project-index {
+            padding: 25px 0 40px;
+            border-bottom: 1px solid var(--create-border);
+        }
+
+        .project-index-grid {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        body a.project-index-link {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            padding: 20px;
+            background: var(--create-surface);
+            border: 1px solid var(--create-border);
+            border-radius: 8px;
+            color: #ffffff !important;
+            text-decoration: none;
+            font-size: 14px;
+            line-height: 1.5;
+            transition: border-color 0.2s, transform 0.2s;
+        }
+
+        .project-index-link span {
+            color: var(--create-accent);
+            font-size: 24px;
+            font-weight: 900;
+        }
+
+        body a.project-index-link:hover {
+            border-color: var(--create-accent);
+            transform: translateY(-3px);
+        }
+
+        /* SHARED PROJECT STYLING */
+
         .create-project {
             padding: 65px 0;
-            border-bottom: 1px solid #594375;
+            border-bottom: 1px solid var(--create-border);
+            scroll-margin-top: 25px;
+        }
+
+        .create-project:nth-of-type(even) {
+            background: #191322;
         }
 
         .create-project-grid {
@@ -143,43 +195,11 @@
             gap: 50px;
         }
 
-        .create-project:nth-of-type(even) {
-            background: #191322;
-        }
-
         .create-media {
             background: var(--create-surface);
-            border: 1px solid #594375;
+            border: 1px solid var(--create-border);
             border-radius: 14px;
             overflow: hidden;
-        }
-
-        .create-placeholder {
-            aspect-ratio: 4 / 3;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 30px;
-            background: radial-gradient(
-                ellipse at center,
-                #42234b,
-                #21182f 75%
-            );
-        }
-
-        .create-placeholder-number {
-            font-size: 80px;
-            font-weight: 900;
-            color: var(--create-accent);
-            opacity: 0.8;
-        }
-
-        .create-placeholder p {
-            color: var(--create-muted);
-            font-size: 16px;
-            margin-top: 15px;
         }
 
         .create-media img,
@@ -229,12 +249,12 @@
 
         .create-meta {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 20px;
             margin: 25px 0;
             padding: 24px 0;
-            border-top: 1px solid #594375;
-            border-bottom: 1px solid #594375;
+            border-top: 1px solid var(--create-border);
+            border-bottom: 1px solid var(--create-border);
         }
 
         .create-meta dt {
@@ -253,66 +273,77 @@
             margin: 0;
         }
 
-        /* PROJECT 02: INTERACTIVE VR GALLERY */
-
-        .vr-gallery {
-            padding: 16px;
-        }
-
-        .vr-gallery-heading {
+        .media-heading {
             color: var(--create-accent);
             font-size: 12px;
             font-weight: 700;
             letter-spacing: 2px;
             text-transform: uppercase;
-            margin-bottom: 16px;
+            margin-bottom: 18px;
         }
 
-        .vr-featured {
+        .media-note {
+            color: var(--create-muted);
+            font-size: 12px;
+            line-height: 1.7;
+            margin-top: 18px;
+        }
+
+        .media-padding {
+            padding: 20px;
+        }
+
+        /* INTERACTIVE GALLERIES */
+
+        .interactive-gallery {
+            padding: 16px;
+        }
+
+        .gallery-featured {
             background: #100d19;
-            border: 1px solid #594375;
+            border: 1px solid var(--create-border);
             border-radius: 10px;
             overflow: hidden;
         }
 
-        .vr-featured img {
+        .gallery-featured img {
             width: 100%;
             aspect-ratio: 2 / 1;
             object-fit: contain;
             background: #100d19;
         }
 
-        .vr-featured-caption {
+        .gallery-caption {
             padding: 20px;
             min-height: 125px;
         }
 
-        .vr-featured-caption h3 {
+        .gallery-caption h3 {
             color: #ffffff;
             font-size: 22px;
             margin: 0 0 10px;
         }
 
-        .vr-featured-caption p {
+        .gallery-caption p {
             color: var(--create-muted);
             font-size: 14px;
             line-height: 1.7;
             margin: 0;
         }
 
-        .vr-thumbnails {
+        .gallery-thumbnails {
             display: grid;
             grid-template-columns: repeat(4, minmax(0, 1fr));
             gap: 10px;
             margin-top: 16px;
         }
 
-        .vr-thumbnail {
+        .gallery-thumbnail {
             appearance: none;
             display: flex;
             flex-direction: column;
             background: #100d19;
-            border: 2px solid #594375;
+            border: 2px solid var(--create-border);
             border-radius: 8px;
             padding: 0;
             overflow: hidden;
@@ -322,13 +353,13 @@
             transition: border-color 0.2s, transform 0.2s;
         }
 
-        .vr-thumbnail img {
+        .gallery-thumbnail img {
             width: 100%;
             aspect-ratio: 16 / 9;
             object-fit: cover;
         }
 
-        .vr-thumbnail span {
+        .gallery-thumbnail span {
             display: block;
             width: 100%;
             padding: 10px 3px;
@@ -337,17 +368,17 @@
             text-align: center;
         }
 
-        .vr-thumbnail:hover {
+        .gallery-thumbnail:hover {
             border-color: #ffffff;
             transform: translateY(-3px);
         }
 
-        .vr-thumbnail[aria-pressed="true"] {
-            border-color: #ff1493;
+        .gallery-thumbnail[aria-pressed="true"] {
+            border-color: var(--create-accent);
             background: #42234b;
         }
 
-        .vr-gallery-instruction {
+        .gallery-instruction {
             color: var(--create-muted);
             font-size: 12px;
             text-align: center;
@@ -355,7 +386,7 @@
         }
 
         .vr-launch {
-            border-top: 1px solid #594375;
+            border-top: 1px solid var(--create-border);
             padding: 24px 8px 8px;
             margin-top: 24px;
             text-align: center;
@@ -380,59 +411,88 @@
             margin-top: 14px;
         }
 
-        .vr-paths {
+        /* INFORMATION CARDS */
+
+        .concept-cards {
             display: grid;
             grid-template-columns: 1fr;
             gap: 12px;
             margin: 20px 0;
         }
 
-        .vr-path {
-            background: #21182f;
-            border-left: 3px solid #ff1493;
+        .concept-card {
+            background: var(--create-surface);
+            border-left: 3px solid var(--create-accent);
             border-radius: 5px;
             padding: 14px 18px;
         }
 
-        .vr-path:nth-child(2) {
+        .concept-card:nth-child(2) {
             border-left-color: #00d9ff;
         }
 
-        .vr-path:nth-child(3) {
+        .concept-card:nth-child(3) {
             border-left-color: #00ed88;
         }
 
-        .vr-path strong {
+        .concept-card:nth-child(4) {
+            border-left-color: var(--create-lime);
+        }
+
+        .concept-card strong {
             display: block;
             color: #ffffff;
             font-size: 15px;
             margin-bottom: 5px;
         }
 
-        .vr-path p {
+        .concept-card p {
             color: var(--create-muted);
             font-size: 14px;
             line-height: 1.6;
             margin: 0;
         }
 
-        /* PROJECT 03: REFERENCE AND RECREATION */
-
-        .mug-showcase {
-            padding: 20px;
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 20px;
         }
 
-        .mug-showcase-heading {
-            color: #ff1493;
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 18px;
+        .process-step {
+            background: var(--create-surface);
+            border: 1px solid var(--create-border);
+            border-radius: 8px;
+            padding: 16px;
         }
+
+        .process-number {
+            display: block;
+            color: var(--create-accent);
+            font-size: 24px;
+            font-weight: 900;
+            margin-bottom: 8px;
+        }
+
+        .process-step strong {
+            display: block;
+            color: #ffffff;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .process-step p {
+            color: var(--create-muted);
+            font-size: 13px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* PROJECT 03: COFFEE MUG */
 
         .mug-featured {
-            border: 1px solid #594375;
+            border: 1px solid var(--create-border);
             border-radius: 10px;
             overflow: hidden;
             background: #383838;
@@ -472,7 +532,7 @@
 
         .mug-comparison-card {
             background: #100d19;
-            border: 1px solid #594375;
+            border: 1px solid var(--create-border);
             border-radius: 10px;
             overflow: hidden;
         }
@@ -493,19 +553,18 @@
             background: #ffffff;
         }
 
-.mug-render-image {
-    background: #383838;
-    transform: scale(2.05);
-    transform-origin: 55% 50%;
-}
-
-.mug-comparison-card a:hover img.mug-render-image {
-    transform: scale(2.15);
-}
+        .mug-render-image {
+            background: #383838;
+            transform: scale(2.05);
+            transform-origin: 55% 50%;
         }
 
         .mug-comparison-card a:hover img {
             transform: scale(1.05);
+        }
+
+        .mug-comparison-card a:hover img.mug-render-image {
+            transform: scale(2.15);
         }
 
         .mug-comparison-caption {
@@ -528,57 +587,273 @@
 
         .mug-original-label {
             display: inline-block;
-            color: #d4ff00;
+            color: var(--create-lime);
             font-size: 11px;
             font-weight: 700;
             letter-spacing: 1px;
             margin-bottom: 10px;
         }
 
-        .mug-source-note {
-            color: var(--create-muted);
-            font-size: 12px;
-            line-height: 1.7;
-            margin-top: 18px;
+        /* PROJECT 04: STAYING POSITIVE */
+
+        .game-screen {
+            border: 1px solid var(--create-border);
+            border-radius: 10px;
+            overflow: hidden;
+            background: #100d19;
+            margin-bottom: 20px !important;
         }
 
-        .mug-process {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 12px;
-            margin-top: 20px;
+        .game-screen img {
+            width: 100%;
+            height: auto;
         }
 
-        .mug-process-step {
-            background: #21182f;
-            border: 1px solid #594375;
-            border-radius: 8px;
-            padding: 16px;
-        }
-
-        .mug-process-number {
+        .game-screen a {
             display: block;
-            color: #ff1493;
-            font-size: 24px;
-            font-weight: 900;
-            margin-bottom: 8px;
         }
 
-        .mug-process-step strong {
+        .game-screen-caption {
+            padding: 18px;
+        }
+
+        .game-screen-caption strong {
             display: block;
             color: #ffffff;
-            font-size: 15px;
+            font-size: 18px;
             margin-bottom: 8px;
         }
 
-        .mug-process-step p {
+        .game-screen-caption p {
             color: var(--create-muted);
-            font-size: 13px;
-            line-height: 1.6;
+            font-size: 14px;
+            line-height: 1.7;
             margin: 0;
         }
 
-        /* SHARED NAVIGATION AND FOOTER */
+        .game-concept {
+            border: 1px solid var(--create-border);
+            border-radius: 10px;
+            padding: 20px;
+            background: #100d19;
+        }
+
+        .game-concept h3 {
+            margin-top: 0;
+        }
+
+        .game-flow {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .game-flow-step {
+            background: var(--create-surface);
+            border-radius: 8px;
+            padding: 16px 8px;
+            text-align: center;
+        }
+
+        .game-flow-symbol {
+            display: block;
+            font-size: 36px;
+            font-weight: 900;
+            margin-bottom: 10px;
+        }
+
+        .game-flow-step strong {
+            display: block;
+            font-size: 13px;
+            line-height: 1.5;
+            color: #ffffff;
+        }
+
+        .game-flow-step p {
+            font-size: 12px;
+            color: var(--create-muted);
+            line-height: 1.6;
+            margin-top: 8px;
+        }
+
+        /* PROJECT 05: BUNDLE.ME */
+
+        .ar-intro {
+            padding: 20px;
+        }
+
+        .ar-showcase {
+            display: grid;
+            grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+            gap: 14px;
+            align-items: stretch;
+        }
+
+        .ar-showcase-card {
+            background: #100d19;
+            border: 1px solid var(--create-border);
+            border-radius: 10px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .ar-image-frame {
+            background: #191322;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .ar-image-frame a {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        .ar-image-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .ar-showcase-caption {
+            padding: 16px;
+        }
+
+        .ar-showcase-caption strong {
+            display: block;
+            color: #ffffff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        .ar-showcase-caption p {
+            color: var(--create-muted);
+            font-size: 13px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .ar-workflow {
+            padding: 20px;
+            margin: 20px 0;
+            background: #100d19;
+            border: 1px solid var(--create-border);
+            border-radius: 10px;
+        }
+
+        .ar-workflow-step {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+            padding: 15px 0;
+        }
+
+        .ar-workflow-step + .ar-workflow-step {
+            border-top: 1px solid var(--create-border);
+        }
+
+        .ar-step-number {
+            flex: 0 0 40px;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--create-accent);
+            border-radius: 50%;
+            color: var(--create-accent);
+            font-size: 18px;
+            font-weight: 900;
+        }
+
+        .ar-workflow-step strong {
+            display: block;
+            color: #ffffff;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .ar-workflow-step p {
+            color: var(--create-muted);
+            font-size: 14px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .ar-development {
+            border-top: 1px solid var(--create-border);
+        }
+
+        .ar-development .gallery-featured img {
+            aspect-ratio: 16 / 10;
+        }
+
+        .ar-development .gallery-thumbnails {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .ar-development .gallery-thumbnail img {
+            object-fit: contain;
+            background: #191322;
+        }
+
+        .ar-validation {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .ar-validation-card {
+            background: var(--create-surface);
+            border: 1px solid var(--create-border);
+            border-radius: 8px;
+            padding: 16px 10px;
+            text-align: center;
+        }
+
+        .ar-validation-card strong {
+            display: block;
+            color: #00ed88;
+            font-size: 30px;
+            font-weight: 900;
+            margin-bottom: 6px;
+        }
+
+        .ar-validation-card span {
+            color: var(--create-muted);
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .prototype-note {
+            padding: 20px;
+            margin-top: 25px;
+            background: var(--create-surface);
+            border-left: 3px solid #00d9ff;
+            border-radius: 6px;
+        }
+
+        .prototype-note strong {
+            display: block;
+            color: #00d9ff;
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        .prototype-note p {
+            color: var(--create-muted);
+            font-size: 14px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        /* CLOSING SECTION */
 
         .create-next {
             padding: 65px 0;
@@ -600,7 +875,7 @@
         body a.create-button {
             display: inline-block;
             padding: 17px 26px;
-            background: #d4ff00;
+            background: var(--create-lime);
             color: #100d19 !important;
             border-radius: 6px;
             text-decoration: none;
@@ -622,17 +897,30 @@
         .create-nav a:focus-visible,
         .create-button:focus-visible,
         .create-breadcrumb a:focus-visible,
-        .vr-thumbnail:focus-visible,
-        .mug-showcase a:focus-visible {
+        .project-index-link:focus-visible,
+        .gallery-thumbnail:focus-visible,
+        .create-media a:focus-visible {
             outline: 3px solid #00d9ff;
             outline-offset: 4px;
         }
 
         .create-footer {
-            border-top: 1px solid #594375;
+            border-top: 1px solid var(--create-border);
             padding: 28px 0;
             color: var(--create-muted);
             font-size: 14px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 1100px) {
+            .project-index-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+
+            .ar-image-frame {
+                height: 240px;
+            }
         }
 
         @media (max-width: 850px) {
@@ -650,9 +938,17 @@
             .create-nav {
                 gap: 14px;
             }
+
+            .ar-image-frame {
+                height: 320px;
+            }
         }
 
-        @media (max-width: 450px) {
+        @media (max-width: 550px) {
+            .project-index-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
             .create-meta {
                 grid-template-columns: 1fr;
             }
@@ -662,30 +958,61 @@
                 font-size: 16px;
             }
 
-            .vr-thumbnails {
+            .gallery-thumbnails {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
             }
 
-            .vr-gallery,
-            .mug-showcase {
+            .interactive-gallery,
+            .media-padding,
+            .ar-intro {
                 padding: 12px;
             }
 
             .mug-comparison,
-            .mug-process {
+            .process-grid,
+            .ar-showcase {
                 grid-template-columns: 1fr;
+            }
+
+            .game-flow {
+                grid-template-columns: 1fr;
+            }
+
+            .ar-image-frame {
+                height: 280px;
+            }
+
+            .ar-development .gallery-thumbnails {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+
+            .ar-development .gallery-thumbnail span {
+                font-size: 10px;
+            }
+
+            .ar-validation-card {
+                padding: 12px 5px;
             }
         }
 
         @media (prefers-reduced-motion: reduce) {
-            .vr-thumbnail,
+            .gallery-thumbnail,
+            .project-index-link,
             .mug-comparison-card img {
                 transition: none;
             }
 
-            .vr-thumbnail:hover,
+            .gallery-thumbnail:hover,
+            .project-index-link:hover {
+                transform: none;
+            }
+
             .mug-comparison-card a:hover img {
                 transform: none;
+            }
+
+            .mug-comparison-card a:hover img.mug-render-image {
+                transform: scale(2.05);
             }
         }
     </style>
@@ -712,6 +1039,8 @@
 </header>
 
 <main>
+
+    <!-- CREATE HERO -->
 
     <section class="create-hero">
         <div class="create-wrap">
@@ -753,27 +1082,82 @@
         / CREATE.
     </div>
 
-    <!-- PROJECT 01 -->
+    <!-- PROJECT INDEX -->
+
+    <div class="project-index">
+        <div class="create-wrap">
+
+            <p class="create-label">
+                Explore the Projects
+            </p>
+
+            <nav class="project-index-grid"
+                 aria-label="CREATE project navigation">
+
+                <a class="project-index-link" href="#project-01">
+                    <span>01</span>
+                    After Hours at the Quad
+                </a>
+
+                <a class="project-index-link" href="#project-02">
+                    <span>02</span>
+                    Decompress Your Stress VR
+                </a>
+
+                <a class="project-index-link" href="#project-03">
+                    <span>03</span>
+                    Sunny Side Up
+                </a>
+
+                <a class="project-index-link" href="#project-04">
+                    <span>04</span>
+                    Staying Positive
+                </a>
+
+                <a class="project-index-link" href="#project-05">
+                    <span>05</span>
+                    Bundle.Me
+                </a>
+
+            </nav>
+
+        </div>
+    </div>
+
+    <!-- PROJECT 01: AFTER HOURS AT THE QUAD -->
 
     <section class="create-project" id="project-01">
         <div class="create-wrap create-project-grid">
 
             <div class="create-media">
+
                 <figure>
-                    <img
-                        src="after-hours-quad.png"
-                        alt="After Hours at the Quad virtual campus featuring illuminated pathways, seating areas, trees, and nighttime lighting."
-                        width="1024"
-                        height="512"
-                        loading="lazy">
+
+                    <a href="after-hours-quad.png"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <img
+                            src="after-hours-quad.png"
+                            alt="After Hours at the Quad virtual campus featuring illuminated pathways, seating areas, trees, and nighttime lighting."
+                            width="1024"
+                            height="512"
+                            loading="lazy">
+
+                    </a>
 
                     <figcaption class="create-media-caption">
+
                         <strong>After Hours at the Quad</strong>
+
                         An immersive nighttime campus environment
                         exploring community, spatial storytelling,
                         and virtual interaction.
+
                     </figcaption>
+
                 </figure>
+
             </div>
 
             <div>
@@ -866,36 +1250,36 @@
         </div>
     </section>
 
-    <!-- PROJECT 02 -->
+    <!-- PROJECT 02: DECOMPRESS YOUR STRESS VR -->
 
     <section class="create-project" id="project-02">
         <div class="create-wrap create-project-grid">
 
             <div class="create-media">
 
-                <div class="vr-gallery">
+                <div class="interactive-gallery"
+                     data-gallery="vr">
 
-                    <p class="vr-gallery-heading">
+                    <p class="media-heading">
                         Explore the Environments
                     </p>
 
-                    <figure class="vr-featured">
+                    <figure class="gallery-featured">
 
                         <img
-                            id="vr-featured-image"
+                            class="featured-image"
                             src="vr-control-room.png"
                             alt="Virtual reality control room with three illuminated navigation panels labeled Emotional, Social, and Mindful."
                             loading="lazy">
 
-                        <figcaption
-                            class="vr-featured-caption"
-                            aria-live="polite">
+                        <figcaption class="gallery-caption"
+                                    aria-live="polite">
 
-                            <h3 id="vr-featured-title">
+                            <h3 class="featured-title">
                                 The Control Room
                             </h3>
 
-                            <p id="vr-featured-description">
+                            <p class="featured-description">
                                 A symbolic representation of the
                                 brain, serving as the central
                                 navigation hub where users select
@@ -906,70 +1290,61 @@
 
                     </figure>
 
-                    <div
-                        class="vr-thumbnails"
-                        role="group"
-                        aria-label="Select a virtual reality environment">
+                    <div class="gallery-thumbnails"
+                         role="group"
+                         aria-label="Select a virtual reality environment">
 
-                        <button
-                            type="button"
-                            class="vr-thumbnail"
-                            data-environment="control"
-                            aria-label="View the Control Room"
-                            aria-pressed="true">
+                        <button type="button"
+                                class="gallery-thumbnail"
+                                data-item="control"
+                                aria-label="View the Control Room"
+                                aria-pressed="true">
 
-                            <img
-                                src="vr-control-room.png"
-                                alt=""
-                                loading="lazy">
+                            <img src="vr-control-room.png"
+                                 alt=""
+                                 loading="lazy">
 
                             <span>CONTROL</span>
 
                         </button>
 
-                        <button
-                            type="button"
-                            class="vr-thumbnail"
-                            data-environment="emotional"
-                            aria-label="View Family Connection"
-                            aria-pressed="false">
+                        <button type="button"
+                                class="gallery-thumbnail"
+                                data-item="emotional"
+                                aria-label="View Family Connection"
+                                aria-pressed="false">
 
-                            <img
-                                src="vr-emotional.png"
-                                alt=""
-                                loading="lazy">
+                            <img src="vr-emotional.png"
+                                 alt=""
+                                 loading="lazy">
 
                             <span>EMOTIONAL</span>
 
                         </button>
 
-                        <button
-                            type="button"
-                            class="vr-thumbnail"
-                            data-environment="social"
-                            aria-label="View Social Nightlife"
-                            aria-pressed="false">
+                        <button type="button"
+                                class="gallery-thumbnail"
+                                data-item="social"
+                                aria-label="View Social Nightlife"
+                                aria-pressed="false">
 
-                            <img
-                                src="vr-social.png"
-                                alt=""
-                                loading="lazy">
+                            <img src="vr-social.png"
+                                 alt=""
+                                 loading="lazy">
 
                             <span>SOCIAL</span>
 
                         </button>
 
-                        <button
-                            type="button"
-                            class="vr-thumbnail"
-                            data-environment="mindful"
-                            aria-label="View Mindful Escape"
-                            aria-pressed="false">
+                        <button type="button"
+                                class="gallery-thumbnail"
+                                data-item="mindful"
+                                aria-label="View Mindful Escape"
+                                aria-pressed="false">
 
-                            <img
-                                src="vr-mindful.png"
-                                alt=""
-                                loading="lazy">
+                            <img src="vr-mindful.png"
+                                 alt=""
+                                 loading="lazy">
 
                             <span>MINDFUL</span>
 
@@ -977,7 +1352,7 @@
 
                     </div>
 
-                    <p class="vr-gallery-instruction">
+                    <p class="gallery-instruction">
                         Select a thumbnail to explore each environment.
                     </p>
 
@@ -995,11 +1370,10 @@
                             your own grounding path.
                         </p>
 
-                        <a
-                            class="create-button"
-                            href="https://play.unity.com/en/games/007e9cc1-2acb-479f-b8c4-2af0d3ff001d/decompress-your-stress-vr-final"
-                            target="_blank"
-                            rel="noopener noreferrer">
+                        <a class="create-button"
+                           href="https://play.unity.com/en/games/007e9cc1-2acb-479f-b8c4-2af0d3ff001d/decompress-your-stress-vr-final"
+                           target="_blank"
+                           rel="noopener noreferrer">
 
                             &#9654; Launch Interactive Experience
 
@@ -1097,9 +1471,9 @@
 
                 <h3>Three Paths. One Purpose.</h3>
 
-                <div class="vr-paths">
+                <div class="concept-cards">
 
-                    <div class="vr-path">
+                    <div class="concept-card">
                         <strong>01 / Emotional</strong>
                         <p>
                             Family connection, familiarity,
@@ -1107,7 +1481,7 @@
                         </p>
                     </div>
 
-                    <div class="vr-path">
+                    <div class="concept-card">
                         <strong>02 / Social</strong>
                         <p>
                             Vibrant surroundings, social energy,
@@ -1115,7 +1489,7 @@
                         </p>
                     </div>
 
-                    <div class="vr-path">
+                    <div class="concept-card">
                         <strong>03 / Mindful</strong>
                         <p>
                             Nature-inspired surroundings,
@@ -1140,26 +1514,25 @@
         </div>
     </section>
 
-    <!-- PROJECT 03 -->
+    <!-- PROJECT 03: SUNNY SIDE UP -->
 
     <section class="create-project" id="project-03">
         <div class="create-wrap create-project-grid">
 
             <div class="create-media">
 
-                <div class="mug-showcase">
+                <div class="media-padding">
 
-                    <p class="mug-showcase-heading">
+                    <p class="media-heading">
                         From Inspiration to Execution
                     </p>
 
                     <figure class="mug-featured">
 
-                        <a
-                            href="coffee-mug-render.png"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="View the full-size Sunny Side Up Blender render">
+                        <a href="coffee-mug-render.png"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="View the full-size Sunny Side Up Blender render">
 
                             <img
                                 src="coffee-mug-render.png"
@@ -1190,11 +1563,10 @@
 
                         <figure class="mug-comparison-card">
 
-                            <a
-                                href="coffee-mug-reference.png"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                aria-label="View the full-size original reference image">
+                            <a href="coffee-mug-reference.png"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="View the original reference image">
 
                                 <img
                                     class="mug-reference-image"
@@ -1219,11 +1591,10 @@
 
                         <figure class="mug-comparison-card">
 
-                            <a
-                                href="coffee-mug-render.png"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                aria-label="View the full-size recreated 3D model">
+                            <a href="coffee-mug-render.png"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="View the recreated 3D model">
 
                                 <img
                                     class="mug-render-image"
@@ -1249,7 +1620,7 @@
 
                     </div>
 
-                    <p class="mug-source-note">
+                    <p class="media-note">
                         Select either image to view it at full size.
                         The original product reference is credited
                         to World Market and is presented for academic
@@ -1342,11 +1713,11 @@
 
                 <h3>The Creative Process</h3>
 
-                <div class="mug-process">
+                <div class="process-grid">
 
-                    <div class="mug-process-step">
+                    <div class="process-step">
 
-                        <span class="mug-process-number">01</span>
+                        <span class="process-number">01</span>
 
                         <strong>Observe</strong>
 
@@ -1358,9 +1729,9 @@
 
                     </div>
 
-                    <div class="mug-process-step">
+                    <div class="process-step">
 
-                        <span class="mug-process-number">02</span>
+                        <span class="process-number">02</span>
 
                         <strong>Construct</strong>
 
@@ -1372,9 +1743,9 @@
 
                     </div>
 
-                    <div class="mug-process-step">
+                    <div class="process-step">
 
-                        <span class="mug-process-number">03</span>
+                        <span class="process-number">03</span>
 
                         <strong>Refine</strong>
 
@@ -1386,9 +1757,9 @@
 
                     </div>
 
-                    <div class="mug-process-step">
+                    <div class="process-step">
 
-                        <span class="mug-process-number">04</span>
+                        <span class="process-number">04</span>
 
                         <strong>Bring It to Life</strong>
 
@@ -1417,17 +1788,143 @@
         </div>
     </section>
 
-    <!-- PROJECT 04 -->
+    <!-- PROJECT 04: STAYING POSITIVE -->
 
     <section class="create-project" id="project-04">
         <div class="create-wrap create-project-grid">
 
             <div class="create-media">
 
-                <div class="create-placeholder">
-                    <span class="create-placeholder-number">04</span>
-                    <p>Game Design Project</p>
-                    <p>Project media coming soon</p>
+                <div class="media-padding">
+
+                    <p class="media-heading">
+                        Navigating the Road of Life
+                    </p>
+
+                    <figure class="game-screen">
+
+                        <a href="staying-positive-title.png"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img
+                                src="staying-positive-title.png"
+                                alt="Staying Positive game title screen featuring a colorful outdoor environment, the words Stay Positive, and a Start the Road of Life button."
+                                loading="lazy">
+
+                        </a>
+
+                        <figcaption class="game-screen-caption">
+
+                            <strong>The Beginning of the Journey</strong>
+
+                            <p>
+                                The title screen introduces the
+                                game's central message through
+                                bright colors, welcoming imagery,
+                                and the metaphor of navigating
+                                the road of life.
+                            </p>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="game-screen">
+
+                        <a href="staying-positive-gameplay.png"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img
+                                src="staying-positive-gameplay.png"
+                                alt="Staying Positive gameplay showing stylized 3D characters on a road, a score of 1010, and a timer displaying 45."
+                                loading="lazy">
+
+                        </a>
+
+                        <figcaption class="game-screen-caption">
+
+                            <strong>Positivity in Action</strong>
+
+                            <p>
+                                Gameplay combines three-dimensional
+                                characters, player interaction,
+                                environmental design, scoring,
+                                and time-based challenges.
+                            </p>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <div class="game-concept">
+
+                        <p class="media-heading">
+                            The Original Gameplay Concept
+                        </p>
+
+                        <h3>Turn Negativity Into Progress.</h3>
+
+                        <div class="game-flow">
+
+                            <div class="game-flow-step">
+
+                                <span class="game-flow-symbol"
+                                      style="color:#ff5577;">
+                                    &minus;
+                                </span>
+
+                                <strong>Incoming Negativity</strong>
+
+                                <p>
+                                    Negative influences become
+                                    obstacles along the road.
+                                </p>
+
+                            </div>
+
+                            <div class="game-flow-step">
+
+                                <span class="game-flow-symbol"
+                                      style="color:#d4ff00;">
+                                    +
+                                </span>
+
+                                <strong>Throw Positivity</strong>
+
+                                <p>
+                                    Respond to obstacles
+                                    through player interaction.
+                                </p>
+
+                            </div>
+
+                            <div class="game-flow-step">
+
+                                <span class="game-flow-symbol"
+                                      style="color:#00ed88;">
+                                    &#8599;
+                                </span>
+
+                                <strong>Earn Points</strong>
+
+                                <p>
+                                    Transform successful
+                                    interactions into progress.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <p class="media-note">
+                            Conceptual representation of the
+                            original game design objectives.
+                        </p>
+
+                    </div>
+
                 </div>
 
             </div>
@@ -1435,10 +1932,12 @@
             <div>
 
                 <p class="create-label">
-                    Project 04 / Game Design
+                    Project 04 / Interactive Game Design
                 </p>
 
-                <h2>Interactive Game Design</h2>
+                <h2>Staying Positive<span class="create-pink">.</span></h2>
+
+                <h3>Navigating the Road of Life</h3>
 
                 <dl class="create-meta">
 
@@ -1449,7 +1948,7 @@
 
                     <div>
                         <dt>Media</dt>
-                        <dd>Interactive Game</dd>
+                        <dd>Interactive 3D Game</dd>
                     </div>
 
                     <div>
@@ -1458,8 +1957,18 @@
                     </div>
 
                     <div>
-                        <dt>Platform</dt>
-                        <dd>Unity</dd>
+                        <dt>Software</dt>
+                        <dd>Unity 6</dd>
+                    </div>
+
+                    <div>
+                        <dt>Role</dt>
+                        <dd>Game Designer &amp; Developer</dd>
+                    </div>
+
+                    <div>
+                        <dt>Project Type</dt>
+                        <dd>Academic</dd>
                     </div>
 
                 </dl>
@@ -1467,27 +1976,366 @@
                 <h3>About the Project</h3>
 
                 <p class="create-project-description">
-                    An interactive design project exploring
-                    the relationship between game mechanics,
-                    visual design, and player experience.
+                    Staying Positive is an interactive
+                    three-dimensional game that transforms
+                    the everyday challenge of overcoming
+                    negativity into a playable digital
+                    experience. Inspired by the metaphor
+                    of navigating the road of life, the
+                    game challenges players to combat
+                    incoming negativity by throwing
+                    positivity while earning points and
+                    preventing negative influences from
+                    passing them.
                 </p>
+
+                <p class="create-project-description">
+                    I designed the game to communicate
+                    resilience and perseverance through
+                    interactive mechanics, colorful
+                    environments, stylized characters,
+                    and visual feedback. The original
+                    concept incorporated changing obstacle
+                    speeds, collision-based scoring, sound
+                    effects, and explosion particles to
+                    reinforce the relationship between
+                    player decisions and outcomes.
+                </p>
+
+                <p class="create-project-description">
+                    Developed using Unity 6, the project
+                    progressed from conceptual sketches
+                    and greyboxing to asset integration,
+                    interface design, and gameplay
+                    development. Throughout the process,
+                    I addressed technical challenges
+                    involving material compatibility,
+                    character rendering, prefab management,
+                    and directional lighting.
+                </p>
+
+                <p class="create-project-description">
+                    This project demonstrates my ability
+                    to translate an abstract human experience
+                    into interactive storytelling while
+                    combining creative vision, game
+                    development, and technical problem-solving.
+                </p>
+
+                <h3>Designing With Purpose</h3>
+
+                <div class="concept-cards">
+
+                    <div class="concept-card">
+
+                        <strong>01 / Resilience</strong>
+
+                        <p>
+                            Transform the challenge of overcoming
+                            negativity into an interactive
+                            gameplay concept.
+                        </p>
+
+                    </div>
+
+                    <div class="concept-card">
+
+                        <strong>02 / Visual Communication</strong>
+
+                        <p>
+                            Use colorful surroundings, stylized
+                            characters, and interface elements
+                            to communicate the game's message.
+                        </p>
+
+                    </div>
+
+                    <div class="concept-card">
+
+                        <strong>03 / Technical Problem-Solving</strong>
+
+                        <p>
+                            Resolve character rendering issues
+                            using Universal Render Pipeline
+                            materials and correct prefab
+                            assignments within the RespawnManager.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="create-tags">
+                    <span class="create-tag">Unity 6</span>
+                    <span class="create-tag">Game Mechanics</span>
+                    <span class="create-tag">Greyboxing</span>
+                    <span class="create-tag">Prefab Management</span>
+                    <span class="create-tag">Asset Integration</span>
+                    <span class="create-tag">Universal Render Pipeline</span>
+                    <span class="create-tag">Interface Design</span>
+                    <span class="create-tag">Debugging</span>
+                </div>
 
             </div>
 
         </div>
     </section>
 
-    <!-- PROJECT 05 -->
+    <!-- PROJECT 05: BUNDLE.ME -->
 
     <section class="create-project" id="project-05">
         <div class="create-wrap create-project-grid">
 
             <div class="create-media">
 
-                <div class="create-placeholder">
-                    <span class="create-placeholder-number">05</span>
-                    <p>Augmented Reality Project</p>
-                    <p>Project media coming soon</p>
+                <div class="ar-intro">
+
+                    <p class="media-heading">
+                        Connecting Physical and Digital Worlds
+                    </p>
+
+                    <div class="ar-showcase">
+
+                        <figure class="ar-showcase-card">
+
+                            <div class="ar-image-frame">
+
+                                <a href="bundleme-marker.jpeg"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+
+                                    <img
+                                        src="bundleme-marker.jpeg"
+                                        alt="Sensationnel Premium TOO 2X Deep Bulk hair-extension packaging used as the Bundle.Me augmented reality reference image marker."
+                                        loading="lazy">
+
+                                </a>
+
+                            </div>
+
+                            <figcaption class="ar-showcase-caption">
+
+                                <strong>The Physical Marker</strong>
+
+                                <p>
+                                    Real-world hair-extension
+                                    packaging used to trigger
+                                    the augmented reality content.
+                                </p>
+
+                            </figcaption>
+
+                        </figure>
+
+                        <figure class="ar-showcase-card">
+
+                            <div class="ar-image-frame">
+
+                                <a href="bundleme-angelica.jpeg"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+
+                                    <img
+                                        src="bundleme-angelica.jpeg"
+                                        alt="Unity Prefab Mode displaying Angelica, a textured three-dimensional head and hairstyle asset."
+                                        loading="lazy">
+
+                                </a>
+
+                            </div>
+
+                            <figcaption class="ar-showcase-caption">
+
+                                <strong>The Digital Experience</strong>
+
+                                <p>
+                                    Angelica, the textured 3D
+                                    asset configured to appear
+                                    when the image marker
+                                    is recognized.
+                                </p>
+
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <div class="ar-workflow">
+
+                        <p class="media-heading">
+                            How Bundle.Me Works
+                        </p>
+
+                        <div class="ar-workflow-step">
+
+                            <span class="ar-step-number">01</span>
+
+                            <div>
+
+                                <strong>Scan the Product</strong>
+
+                                <p>
+                                    The physical product packaging
+                                    serves as a reference image
+                                    for the augmented reality
+                                    experience.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="ar-workflow-step">
+
+                            <span class="ar-step-number">02</span>
+
+                            <div>
+
+                                <strong>Recognize the Marker</strong>
+
+                                <p>
+                                    AR Foundation compares the
+                                    detected image with the
+                                    configured reference image
+                                    library.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="ar-workflow-step">
+
+                            <span class="ar-step-number">03</span>
+
+                            <div>
+
+                                <strong>Bring the Digital Asset to Life</strong>
+
+                                <p>
+                                    The tracked-image system
+                                    instantiates Angelica at
+                                    the recognized marker location.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <p class="media-note">
+                            Intended application workflow,
+                            demonstrated through desktop
+                            XR Simulation testing.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="interactive-gallery ar-development"
+                     data-gallery="ar">
+
+                    <p class="media-heading">
+                        Behind the Development
+                    </p>
+
+                    <figure class="gallery-featured">
+
+                        <img
+                            class="featured-image"
+                            src="bundleme-angelica.jpeg"
+                            alt="Angelica's textured three-dimensional model displayed in Unity Prefab Mode."
+                            loading="lazy">
+
+                        <figcaption class="gallery-caption"
+                                    aria-live="polite">
+
+                            <h3 class="featured-title">
+                                The Angelica Asset
+                            </h3>
+
+                            <p class="featured-description">
+                                The textured model configured
+                                within Unity, with adjustments
+                                to its orientation and scale
+                                for the tracked-image experience.
+                            </p>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <div class="gallery-thumbnails"
+                         role="group"
+                         aria-label="Explore Bundle.Me development screenshots">
+
+                        <button type="button"
+                                class="gallery-thumbnail"
+                                data-item="angelica"
+                                aria-label="View the Angelica asset"
+                                aria-pressed="true">
+
+                            <img src="bundleme-angelica.jpeg"
+                                 alt=""
+                                 loading="lazy">
+
+                            <span>3D ASSET</span>
+
+                        </button>
+
+                        <button type="button"
+                                class="gallery-thumbnail"
+                                data-item="simulation"
+                                aria-label="View the simulated environment"
+                                aria-pressed="false">
+
+                            <img src="bundleme-simulation.jpeg"
+                                 alt=""
+                                 loading="lazy">
+
+                            <span>SIMULATION</span>
+
+                        </button>
+
+                        <button type="button"
+                                class="gallery-thumbnail"
+                                data-item="tracking"
+                                aria-label="View successful marker tracking"
+                                aria-pressed="false">
+
+                            <img src="bundleme-tracking.jpeg"
+                                 alt=""
+                                 loading="lazy">
+
+                            <span>TRACKING</span>
+
+                        </button>
+
+                    </div>
+
+                    <p class="gallery-instruction">
+                        Select a thumbnail to explore the
+                        technical development process.
+                    </p>
+
+                    <a class="create-button create-button-secondary gallery-fullsize"
+                       href="bundleme-angelica.jpeg"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        View Full-Size Screenshot
+
+                    </a>
+
+                    <p class="media-note">
+                        Development screenshots document the
+                        configured prototype and marker-recognition
+                        tests. Product packaging is used as an
+                        academic reference marker. Sensationnel
+                        branding belongs to its respective owner.
+                    </p>
+
                 </div>
 
             </div>
@@ -1495,10 +2343,12 @@
             <div>
 
                 <p class="create-label">
-                    Project 05 / Augmented Reality
+                    Project 05 / Augmented Reality Design
                 </p>
 
-                <h2>Augmented Reality Experience</h2>
+                <h2>Bundle<span class="create-pink">.</span>Me</h2>
+
+                <h3>Where Beauty Meets Technology</h3>
 
                 <dl class="create-meta">
 
@@ -1509,7 +2359,7 @@
 
                     <div>
                         <dt>Media</dt>
-                        <dd>Augmented Reality</dd>
+                        <dd>Marker-Based Augmented Reality Prototype</dd>
                     </div>
 
                     <div>
@@ -1517,16 +2367,191 @@
                         <dd>CMST 331: Augmented Reality Design I</dd>
                     </div>
 
+                    <div>
+                        <dt>Software</dt>
+                        <dd>Unity 6.5 / AR Foundation</dd>
+                    </div>
+
+                    <div>
+                        <dt>Role</dt>
+                        <dd>AR Designer &amp; Developer</dd>
+                    </div>
+
+                    <div>
+                        <dt>Project Type</dt>
+                        <dd>Academic</dd>
+                    </div>
+
                 </dl>
 
                 <h3>About the Project</h3>
 
                 <p class="create-project-description">
-                    An exploration of augmented reality
-                    and the possibilities of integrating
-                    digital content into physical
-                    environments.
+                    Bundle.Me is a marker-based augmented
+                    reality prototype exploring the
+                    intersection of beauty, retail, and
+                    immersive technology. The application
+                    uses physical hair-extension packaging
+                    as an image marker to trigger the
+                    appearance of Angelica, a textured
+                    three-dimensional asset. The concept
+                    communicates how traditional product
+                    packaging can become an interactive
+                    digital touchpoint for consumers.
                 </p>
+
+                <p class="create-project-description">
+                    Using Unity 6.5, AR Foundation, and
+                    XR Simulation, I configured a reference
+                    image library, established image-tracking
+                    functionality, and integrated the
+                    three-dimensional asset. I created a
+                    wrapper prefab to correct the model's
+                    orientation and scale relative to the
+                    recognized marker. Through troubleshooting
+                    and iterative testing, I successfully
+                    verified marker recognition and asset
+                    instantiation within Unity.
+                </p>
+
+                <p class="create-project-description">
+                    This project demonstrates my ability
+                    to explore emerging technologies,
+                    integrate physical and digital
+                    environments, and develop innovative
+                    retail concepts through augmented
+                    reality. It also establishes a
+                    foundation for future interactive
+                    product demonstrations and immersive
+                    consumer experiences.
+                </p>
+
+                <h3>The Technical Process</h3>
+
+                <div class="process-grid">
+
+                    <div class="process-step">
+
+                        <span class="process-number">01</span>
+
+                        <strong>Configure</strong>
+
+                        <p>
+                            Create the reference image library
+                            using the physical product packaging
+                            and its specified dimensions.
+                        </p>
+
+                    </div>
+
+                    <div class="process-step">
+
+                        <span class="process-number">02</span>
+
+                        <strong>Integrate</strong>
+
+                        <p>
+                            Import the Angelica asset and
+                            configure a tracked-image prefab
+                            for appropriate orientation
+                            and scale.
+                        </p>
+
+                    </div>
+
+                    <div class="process-step">
+
+                        <span class="process-number">03</span>
+
+                        <strong>Simulate</strong>
+
+                        <p>
+                            Position the reference marker
+                            on a simulated tabletop within
+                            the Unity XR environment.
+                        </p>
+
+                    </div>
+
+                    <div class="process-step">
+
+                        <span class="process-number">04</span>
+
+                        <strong>Validate</strong>
+
+                        <p>
+                            Verify marker recognition,
+                            runtime asset instantiation,
+                            and project configuration.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <h3>Final Configuration Checks</h3>
+
+                <div class="ar-validation">
+
+                    <div class="ar-validation-card">
+                        <strong>0</strong>
+                        <span>XR Simulation Validation Issues</span>
+                    </div>
+
+                    <div class="ar-validation-card">
+                        <strong>0</strong>
+                        <span>Console Warnings in Final Test</span>
+                    </div>
+
+                    <div class="ar-validation-card">
+                        <strong>0</strong>
+                        <span>Console Errors in Final Test</span>
+                    </div>
+
+                </div>
+
+                <div class="prototype-note">
+
+                    <strong>Prototype Status</strong>
+
+                    <p>
+                        Bundle.Me was developed as an
+                        iPhone-oriented augmented reality
+                        concept and tested through desktop
+                        XR Simulation on Windows. Marker
+                        recognition and asset instantiation
+                        were verified in Unity. A visual
+                        obstruction remained in the simulation
+                        Game view. Physical mobile deployment
+                        was outside the scope of the submitted
+                        academic demonstration.
+                    </p>
+
+                </div>
+
+                <h3>Beyond the Prototype</h3>
+
+                <p class="create-project-description">
+                    Bundle.Me represents an opportunity
+                    to reimagine how consumers interact
+                    with beauty products. Future iterations
+                    could explore interactive hairstyle
+                    previews, product education, personalized
+                    recommendations, and immersive shopping
+                    experiences that connect physical retail
+                    environments with digital technology.
+                </p>
+
+                <div class="create-tags">
+                    <span class="create-tag">Unity 6.5</span>
+                    <span class="create-tag">AR Foundation</span>
+                    <span class="create-tag">XR Simulation</span>
+                    <span class="create-tag">Image Tracking</span>
+                    <span class="create-tag">Prefab Configuration</span>
+                    <span class="create-tag">3D Asset Integration</span>
+                    <span class="create-tag">Retail Innovation</span>
+                    <span class="create-tag">Emerging Technology</span>
+                </div>
 
             </div>
 
@@ -1548,6 +2573,13 @@
             </h2>
 
             <p class="create-copy">
+                From virtual environments and interactive
+                games to three-dimensional modeling and
+                augmented reality, these projects demonstrate
+                my ability to turn ideas into experiences.
+            </p>
+
+            <p class="create-copy">
                 Explore how I apply that same creative
                 mindset to business intelligence,
                 automation, and digital transformation.
@@ -1557,12 +2589,16 @@
 
                 <a class="create-button"
                    href="transform.html">
+
                     Next Dimension: TRANSFORM. &rarr;
+
                 </a>
 
                 <a class="create-button create-button-secondary"
                    href="portfolio.html">
+
                     Back to Portfolio
+
                 </a>
 
             </div>
@@ -1574,82 +2610,135 @@
 
 <footer class="create-footer">
     <div class="create-wrap">
+
         TYVERSE. &copy; 2026 TyVita Tucker.
         Imagine. Design. Transform.
+
     </div>
 </footer>
 
 <script>
-    const vrEnvironments = {
-        control: {
-            image: "vr-control-room.png",
-            title: "The Control Room",
-            alt: "Virtual reality control room with three illuminated navigation panels labeled Emotional, Social, and Mindful.",
-            description: "A symbolic representation of the brain, serving as the central navigation hub where users select their preferred grounding experience."
+
+    const galleryData = {
+
+        vr: {
+
+            control: {
+                image: "vr-control-room.png",
+                title: "The Control Room",
+                alt: "Virtual reality control room with three illuminated navigation panels labeled Emotional, Social, and Mindful.",
+                description: "A symbolic representation of the brain, serving as the central navigation hub where users select their preferred grounding experience."
+            },
+
+            emotional: {
+                image: "vr-emotional.png",
+                title: "Family Connection",
+                alt: "Virtual dining room with a red dining table, patterned chairs, chandelier, decorative artwork, and VR controllers.",
+                description: "An intimate domestic environment designed to evoke familiarity, belonging, and emotional grounding through family-centered surroundings."
+            },
+
+            social: {
+                image: "vr-social.png",
+                title: "Social Nightlife",
+                alt: "Virtual nightlife lounge featuring neon wall art, an illuminated bar, colorful flooring, seating, and VR controllers.",
+                description: "A vibrant social environment that uses neon lighting, bold colors, and contemporary lounge design to communicate energy, social connection, and emotional release."
+            },
+
+            mindful: {
+                image: "vr-mindful.png",
+                title: "Mindful Escape",
+                alt: "Nature-inspired virtual environment with leafy trees, stepping stones, wildlife imagery, beach scenery, and VR controllers.",
+                description: "A nature-inspired environment incorporating greenery, natural textures, wildlife, and scenic imagery to communicate tranquility and encourage mindful reflection."
+            }
+
         },
 
-        emotional: {
-            image: "vr-emotional.png",
-            title: "Family Connection",
-            alt: "Virtual dining room with a red dining table, patterned chairs, chandelier, decorative artwork, and VR controllers.",
-            description: "An intimate domestic environment designed to evoke familiarity, belonging, and emotional grounding through family-centered surroundings."
-        },
+        ar: {
 
-        social: {
-            image: "vr-social.png",
-            title: "Social Nightlife",
-            alt: "Virtual nightlife lounge featuring neon wall art, an illuminated bar, colorful flooring, seating, and VR controllers.",
-            description: "A vibrant social environment that uses neon lighting, bold colors, and contemporary lounge design to communicate energy, social connection, and emotional release."
-        },
+            angelica: {
+                image: "bundleme-angelica.jpeg",
+                title: "The Angelica Asset",
+                alt: "Angelica's textured three-dimensional model displayed in Unity Prefab Mode.",
+                description: "The textured model configured within Unity, with adjustments to its orientation and scale for the tracked-image experience."
+            },
 
-        mindful: {
-            image: "vr-mindful.png",
-            title: "Mindful Escape",
-            alt: "Nature-inspired virtual environment with leafy trees, stepping stones, wildlife imagery, beach scenery, and VR controllers.",
-            description: "A nature-inspired environment incorporating greenery, natural textures, wildlife, and scenic imagery to communicate tranquility and encourage mindful reflection."
+            simulation: {
+                image: "bundleme-simulation.jpeg",
+                title: "The Simulated Environment",
+                alt: "Unity XR Simulation environment showing the Bundle.Me reference image marker positioned on a simulated tabletop.",
+                description: "The physical product marker is positioned on a simulated tabletop to reproduce the conditions of a real-world image-tracking experience."
+            },
+
+            tracking: {
+                image: "bundleme-tracking.jpeg",
+                title: "Successful Marker Recognition",
+                alt: "Unity runtime Scene view and Hierarchy showing Angelica instantiated beneath the recognized AR tracked-image object.",
+                description: "Runtime testing verified that Unity recognized the reference marker, created a Trackables container, and instantiated Angelica beneath the tracked-image object."
+            }
+
         }
+
     };
 
-    const featuredImage = document.getElementById(
-        "vr-featured-image"
-    );
+    document.querySelectorAll(".interactive-gallery")
+        .forEach(function(gallery) {
 
-    const featuredTitle = document.getElementById(
-        "vr-featured-title"
-    );
+            const galleryName = gallery.dataset.gallery;
+            const items = galleryData[galleryName];
 
-    const featuredDescription = document.getElementById(
-        "vr-featured-description"
-    );
+            if (!items) return;
 
-    const thumbnails = document.querySelectorAll(
-        ".vr-thumbnail"
-    );
+            const featuredImage =
+                gallery.querySelector(".featured-image");
 
-    thumbnails.forEach(function(thumbnail) {
+            const featuredTitle =
+                gallery.querySelector(".featured-title");
 
-        thumbnail.addEventListener("click", function() {
+            const featuredDescription =
+                gallery.querySelector(".featured-description");
 
-            const environment =
-                vrEnvironments[thumbnail.dataset.environment];
+            const fullsizeLink =
+                gallery.querySelector(".gallery-fullsize");
 
-            if (!environment) return;
+            const thumbnails =
+                gallery.querySelectorAll(".gallery-thumbnail");
 
-            featuredImage.src = environment.image;
-            featuredImage.alt = environment.alt;
-            featuredTitle.textContent = environment.title;
-            featuredDescription.textContent =
-                environment.description;
+            thumbnails.forEach(function(thumbnail) {
 
-            thumbnails.forEach(function(item) {
-                item.setAttribute("aria-pressed", "false");
+                thumbnail.addEventListener("click", function() {
+
+                    const item = items[thumbnail.dataset.item];
+
+                    if (!item) return;
+
+                    featuredImage.src = item.image;
+                    featuredImage.alt = item.alt;
+                    featuredTitle.textContent = item.title;
+                    featuredDescription.textContent =
+                        item.description;
+
+                    if (fullsizeLink) {
+                        fullsizeLink.href = item.image;
+                    }
+
+                    thumbnails.forEach(function(button) {
+                        button.setAttribute(
+                            "aria-pressed",
+                            "false"
+                        );
+                    });
+
+                    thumbnail.setAttribute(
+                        "aria-pressed",
+                        "true"
+                    );
+
+                });
+
             });
-
-            thumbnail.setAttribute("aria-pressed", "true");
 
         });
 
-    });
 </script>
 
 </body>
