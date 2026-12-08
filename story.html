@@ -1,0 +1,1351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the origin story of TyVita Tucker, the imagination, purpose, and legacy behind TYVERSE.">
+    <title>The Origin Story | TYVERSE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        :root {
+            --story-bg: #100d19;
+            --story-surface: #21182f;
+            --story-pink: #ff1493;
+            --story-purple: #cc66ff;
+            --story-mint: #5eead4;
+            --story-white: #ffffff;
+            --story-muted: #c9beda;
+            --story-border: #594375;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--story-bg);
+            color: var(--story-white);
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
+
+        body .story-header {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 24px 7%;
+            background: var(--story-bg);
+            border-bottom: 1px solid var(--story-border);
+        }
+
+        .story-logo {
+            font-size: 32px;
+            font-weight: 900;
+            letter-spacing: -2px;
+            text-decoration: none;
+            color: white !important;
+        }
+
+        .story-logo span {
+            color: var(--story-pink);
+        }
+
+        .story-logo b {
+            color: var(--story-mint);
+        }
+
+        .story-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .story-nav a {
+            color: white !important;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .story-nav a:hover {
+            color: var(--story-pink) !important;
+        }
+
+        .story-wrap {
+            width: 86%;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        .story-hero {
+            padding: 100px 0 85px;
+            background:
+                radial-gradient(
+                    ellipse at top right,
+                    #48245f 0%,
+                    transparent 60%
+                ),
+                radial-gradient(
+                    ellipse at bottom left,
+                    #38132d 0%,
+                    transparent 50%
+                ),
+                var(--story-bg);
+        }
+
+        .story-eyebrow {
+            color: var(--story-mint);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .story-hero h1 {
+            font-size: clamp(42px, 6.5vw, 92px);
+            line-height: 1.08;
+            letter-spacing: -3px;
+            margin: 0 0 30px;
+            color: white;
+        }
+
+        .story-hero h1 span {
+            display: block;
+            color: var(--story-pink);
+        }
+
+        .story-hero p {
+            max-width: 750px;
+            color: var(--story-muted);
+            font-size: 20px;
+        }
+
+        .rainbow-line {
+            height: 5px;
+            max-width: 350px;
+            margin: 35px 0;
+            border-radius: 10px;
+            background: linear-gradient(
+                90deg,
+                #ff1493,
+                #ff7043,
+                #ffd54f,
+                #5eead4,
+                #00d9ff,
+                #cc66ff
+            );
+        }
+
+        .story-index {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            padding: 45px 0;
+        }
+
+        .story-index a {
+            display: block;
+            background: var(--story-surface);
+            border: 1px solid var(--story-border);
+            border-radius: 12px;
+            padding: 22px;
+            text-decoration: none;
+            color: white !important;
+            transition: transform .25s, border-color .25s;
+        }
+
+        .story-index a:hover {
+            transform: translateY(-4px);
+            border-color: var(--story-pink);
+        }
+
+        .story-index span {
+            display: block;
+            color: var(--story-purple);
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+
+        .story-index strong {
+            font-size: 16px;
+        }
+
+        .story-chapter {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 55px;
+            padding: 70px 0;
+            border-bottom: 1px solid var(--story-border);
+            scroll-margin-top: 30px;
+        }
+
+        .chapter-number {
+            font-size: 76px;
+            line-height: 1;
+            font-weight: 900;
+            color: var(--story-purple);
+            opacity: .65;
+            margin-bottom: 20px;
+        }
+
+        .chapter-label {
+            color: var(--story-mint);
+            font-size: 12px;
+            letter-spacing: 3px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .chapter-heading h2 {
+            font-size: clamp(27px, 3vw, 42px);
+            line-height: 1.2;
+            color: white;
+            margin: 15px 0;
+        }
+
+        .chapter-content p {
+            font-size: 17px;
+            color: var(--story-muted);
+            margin: 0 0 22px;
+        }
+
+        .chapter-content strong {
+            color: white;
+        }
+
+        .story-quote {
+            margin: 30px 0;
+            padding: 25px 30px;
+            border-left: 4px solid var(--story-pink);
+            background: var(--story-surface);
+            border-radius: 0 12px 12px 0;
+            font-size: 24px;
+            font-weight: 700;
+            color: white;
+        }
+
+        .notebook-display {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 25px;
+            padding: 40px 15px;
+            margin: 30px 0;
+            background: radial-gradient(
+                ellipse,
+                #452052,
+                #21182f
+            );
+            border: 1px solid var(--story-border);
+            border-radius: 18px;
+        }
+
+        .notebook {
+            position: relative;
+            width: 125px;
+            height: 175px;
+            border-radius: 6px 13px 13px 6px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 8px 12px 22px #0006;
+            text-align: center;
+            font-size: 14px;
+            font-weight: 900;
+            letter-spacing: 2px;
+        }
+
+        .notebook::before {
+            content: "";
+            position: absolute;
+            left: 8px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: #ffffff55;
+        }
+
+        .notebook-pink {
+            background: #ff1493;
+            border-left: 15px solid #8b5cf6;
+            transform: rotate(-10deg);
+            color: white;
+        }
+
+        .notebook-purple {
+            background: #8b5cf6;
+            border-left: 15px solid #ff1493;
+            transform: rotate(10deg);
+            color: white;
+        }
+
+        .story-caption {
+            font-size: 12px !important;
+            text-align: center;
+            color: var(--story-muted);
+        }
+
+        .family-section {
+            margin: 70px 0;
+            padding: 55px 40px;
+            background: linear-gradient(
+                135deg,
+                #301b45,
+                #21182f,
+                #36162f
+            );
+            border: 1px solid var(--story-border);
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .family-section h2 {
+            font-size: clamp(32px, 4vw, 54px);
+            margin: 10px 0 35px;
+            color: white;
+        }
+
+        .parent-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .parent-card {
+            padding: 35px 25px;
+            border: 1px solid var(--story-border);
+            border-radius: 15px;
+            background: var(--story-bg);
+        }
+
+        .parent-card span {
+            display: block;
+            font-size: 12px;
+            letter-spacing: 4px;
+            font-weight: bold;
+            color: var(--story-pink);
+        }
+
+        .parent-card:nth-child(2) span {
+            color: var(--story-purple);
+        }
+
+        .parent-card h3 {
+            color: white;
+            font-size: clamp(24px, 3vw, 36px);
+            line-height: 1.3;
+            margin: 20px 0 5px;
+        }
+
+        .family-mentality {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid var(--story-border);
+        }
+
+        .family-mentality h3 {
+            color: var(--story-mint);
+            font-size: clamp(27px, 4vw, 45px);
+            line-height: 1.2;
+            margin: 20px 0;
+        }
+
+        .family-mentality p {
+            color: var(--story-muted);
+        }
+
+        .role-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 25px 0;
+        }
+
+        .role-grid span {
+            padding: 9px 18px;
+            border: 1px solid var(--story-border);
+            border-radius: 30px;
+            color: var(--story-purple);
+            background: var(--story-surface);
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .value-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .value-card {
+            padding: 25px;
+            border: 1px solid var(--story-border);
+            border-radius: 12px;
+            background: var(--story-surface);
+        }
+
+        .value-card h3 {
+            font-size: 22px;
+            margin: 0 0 10px;
+        }
+
+        .value-card p {
+            font-size: 14px;
+            margin: 0;
+        }
+
+        .value-create h3 {
+            color: var(--story-pink);
+        }
+
+        .value-transform h3 {
+            color: var(--story-mint);
+        }
+
+        .value-protect h3 {
+            color: var(--story-purple);
+        }
+
+        .value-connect h3 {
+            color: #00d9ff;
+        }
+
+        .legacy-section {
+            padding: 90px 0;
+            text-align: center;
+            background: radial-gradient(
+                ellipse at center,
+                #3b2055,
+                var(--story-bg) 75%
+            );
+        }
+
+        .legacy-section h2 {
+            font-size: clamp(35px, 5vw, 68px);
+            line-height: 1.2;
+            max-width: 1000px;
+            margin: 25px auto;
+            color: white;
+        }
+
+        .legacy-section h2 span {
+            color: var(--story-pink);
+        }
+
+        .legacy-section p {
+            max-width: 750px;
+            margin: 20px auto;
+            color: var(--story-muted);
+            font-size: 18px;
+        }
+
+        .legacy-signature {
+            margin: 45px 0;
+            color: var(--story-purple);
+            font-size: 22px;
+            font-weight: 700;
+            line-height: 1.8;
+        }
+
+        .story-actions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-top: 35px;
+        }
+
+        body a.story-button {
+            display: inline-block;
+            padding: 15px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            background: var(--story-mint);
+            color: #100d19 !important;
+            font-size: 15px;
+            font-weight: 800;
+            transition: transform .25s;
+        }
+
+        body a.story-button-secondary {
+            background: transparent;
+            border: 1px solid var(--story-purple);
+            color: white !important;
+        }
+
+        .story-button:hover {
+            transform: translateY(-3px);
+        }
+
+        .story-footer {
+            padding: 35px 7%;
+            border-top: 1px solid var(--story-border);
+            text-align: center;
+            background: var(--story-bg);
+            color: var(--story-muted);
+            font-size: 13px;
+        }
+
+        .story-footer p {
+            margin: 8px 0;
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--story-mint);
+            outline-offset: 5px;
+        }
+
+        @media (max-width: 900px) {
+            .story-index {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .story-chapter {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                padding: 50px 0;
+            }
+
+            .chapter-number {
+                font-size: 55px;
+            }
+
+            .story-hero {
+                padding: 65px 0;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .story-wrap {
+                width: 90%;
+            }
+
+            body .story-header {
+                justify-content: center;
+                padding: 20px 5%;
+            }
+
+            .story-nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .story-nav a {
+                font-size: 11px;
+            }
+
+            .story-hero h1 {
+                letter-spacing: -1.5px;
+            }
+
+            .story-hero p {
+                font-size: 17px;
+            }
+
+            .story-index {
+                gap: 10px;
+            }
+
+            .story-index a {
+                padding: 16px;
+            }
+
+            .parent-grid,
+            .value-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .family-section {
+                padding: 35px 20px;
+            }
+
+            .chapter-content p {
+                font-size: 16px;
+            }
+
+            .story-quote {
+                font-size: 21px;
+                padding: 20px;
+            }
+
+            .notebook {
+                width: 95px;
+                height: 140px;
+                font-size: 11px;
+            }
+
+            .legacy-section {
+                padding: 60px 0;
+            }
+
+            .story-actions {
+                flex-direction: column;
+            }
+
+            .story-button {
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                transition: none !important;
+                animation: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="story-header">
+        <a class="story-logo" href="index.html">
+            TY<span>VERSE</span><b>.</b>
+        </a>
+
+        <nav class="story-nav" aria-label="Main navigation">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="portfolio.html">PORTFOLIO</a>
+            <a href="resume.html">RÉSUMÉ</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="story-hero">
+            <div class="story-wrap">
+
+                <div class="story-eyebrow">
+                    TYVERSE / THE ORIGIN STORY
+                </div>
+
+                <h1>
+                    Before the Credentials,
+                    <span>There Was a Dream.</span>
+                </h1>
+
+                <div class="rainbow-line"></div>
+
+                <p>
+                    Long before the degree, the professional
+                    titles, and the technology, there was an
+                    imagination that refused to be confined.
+                </p>
+
+                <p>
+                    Every universe has an origin story.
+                    This is mine.
+                </p>
+
+            </div>
+        </section>
+
+        <div class="story-wrap">
+
+            <!-- CHAPTER INDEX -->
+
+            <nav class="story-index" aria-label="Story chapters">
+
+                <a href="#chapter-01">
+                    <span>CHAPTER 01</span>
+                    <strong>The Art of Becoming Me</strong>
+                </a>
+
+                <a href="#chapter-02">
+                    <span>CHAPTER 02</span>
+                    <strong>An Imagination Without Limits</strong>
+                </a>
+
+                <a href="#chapter-03">
+                    <span>CHAPTER 03</span>
+                    <strong>Two Notebooks. One Vision.</strong>
+                </a>
+
+                <a href="#chapter-04">
+                    <span>CHAPTER 04</span>
+                    <strong>The Perfectionist's Paradox</strong>
+                </a>
+
+                <a href="#chapter-05">
+                    <span>CHAPTER 05</span>
+                    <strong>The Rainbow Is My Base</strong>
+                </a>
+
+                <a href="#chapter-06">
+                    <span>CHAPTER 06</span>
+                    <strong>My Bloodline. My Why.</strong>
+                </a>
+
+                <a href="#chapter-07">
+                    <span>CHAPTER 07</span>
+                    <strong>One Woman. Many Characters.</strong>
+                </a>
+
+                <a href="#chapter-08">
+                    <span>CHAPTER 08</span>
+                    <strong>My Unique Value</strong>
+                </a>
+
+            </nav>
+
+            <!-- CHAPTER 01 -->
+
+            <section class="story-chapter" id="chapter-01">
+
+                <div class="chapter-heading">
+                    <div class="chapter-number">01.</div>
+                    <div class="chapter-label">Identity</div>
+                    <h2>The Art of Becoming Me.</h2>
+                </div>
+
+                <div class="chapter-content">
+
+                    <p>
+                        Much of my childhood was spent watching
+                        my sister navigate life. While I learned
+                        from her experiences, I also wanted to
+                        establish an identity of my own. I wanted
+                        to discover who I was outside of her shadow.
+                    </p>
+
+                    <p>
+                        Creativity was never foreign to me.
+                        My father is an artist, and my mother
+                        is an interior designer. I grew up
+                        exposed to different forms of creative
+                        expression, but finding my own was a
+                        journey in itself.
+                    </p>
+
+                    <p>
+                        I remember trying to replicate a bowl
+                        of fruit that my father had drawn.
+                        I could recreate almost the entire image,
+                        but those grapes defeated me. I stopped
+                        drawing because I couldn't draw them
+                        the way he could.
+                    </p>
+
+                    <div class="story-quote">
+                        I was measuring my potential against
+                        someone else's abilities instead of
+                        discovering my own.
+                    </div>
+
+                    <p>
+                        Looking back, I understand that creativity
+                        was never about becoming another version
+                        of someone else. It was about discovering
+                        my own form of expression.
+                    </p>
+
+                </div>
+            </section>
+
+            <!-- CHAPTER 02 -->
+
+            <section class="story-chapter" id="chapter-02">
+
+                <div class="chapter-heading">
+                    <div class="chapter-number">02.</div>
+                    <div class="chapter-label">Imagination</div>
+                    <h2>An Imagination Without Limits.</h2>
+                </div>
+
+                <div class="chapter-content">
+
+                    <p>
+                        Long before I understood the possibilities
+                        of digital design, I was already exploring
+                        them.
+                    </p>
+
+                    <p>
+                        I was an early user of graphic design
+                        software, creating banners and redesigning
+                        the uniforms of cheerleader characters.
+                        I played the original Oregon Trail and
+                        spent time playing Snake on my Nokia phone.
+                    </p>
+
+                    <p>
+                        After watching Daria, I wanted to create
+                        my own animated series. I also imagined
+                        designing fashion models, clothing,
+                        and entire creative experiences.
+                    </p>
+
+                    <div class="story-quote">
+                        What fascinated me most were the things
+                        that didn't exist.
+                    </div>
+
+                    <p>
+                        I would imagine toys I couldn't buy,
+                        games I couldn't play, and software
+                        that hadn't been developed. My imagination
+                        was never limited to what was available
+                        to me.
+                    </p>
+
+                    <p>
+                        I didn't have the technical vocabulary
+                        or resources to bring those ideas to life
+                        at the time. I just knew that I wanted
+                        to create something different.
+                    </p>
+
+                </div>
+            </section>
+
+            <!-- CHAPTER 03 -->
+
+            <section class="story-chapter" id="chapter-03">
+
+                <div class="chapter-heading">
+                    <div class="chapter-number">03.</div>
+                    <div class="chapter-label">Entrepreneurship</div>
+                    <h2>Two Notebooks. One Vision.</h2>
+                </div>
+
+                <div class="chapter-content">
+
+                    <p>
+                        When I began traveling to Baltimore
+                        for work, I knew I wanted more for
+                        myself creatively.
+                    </p>
+
+                    <p>
+                        One day after work, I walked into
+                        Rite Aid and discovered two notebooks.
+                        One was pink and purple, and the other
+                        was purple and pink.
+                    </p>
+
+                    <p>
+                        Pink was already my favorite color,
+                        and purple was quickly becoming another.
+                        Those two notebooks became part of
+                        the inspiration behind my production
+                        company, <strong>Pink and Purple.</strong>
+                    </p>
+
+                    <div class="notebook-display"
+                         role="img"
+                         aria-label="Illustration of two notebooks, one pink and purple and the other purple and pink.">
+
+                        <div class="notebook notebook-pink"
+                             aria-hidden="true">
+                            PINK<br>&amp;<br>PURPLE
+                        </div>
+
+                        <div class="notebook notebook-purple"
+                             aria-hidden="true">
+                            PURPLE<br>&amp;<br>PINK
+                        </div>
+
+                    </div>
+
+                    <p class="story-caption">
+                        A visual interpretation of the two
+                        notebooks that inspired an early vision.
+                    </p>
+
+                    <p>
+                        My entrepreneurial interests eventually
+                        expanded into fashion. Around 2016,
+                        I developed the concept for
+                        <strong>OrangeBerryz</strong>,
+                        a clothing venture.
+                    </p>
+
+                    <p>
+                        I even won $125 on a scratch-off lottery
+                        ticket, the exact amount I needed to
+                        establish an LLC in North Carolina.
+                    </p>
+
+                    <p>
+                        My ideas have taken many forms over
+                        the years, but one thing has remained
+                        consistent: my desire to create
+                        something of my own.
+                    </p>
+
+                </div>
+            </section>
+
+            <!-- CHAPTER 04 -->
+
+            <section class="story-chapter" id="chapter-04">
+
+                <div class="chapter-heading">
+                    <div class="chapter-number">04.</div>
+                    <div class="chapter-label">Growth</div>
+                    <h2>The Perfectionist's Paradox.</h2>
+                </div>
+
+                <div class="chapter-content">
+
+                    <p>
+                        One of my greatest strengths is also
+                        one of my greatest challenges.
+                    </p>
+
+                    <div class="story-quote">
+                        I am a perfectionist.
+                    </div>
+
+                    <p>
+                        I have abandoned ideas because I didn't
+                        believe they were strong enough to
+                        stand behind. I have questioned my
+                        creativity, challenged my own concepts,
+                        and sometimes allowed my expectations
+                        to become barriers to execution.
+                    </p>
+
+                    <p>
+                        My standards push me to explore
+                        possibilities beyond the obvious,
+                        but I am also learning that an idea
+                        does not have to be perfect to deserve
+                        an opportunity to exist.
+                    </p>
+
+                    <p>
+                        Growth requires giving yourself
+                        permission to create, experiment,
+                        fail, refine, and begin again.
+                    </p>
+
+                </div>
+            </section>
+
+            <!-- CHAPTER 05 -->
+
+            <section class="story-chapter" id="chapter-05">
+
+                <div class="chapter-heading">
+                    <div class="chapter-number">05.</div>
+                    <div class="chapter-label">Expression</div>
+                    <h2>The Rainbow Is My Base.</h2>
+                </div>
+
+                <div class="chapter-content">
+
+                    <p>
+                        My love for bold and vibrant colors
+                        is an extension of who I am.
+                    </p>
+
+                    <p>
+                        I appreciate simplicity, but I am
+                        naturally drawn to expression.
+                        Color allows me to communicate energy,
+                        individuality, emotion, and imagination.
+                    </p>
+
+                    <div class="rainbow-line"></div>
+
+                    <div class="story-quote">
+                        The rainbow is my base.
+                        Pink and purple are part of my history.
+                    </div>
+
+                    <p>
+                        Years after envisioning my original
+                        production company, those same colors
+                        found their way into TYVERSE.
+                    </p>
+
+                    <p>
+                        What began with two notebooks has
+                        evolved into a digital universe that
+                        brings together my creativity,
+                        professional experience, technical
+                        capabilities, and aspirations.
+                    </p>
+
+                    <p>
+                        The tools have changed. The vision
+                        has evolved. But the imagination
+                        behind it has always been mine.
+                    </p>
+
+                </div>
+            </section>
+
+            <!-- CHAPTER 06 -->
+
+            <section class="story-chapter" id="chapter-06">
+
+                <div class="chapter-heading">
+                    <div class="chapter-number">06.</div>
+                    <div class="chapter-label">Purpose</div>
+                    <h2>My Bloodline. My Why.</h2>
+                </div>
+
+                <div class="chapter-content">
+
+                    <p>
+                        My parents raised me to believe
+                        that there was nothing I couldn't do.
+                    </p>
+
+                    <p>
+                        They instilled in me a mentality
+                        that has influenced how I navigate
+                        life, approach challenges, and
+                        pursue my ambitions.
+                    </p>
+
+                    <p>
+                        That is the same mentality I am
+                        passing down to my daughter, Sky.
+                        I want her to understand that she
+                        does not have to wait for someone
+                        to give her permission to pursue
+                        her dreams.
+                    </p>
+
+                    <p>
+                        She can create opportunities,
+                        challenge expectations, and define
+                        success on her own terms.
+                    </p>
+
+                    <p>
+                        I also have nieces who are watching me.
+                        I want the next generation of my
+                        bloodline to understand that their
+                        possibilities extend far beyond
+                        what they can currently see.
+                    </p>
+
+                    <div class="story-quote">
+                        I don't want to simply tell them
+                        what is possible. I want to show them.
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- TRIBUTE TO MY PARENTS -->
+
+            <section class="family-section">
+
+                <div class="story-eyebrow">
+                    THE FOUNDATION OF MY MENTALITY
+                </div>
+
+                <h2>Where My Strength Began.</h2>
+
+                <div class="parent-grid">
+
+                    <div class="parent-card">
+                        <span>MY POPS</span>
+                        <h3>Told me to get it done.</h3>
+                    </div>
+
+                    <div class="parent-card">
+                        <span>MY MOM</span>
+                        <h3>Showed me it could be done.</h3>
+                    </div>
+
+                </div>
+
+                <div class="family-mentality">
+
+                    <div class="chapter-label">
+                        THE MENTALITY I PASS DOWN
+                    </div>
+
+                    <h3>If you want it, make it happen.</h3>
+
+                    <p>
+                        For my daughter. For my nieces.
+                        For my bloodline.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- CHAPTER 07 -->
+
+            <section class="story-chapter" id="chapter-07">
+
+                <div class="chapter-heading">
+                    <div class="chapter-number">07.</div>
+                    <div class="chapter-label">Multidimensional</div>
+                    <h2>One Woman. Many Characters.</h2>
+                </div>
+
+                <div class="chapter-content">
+
+                    <p>
+                        I play many character roles
+                        in this thing called life.
+                    </p>
+
+                    <div class="role-grid">
+                        <span>Mother</span>
+                        <span>Daughter</span>
+                        <span>Sister</span>
+                        <span>Aunt</span>
+                        <span>Coach</span>
+                        <span>Community Leader</span>
+                        <span>Professional</span>
+                        <span>Technologist</span>
+                        <span>Designer</span>
+                        <span>Creator</span>
+                    </div>
+
+                    <p>
+                        Each role contributes something
+                        different to who I am. Motherhood
+                        has shaped my purpose. Leadership
+                        has strengthened my ability to
+                        advocate for others.
+                    </p>
+
+                    <p>
+                        My professional experiences have
+                        taught me how to navigate complexity,
+                        and my creative interests have
+                        allowed me to imagine possibilities
+                        beyond conventional boundaries.
+                    </p>
+
+                    <p>
+                        I refuse to limit myself to a single
+                        identity simply because it is easier
+                        for others to categorize me.
+                    </p>
+
+                    <div class="story-quote">
+                        I am multidimensional by nature.
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- CHAPTER 08 -->
+
+            <section class="story-chapter" id="chapter-08">
+
+                <div class="chapter-heading">
+                    <div class="chapter-number">08.</div>
+                    <div class="chapter-label">Differentiation</div>
+                    <h2>My Unique Value.</h2>
+                </div>
+
+                <div class="chapter-content">
+
+                    <p>
+                        My unique value is not defined by a
+                        single skill, credential, or professional
+                        title. It is my ability to connect
+                        disciplines that are often treated
+                        independently.
+                    </p>
+
+                    <p>
+                        I can approach a challenge from a
+                        creative, technical, strategic,
+                        operational, and human perspective.
+                        I can envision the experience,
+                        question the process, consider the
+                        risks, and communicate the possibilities.
+                    </p>
+
+                    <div class="value-grid">
+
+                        <div class="value-card value-create">
+                            <h3>CREATE.</h3>
+                            <p>
+                                My imagination allows me to
+                                envision experiences that
+                                do not yet exist.
+                            </p>
+                        </div>
+
+                        <div class="value-card value-transform">
+                            <h3>TRANSFORM.</h3>
+                            <p>
+                                My strategic mindset allows
+                                me to challenge conventions
+                                and improve existing processes.
+                            </p>
+                        </div>
+
+                        <div class="value-card value-protect">
+                            <h3>PROTECT.</h3>
+                            <p>
+                                My technical knowledge allows
+                                me to consider security, risk,
+                                and resilience within a solution.
+                            </p>
+                        </div>
+
+                        <div class="value-card value-connect">
+                            <h3>CONNECT.</h3>
+                            <p>
+                                My understanding of people
+                                allows me to communicate ideas
+                                and create meaningful experiences.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <p>
+                        I don't just want to understand how
+                        something works. I want to understand
+                        why it works that way, whether it
+                        could work better, and what could
+                        exist in its place.
+                    </p>
+
+                    <p>
+                        My imagination allows me to see
+                        possibilities. My experience allows
+                        me to navigate complexity. My technical
+                        capabilities allow me to bring those
+                        possibilities to life.
+                    </p>
+
+                    <div class="story-quote">
+                        That is what makes me, me.
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+
+        <!-- THE LEGACY -->
+
+        <section class="legacy-section">
+
+            <div class="story-wrap">
+
+                <div class="story-eyebrow">
+                    THE NEXT CHAPTER / BEYOND MY LIFETIME
+                </div>
+
+                <p>
+                    My legacy is not limited to the things
+                    I create. It also includes the mentality
+                    I leave behind.
+                </p>
+
+                <p>
+                    I want my daughter, my nieces, and the
+                    generations that follow to see that
+                    creativity has no expiration date,
+                    ambition has no age restriction,
+                    and reinvention does not require permission.
+                </p>
+
+                <h2>
+                    I want to design experiences
+                    that do not exist
+                    <span>and will outlive me.</span>
+                </h2>
+
+                <p>
+                    I want to create things that challenge
+                    what we believe is possible. I want my
+                    work to inspire curiosity, encourage
+                    exploration, and leave a meaningful impact.
+                </p>
+
+                <p>
+                    I am still becoming.
+                    I am still imagining.
+                    I am still creating.
+                </p>
+
+                <div class="legacy-signature">
+                    That is my vision.<br>
+                    That is my purpose.<br>
+                    That is TYVERSE.
+                </div>
+
+                <div class="rainbow-line"
+                     style="margin: 35px auto;">
+                </div>
+
+                <h2>
+                    I Dreamed It.<br>
+                    <span>Then I Created It.</span>
+                </h2>
+
+                <div class="story-actions">
+
+                    <a class="story-button"
+                       href="portfolio.html">
+                        Explore My Work
+                    </a>
+
+                    <a class="story-button story-button-secondary"
+                       href="about.html">
+                        Get to Know Me
+                    </a>
+
+                    <a class="story-button story-button-secondary"
+                       href="contact.html">
+                        Let's Connect
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="story-footer">
+
+        <a class="story-logo" href="index.html">
+            TY<span>VERSE</span><b>.</b>
+        </a>
+
+        <p>&copy; 2026 TyVita Tucker.</p>
+        <p>Imagine. Design. Transform.</p>
+
+    </footer>
+
+</body>
+</html>
